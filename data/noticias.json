@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-11-30T00:36:34.196Z",
+  "actualizado": "2026-11-30T09:18:56.676Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "SEP consolida nueva etapa educativa con lectura, salud y bienestar; reconoce participación del magisterio - Impulso Informativo |",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGNsbW1YLTdJT2NaNXQtOFk5UFBvNk9SS2x3OUZDNExsX2gza2ZzeEJrN2xrcG1EX2RSOFJObFVaUkRnMnpKQzdrc3d0X3ZhcnZTZ0lxZkhnQnhkaHRZbWV5UXdXYTdIa3lhcy1qOW02WWpWM2dudHZrOXNlLUsyNFBGQUZuQjVfa0t5blhoZHJETHlmc1NBcmw2YV",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGNsbW1YLTdJT2NaNXQtOFk5UFBvNk9SS2x3OUZDNExsX2gza2ZzeEJrN2xrcG1EX2RSOFJObFVaUkRnMnpKQzdrc3d0X3ZhcnZTZ0lxZkhnQnhkaHRZbWV5UXdXYTdIa3lhcy1qOW02WWpWM2dudHZrOXNlLUsyNFBGQUZuQjVfa0t5blhoZHJETHlmc1NBcmw2YVdJa0NQZWJvYkpfeGxxNEgyNmxxMm0tVEdoTHA5QmpoalMwTHpXUWRxZEY2RXB2N0ZyQzdf?oc=5",
+      "medio": "Impulso Informativo |",
+      "fecha": "2026-11-29T22:25:13.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
     {
       "titulo": "Lectura y salud toman fuerza en las aulas; SEP reconoce labor docente - Radio Fórmula",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOQXJHOGJKVXpEUm9qemRDX3Z1bDNwdlp2aUlpSVdMNk1qSHgySHNYSkpVbW8zVGEyZGhYZTRSbU9JN1Q5X0ZaX2tmcUgtSXQzX0VYTmlHTzAzYWx6dGpvMG9zX1FETkwzOGJOSFdkNUxmZlBYNFljeFhiN0ZwR2VyQmRvUlowMjZGUHVWZ29mb2hGZy11czV6R1Fual",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQXJHOGJKVXpEUm9qemRDX3Z1bDNwdlp2aUlpSVdMNk1qSHgySHNYSkpVbW8zVGEyZGhYZTRSbU9JN1Q5X0ZaX2tmcUgtSXQzX0VYTmlHTzAzYWx6dGpvMG9zX1FETkwzOGJOSFdkNUxmZlBYNFljeFhiN0ZwR2VyQmRvUlowMjZGUHVWZ29mb2hGZy11czV6R1FualRoUHRRMmEwczI5NlFwUXVpYXd4Y0FxTElzSVVYLXdEZkpQN0pKbTd5UWR30gHMAUFVX3lxTE5XZGgwZTkyRldndWJBdmhaTzVGMkRGdmhTQk1IRjR5R2RPYkJzYTRfVXk2TVQ0MWdLNDlNQWhScWZPQU9td2VDeXBKYUtGV3NQMURXOXEtMXBsR2luVDc5Y09FYUI0dXZPVHE5Z0lfMTJ4Q202NzBxdWhhNGp1djZ1WG92aVUzV3FFRzRUMnZ5ZXZCUy1mUGJQR2NfY0t3TDFpNDgyWlhBeGtFVi1PcFRSQ1Rhd3MtNjVHbzlDVFFkNlptdlk4ZS1ZckRVYQ?oc=5",
       "medio": "Radio Fórmula",
       "fecha": "2026-11-28T02:38:00.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "SEP consolida nueva etapa educativa con lectura, salud y bienestar; reconoce participación del magisterio: Mario Delgado - La Crónica de Hoy",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSGU3WGlwamhURlJnVVFMTGU4N3hzQ3p3SDR5ZjlxWUVzZkpyUXFaUFBjeFkxZzhEV2VNdVNtN2tkSlB1bTFsYnlnMGJlYUJ3aXNiX2R4SVdYeE5nYUZBbE10Q2Y4bHpxd3ZOTVlEQW14MkZJanpacGw5QmdZNUlBekdkajEzSUVqRUpBNmNNOEFLSDBhTnpuazVJNk",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSGU3WGlwamhURlJnVVFMTGU4N3hzQ3p3SDR5ZjlxWUVzZkpyUXFaUFBjeFkxZzhEV2VNdVNtN2tkSlB1bTFsYnlnMGJlYUJ3aXNiX2R4SVdYeE5nYUZBbE10Q2Y4bHpxd3ZOTVlEQW14MkZJanpacGw5QmdZNUlBekdkajEzSUVqRUpBNmNNOEFLSDBhTnpuazVJNk5xWGRHQ2lUbUhhTTAwR1BCRjJ1VmNiZnF6MkpNMzdtMnBacHZISy1iNWZEc2ZjRHB4S3cyUWliTlA1UTJtRzJHbEhDeEtlcnEyVThrYkdnbE5xaHR0dzNVT2VyRw?oc=5",
-      "medio": "La Crónica de Hoy",
-      "fecha": "2026-11-28T01:45:00.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
     },
@@ -75,20 +75,20 @@
       "tema": "Fomag"
     },
     {
+      "titulo": "Supersalud fija 34 compromisos al Fomag y Sanidad Militar por fallas en atención - Infobae",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRX",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRXJGSC0ybGYyYzhfVGZ0M1ZqSHk2N3o0dml4WVNRTTJETjlkTVo4ZjjSAd4BQVVfeXFMTW1WRVFQMjF0QzBuTmsyX1psV2YyWWhXeVFXWEFhS3FRRHpoRkp3MGF3TFNidmVRMDR1ZXRBS3Jxc0NnU0VXUlVYSDZGSmhQNkJ5M20xTko2R2lQUFdrdHh5dGcySVZXYWo1eDk1ZEprdjlvVXJsVVlULXRZZ1BMa2xNeW1kTWZtc1ZEWlZkTFFwRGpaYTU1QXRyUXdvUVhUR3NQdUZicTJjaVJDOW9rcWhYa0Z5OGtzdDZxWVd4bGd6akVnZDdheXpuVlFsWUZ1LXNSZkNNRGtFRVBMX2RR?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-11-26T10:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
       "titulo": "Supersalud impone 34 compromisos a Fomag y Sanidad Militar por deficiencias en la atención - CRprensa.com",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVzVWV1drMUs4eFYyVldRWFRfb3pZbl9xQjJPUHRhSEJNNC1vN0NuNmIweGg4MnlrZFJxYjkzckJZQmJfM2hpSnJIRUs0YjI4b3ltRVY0ZUxJR1p1Q3pwaTRpR1JFYjJKdWtXQjdWbVY2T3pPaXZpUkQ2Y1JqU3A3ZHRHclBPZUVPQV9STkVKTm1OWnVFNExrbnFpMz",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVzVWV1drMUs4eFYyVldRWFRfb3pZbl9xQjJPUHRhSEJNNC1vN0NuNmIweGg4MnlrZFJxYjkzckJZQmJfM2hpSnJIRUs0YjI4b3ltRVY0ZUxJR1p1Q3pwaTRpR1JFYjJKdWtXQjdWbVY2T3pPaXZpUkQ2Y1JqU3A3ZHRHclBPZUVPQV9STkVKTm1OWnVFNExrbnFpMzdNdm5rWUt0cE83cFhvZ25uS3h4ZHR4NEVYQUhRR1pUbk11bm4?oc=5",
       "medio": "CRprensa.com",
       "fecha": "2026-11-26T09:25:24.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Supersalud fija 34 compromisos al Fomag y Sanidad Militar por fallas en atención - Infobae",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRX",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRXJGSC0ybGYyYzhfVGZ0M1ZqSHk2N3o0dml4WVNRTTJETjlkTVo4ZjjSAd4BQVVfeXFMTW1WRVFQMjF0QzBuTmsyX1psV2YyWWhXeVFXWEFhS3FRRHpoRkp3MGF3TFNidmVRMDR1ZXRBS3Jxc0NnU0VXUlVYSDZGSmhQNkJ5M20xTko2R2lQUFdrdHh5dGcySVZXYWo1eDk1ZEprdjlvVXJsVVlULXRZZ1BMa2xNeW1kTWZtc1ZEWlZkTFFwRGpaYTU1QXRyUXdvUVhUR3NQdUZicTJjaVJDOW9rcWhYa0Z5OGtzdDZxWVd4bGd6akVnZDdheXpuVlFsWUZ1LXNSZkNNRGtFRVBMX2RR?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-11-26T08:44:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
@@ -134,6 +134,15 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcFM2LWRoN0RrdXJyNW9wblBT?oc=5",
       "medio": "El Meridiano",
       "fecha": "2026-11-25T20:20:30.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Fomag asume 19 compromisos con la Supersalud por la salud de los maestros: debe entregar más de 14.500 medicamentos pendientes - Mas Colombia",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBwVVZYZWhKVnprd2ItcU9ORVFCQTBjRXJoNXN3aGdRREZ6ZGR6SEtJYUxnR2x3a3RNRHZrajE0eW8zaWFTeEFzbzE4aWUzTWVWQ1lraS1JZi1fcTJ2SkpWZzJTbVNnUjJSZkEwRmUwb09ybzJu?oc=5\" target=\"_blank\">Fomag asume 19 compromisos con ",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwVVZYZWhKVnprd2ItcU9ORVFCQTBjRXJoNXN3aGdRREZ6ZGR6SEtJYUxnR2x3a3RNRHZrajE0eW8zaWFTeEFzbzE4aWUzTWVWQ1lraS1JZi1fcTJ2SkpWZzJTbVNnUjJSZkEwRmUwb09ybzJu?oc=5",
+      "medio": "Mas Colombia",
+      "fecha": "2026-11-25T20:16:53.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
@@ -192,10 +201,10 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "No va más: Gobierno decide no prorrogar el contrato con Fiduprevisora tras hallazgos en el FOMAG - Notas de Actualidad",
+      "titulo": "No va más: Gobierno decide no prorrogar el contrato con Fiduprevisora tras hallazgos en el FOMAG - notasdeactualidad.com",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFQwSFN4SzBCYi00TUpjd2pDclY5ZnJXWFRUS0JEQ3ZCMWhZOExRYjJQTGVGUGg1Uks4MWlWMnRlcG5EMEdEbVRxUTNtVVF6cGFITG1pWVR6c05SSDMzSy05M2hTSFFWXzl2TGJFV202c0xMd3ZIdjY5dTFoNDBjaTdPb2VybUMzME50aExQMlU2b3hYMXp1dGlSaU",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFQwSFN4SzBCYi00TUpjd2pDclY5ZnJXWFRUS0JEQ3ZCMWhZOExRYjJQTGVGUGg1Uks4MWlWMnRlcG5EMEdEbVRxUTNtVVF6cGFITG1pWVR6c05SSDMzSy05M2hTSFFWXzl2TGJFV202c0xMd3ZIdjY5dTFoNDBjaTdPb2VybUMzME50aExQMlU2b3hYMXp1dGlSaUI4X3JxZDdpS0NRSnBLY1JvU3g3cEd6OEFiNVQ3UjRGUC04ckhkd2xx?oc=5",
-      "medio": "Notas de Actualidad",
+      "medio": "notasdeactualidad.com",
       "fecha": "2026-11-25T01:30:06.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -208,6 +217,15 @@
       "fecha": "2026-11-24T18:26:24.000Z",
       "imagen": "",
       "tema": "Fomag"
+    },
+    {
+      "titulo": "El magisterio realiza manifestación en Bogotá por fallas en la atención en salud - canalcampotv.com",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHpDU1FKaVMwSGtYdkttdU5PNkVzMERtRzhnSFlYa3pvVjFlbmZzOXkxbER1WGpZM1FBYkNlNXBWMHZVd0JUVl9ILUQ1a3E5OXJUZklyYkdmeUE1YW5RZHhXVXV3RXVJUUJkOE5hYXk3T0EyX3J4RmFQeHhSOUh5dl9FWEFPYVhZRE00TmdwdTh5WXNsSXpYOUhSVH",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHpDU1FKaVMwSGtYdkttdU5PNkVzMERtRzhnSFlYa3pvVjFlbmZzOXkxbER1WGpZM1FBYkNlNXBWMHZVd0JUVl9ILUQ1a3E5OXJUZklyYkdmeUE1YW5RZHhXVXV3RXVJUUJkOE5hYXk3T0EyX3J4RmFQeHhSOUh5dl9FWEFPYVhZRE00TmdwdTh5WXNsSXpYOUhSVHotWldTR3NENUZhN1NROFotWHZKTTNWdzRnRGZZ?oc=5",
+      "medio": "canalcampotv.com",
+      "fecha": "2026-11-23T20:44:03.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Bloqueos hoy en Bogotá: protesta de maestros en la calle 72 genera desvíos en rutas del SITP - Minuto60",
@@ -318,13 +336,13 @@
       "tema": "salud del magisterio"
     },
     {
-      "titulo": "FOMAG garantiza continuidad en la entrega de medicamentos y avanza en acuerdos con hospitales del Atlántico",
-      "resumen": "La entidad aseguró que se mantiene la prestación de los servicios de salud y que no habrá cambios en los gestores farmacéuticos ni en los prestadores ...",
-      "link": "https://www.lafm.com.co/sociedad/fomag-salud-maestros-criusis-dificultades-docentes-atencion-medicamentos-417821",
+      "titulo": "FOMAG garantiza continuidad en la entrega de medicamentos y avanza en acuerdos con hospitales del Atlántico - La FM",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmlRNF81OXBwY215NUI3T1JZSGhzZE5IQ3JWQk5XaS1iNXpjcms4bUxQV3czZ1dMb1pyMEVhVENSQWd5cUFhd2prMXlBank4UEYwN0w3X1E1MUxWcV95MGhyN0s0SVBDMHo1bWhLRFNOZTBHeVdyY1FJZmU2THE5MjdjSDN0R1EzVnBXak5nUWoxRU5HU0pMQTdzOD",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmlRNF81OXBwY215NUI3T1JZSGhzZE5IQ3JWQk5XaS1iNXpjcms4bUxQV3czZ1dMb1pyMEVhVENSQWd5cUFhd2prMXlBank4UEYwN0w3X1E1MUxWcV95MGhyN0s0SVBDMHo1bWhLRFNOZTBHeVdyY1FJZmU2THE5MjdjSDN0R1EzVnBXak5nUWoxRU5HU0pMQTdzODdtTk1GbVNxd29HSlZWQlZFRW54NTJ30gGyAUFVX3lxTFBDSWcycDNfV1l4WEdScWlqbHlYaWE2TmVLZlVmM3VqelJvdkdiXzNKMlJjNEdCdjRpa0FpOTNQU2pNMmJ2Zkc2SG1pOFR3LWtOQTVZcGFaNmJuRnlyNVJQZEozUUtiN0dOdzJ1MzE0Nmt3TEsxMmJkQnVNMldycldFSXVXRHh1Z1lPcG84T3AteG1udExzTDdFYlh1OWlmWEhGNkNkLVVHb0Q2WVVVQzdDdGc?oc=5",
       "medio": "La FM",
-      "fecha": "2026-11-20T02:31:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.whY4IXSrDdOq9Rbteok7aQ&pid=News",
-      "tema": "salud del magisterio"
+      "fecha": "2026-11-20T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
     },
     {
       "titulo": "Salud y Magisterio se alían para movilizarse por sus demandas - El País Tarija",
@@ -360,7 +378,16 @@
       "medio": "ELHERALDO.CO",
       "fecha": "2026-11-19T08:00:00.000Z",
       "imagen": "",
-      "tema": "salud del magisterio"
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Docentes en Medellín madrugan y hacen largas filas para reclamar medicamentos ante fallas del Fomag - Telemedellín",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9HSms0VE5ua2N6d0poekNkU1ZGb0pkTHJ4dVdrTlhacDJhLUcwYlBNUVA1bURCSUhmeHZaaW1jeWZjQWE2N0YwZldVamp4V2dzdUY0QXJVT0F2aDlfMEdaNzZsQWlKcVhmNDNTblhYRVlMUTVoV0o0MXlxUXEyWE0?oc=5\" target=\"_blank\">Docentes en Mede",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HSms0VE5ua2N6d0poekNkU1ZGb0pkTHJ4dVdrTlhacDJhLUcwYlBNUVA1bURCSUhmeHZaaW1jeWZjQWE2N0YwZldVamp4V2dzdUY0QXJVT0F2aDlfMEdaNzZsQWlKcVhmNDNTblhYRVlMUTVoV0o0MXlxUXEyWE0?oc=5",
+      "medio": "Telemedellín",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
     },
     {
       "titulo": "\"FECODE no votó ese cambio\": Ruth Fernández cuestiona el modelo de salud del magisterio - Blu Radio",
@@ -378,25 +405,7 @@
       "medio": "Blu Radio",
       "fecha": "2026-11-19T07:06:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.WMUvdhjNGqYwQ3U2EiQivg&pid=News",
-      "tema": "Fecode Fomag"
-    },
-    {
-      "titulo": "Docentes en Medellín madrugan y hacen largas filas para reclamar medicamentos ante fallas del Fomag",
-      "resumen": "Desde las 4 de la mañana llegaron muchos de estos maestros para alcanzar uno de los 500 turnos que entregan por día en este dispensario del Fomag en Maracaibo ...",
-      "link": "https://telemedellin.tv/largas-filas-docentes-fomag-reclamar-medicamentos/",
-      "medio": "Telemedellín",
-      "fecha": "2026-11-18T21:25:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.6Nn16fg8dGjUDc-9QCF54g&pid=News",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "¿Quién es Maybeline Rojas, nueva vicepresidenta del Fomag? - Kienyke",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHJ1UjFTaDRIU0RULURGM0t6T3NNTmRjdTNKZjhWd1l6WnZfNzRPczBwRVJhVmZIamdvS01NN1N6LWRLV0VjOXhEUGV3RGszNTFBYS1HQVJsUmU5Yl83WmNaaVZhTHU1aDJrWkJGendTMzZIMVY3SE9talBZLXBIeFZkRUMyWkFVZWxfSFJ3?oc=5\" target=\"_bl",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHJ1UjFTaDRIU0RULURGM0t6T3NNTmRjdTNKZjhWd1l6WnZfNzRPczBwRVJhVmZIamdvS01NN1N6LWRLV0VjOXhEUGV3RGszNTFBYS1HQVJsUmU5Yl83WmNaaVZhTHU1aDJrWkJGendTMzZIMVY3SE9talBZLXBIeFZkRUMyWkFVZWxfSFJ3?oc=5",
-      "medio": "Kienyke",
-      "fecha": "2026-11-18T20:30:11.000Z",
-      "imagen": "",
-      "tema": "Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Alberto Mario Vergara Puccini asume la presidencia de la Fiduprevisora y Maybeline Rojas llega al Fomag - LA RAZÓN.CO",
@@ -415,15 +424,6 @@
       "fecha": "2026-11-18T15:44:25.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "Renovación en la cúpula de la Fiduprevisora y el Fomag: llegan nuevos directivos - Hora 13 Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNWlZrWTc2dzBvZ3FHbzJQcFppMDlJOW8yUjNsODJCWkZmM3Zhb3gweG9FUDE0R0lna0pMcUZYbUVEbmVyRWhOUWVpQV8tYVg5RFZjVWNNWDJlX3g1clhuaHJmd0xQSEV1WVRuUm1OV2tfeldhYk84bWJtT2FFNkxJMFE3Q0FwbkdrNEJJNkkwUDVlZ3FURW5LRUJYdF",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlZrWTc2dzBvZ3FHbzJQcFppMDlJOW8yUjNsODJCWkZmM3Zhb3gweG9FUDE0R0lna0pMcUZYbUVEbmVyRWhOUWVpQV8tYVg5RFZjVWNNWDJlX3g1clhuaHJmd0xQSEV1WVRuUm1OV2tfeldhYk84bWJtT2FFNkxJMFE3Q0FwbkdrNEJJNkkwUDVlZ3FURW5LRUJYdFZsdw?oc=5",
-      "medio": "Hora 13 Noticias",
-      "fecha": "2026-11-18T13:26:06.000Z",
-      "imagen": "",
-      "tema": "Fomag"
     },
     {
       "titulo": "¿Quién es Maybeline Rojas, nueva vicepresidenta del Fomag?",
@@ -466,6 +466,24 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPajZtcEtoYzdaRTdJMnRWQ0tRRGljaEpSeVlYeFhKTTZDT2xxaXpPNGdyZ2VRZGI3dTNjcFpaY2pmdW5NWTNFMENIV3AtX0VMTl9YRXZLOXltZElUTmRkVGppY0NXV1dNX0ZBVG5Wc3kwd0EtNHN2RHI0c0dvM1ZndU9XMnNoaTFYT21HekFNY0tRYnBPT0RveVVlcn",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPajZtcEtoYzdaRTdJMnRWQ0tRRGljaEpSeVlYeFhKTTZDT2xxaXpPNGdyZ2VRZGI3dTNjcFpaY2pmdW5NWTNFMENIV3AtX0VMTl9YRXZLOXltZElUTmRkVGppY0NXV1dNX0ZBVG5Wc3kwd0EtNHN2RHI0c0dvM1ZndU9XMnNoaTFYT21HekFNY0tRYnBPT0RveVVlcnV1YUlVeWZzQjJyWjVRM0taSm1oYVRZVWlaY3phUU5vWVhYVHY5dDY0M3NZTUpnYjJEVW_SAeMBQVVfeXFMUEt4cm5hYnlzZU84eHI3WjhnV2xVLXJzV3RCS1gzRS02MzNMY19GYm1HdEt2eHpOUlJILWF4RElubDhZdkloNjBXMU4zd2pEeU5UUXVHU0R0NHduMkxMNlBUSm9XbW5JRGpCSmlLNWxGTHF2eEN4OE5zcHdzQUJsNlJ6SWpCX1FTTXhISnJXcXVYMEh6V1AteDVjYVFZdVBxUHpkVHZRbjJpS0JZekhtenFRRDN1NUszQWFMQ1psdFJ2OTZMSGViT3VwcTYzcVk4dHRxRWNGclZxdWIwVkkwaE9qbFE?oc=5",
       "medio": "Caracol Radio",
+      "fecha": "2026-11-18T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "¿Quién es Maybeline Rojas, nueva vicepresidenta del Fomag? - Kienyke",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHJ1UjFTaDRIU0RULURGM0t6T3NNTmRjdTNKZjhWd1l6WnZfNzRPczBwRVJhVmZIamdvS01NN1N6LWRLV0VjOXhEUGV3RGszNTFBYS1HQVJsUmU5Yl83WmNaaVZhTHU1aDJrWkJGendTMzZIMVY3SE9talBZLXBIeFZkRUMyWkFVZWxfSFJ3?oc=5\" target=\"_bl",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHJ1UjFTaDRIU0RULURGM0t6T3NNTmRjdTNKZjhWd1l6WnZfNzRPczBwRVJhVmZIamdvS01NN1N6LWRLV0VjOXhEUGV3RGszNTFBYS1HQVJsUmU5Yl83WmNaaVZhTHU1aDJrWkJGendTMzZIMVY3SE9talBZLXBIeFZkRUMyWkFVZWxfSFJ3?oc=5",
+      "medio": "Kienyke",
+      "fecha": "2026-11-18T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Renovación en la cúpula de la Fiduprevisora y el Fomag: llegan nuevos directivos - Hora 13 Noticias",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNWlZrWTc2dzBvZ3FHbzJQcFppMDlJOW8yUjNsODJCWkZmM3Zhb3gweG9FUDE0R0lna0pMcUZYbUVEbmVyRWhOUWVpQV8tYVg5RFZjVWNNWDJlX3g1clhuaHJmd0xQSEV1WVRuUm1OV2tfeldhYk84bWJtT2FFNkxJMFE3Q0FwbkdrNEJJNkkwUDVlZ3FURW5LRUJYdF",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlZrWTc2dzBvZ3FHbzJQcFppMDlJOW8yUjNsODJCWkZmM3Zhb3gweG9FUDE0R0lna0pMcUZYbUVEbmVyRWhOUWVpQV8tYVg5RFZjVWNNWDJlX3g1clhuaHJmd0xQSEV1WVRuUm1OV2tfeldhYk84bWJtT2FFNkxJMFE3Q0FwbkdrNEJJNkkwUDVlZ3FURW5LRUJYdFZsdw?oc=5",
+      "medio": "Hora 13 Noticias",
       "fecha": "2026-11-18T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -588,15 +606,6 @@
       "tema": "salud del magisterio"
     },
     {
-      "titulo": "Maestros en Caldas exigen mejoras en sistema de salud y anuncian plantones la próxima semana - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1BCTjFnUmJ0R2R0RVVlT21CWTJnUHN5WkF0WDBmNlNYalhTdmRodHNoR1hhQkhrNjJHRks0Zk9va0VTd2hsbmc0SVp5UWRiTE1WWllXVzdXNjViR3ZsYzJLa2NPcWgxNC1GV0s2ZnhkVUp1VDh5NENaT2lvVUwwdmZfQTR1QllsSVliR2hJNmdOaGdfMGVQTFBpMk",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1BCTjFnUmJ0R2R0RVVlT21CWTJnUHN5WkF0WDBmNlNYalhTdmRodHNoR1hhQkhrNjJHRks0Zk9va0VTd2hsbmc0SVp5UWRiTE1WWllXVzdXNjViR3ZsYzJLa2NPcWgxNC1GV0s2ZnhkVUp1VDh5NENaT2lvVUwwdmZfQTR1QllsSVliR2hJNmdOaGdfMGVQTFBpMktMbFN2VU84bEk4QUFZZWNRTHpMWVVndmpiSjVqODN4VTNnNVJnRXVmbUHSAdoBQVVfeXFMUGpXcUhUamJYZTFGbFZDNlpxZVFjd19vQ1ZMclVjLVkxY0ZhVkp3MVYxWlFwZklDSWhMdTRyLWNLTjhkNEJGZGp5SzVoVXVsdGJHQjNEb1hRRDM5c091eFdfVW0zNEg2QW1qNnJJRDZZNGltdDZqQl9sZEpZVUxWbHgxNEtGdWthY2NrU200a1lwZWJzSWl5aDlQSl9NbUYzWnFTZ0ZRbnhLNGxpcTZLSVg2VThXQ2FoUS1qR1k5MHQ5Q0tmR21nUDV0cG9uUjZ3NkJXSXJjZnRrOUE?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-15T08:00:00.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
       "titulo": "Los 'milagros' en educación: obras por $337.000 millones, alivio a 235.000 usuarios del Icetex y auditoría al Fomag - Portafolio.co",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX00zbllDZjR3NlF5NmxsM2RpY3gxVUJIcXlEWWY4U0MtOUJTZGJrWTRROFZldnFvNFUtLWtWVlJqRmZiR0dnOVVlV0xraDRsRTgwNURZRHhNczNlSDllVVFUQmhXM2NEZzEtRzY5SkdTMl81cnY5TWt3ZDFrd0VhSldNcWpqSGg5UzVTRXh5NkIyb1lPZGgwbUhfTD",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX00zbllDZjR3NlF5NmxsM2RpY3gxVUJIcXlEWWY4U0MtOUJTZGJrWTRROFZldnFvNFUtLWtWVlJqRmZiR0dnOVVlV0xraDRsRTgwNURZRHhNczNlSDllVVFUQmhXM2NEZzEtRzY5SkdTMl81cnY5TWt3ZDFrd0VhSldNcWpqSGg5UzVTRXh5NkIyb1lPZGgwbUhfTDVWenBPeXJoZ0p0czhQNjlQMWp5MHVKMzRHcUIxNDZyekNTV1U0RTZRVE9lMXFOOGpQWGNtMFZRdDI2eE81YV9hSEtZbDZIemY4Q1dTb2VFS2lsSFRfVk3SAfgBQVVfeXFMTnJiSGRpQUZRZG5kUGdIZEpOU0ZBMjZJMkZsTDlEaUh0NEZXbGdNWTlHaXJjZDh2anZ0WjBJbW9KWUtSWTk2ZS1sSGkzVHJmN2hFbTQwcmJqaWVCcWpXNXJSWUw2MDRxdXR2Yy1faDdBM0tGUXpfLXEyVVJLMkhwMWs5b2xHM19nUEpPTEo2UXY5WkM5eFVwQ093NVJrTjgtXzJGdXVKXzdJaFFPWlh0N2NhVmdFRlNlYkJfeWJwNS1WX3Y4M1U1dy00M1hsSHZjZmMyN0NuYlludW83aGRtUFZjMHZwQzZLQTRxUlpFd0VWUEJrcnBKYnc?oc=5",
@@ -604,6 +613,15 @@
       "fecha": "2026-11-15T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
+    },
+    {
+      "titulo": "Maestros en Caldas exigen mejoras en sistema de salud y anuncian plantones la próxima semana - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1BCTjFnUmJ0R2R0RVVlT21CWTJnUHN5WkF0WDBmNlNYalhTdmRodHNoR1hhQkhrNjJHRks0Zk9va0VTd2hsbmc0SVp5UWRiTE1WWllXVzdXNjViR3ZsYzJLa2NPcWgxNC1GV0s2ZnhkVUp1VDh5NENaT2lvVUwwdmZfQTR1QllsSVliR2hJNmdOaGdfMGVQTFBpMk",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1BCTjFnUmJ0R2R0RVVlT21CWTJnUHN5WkF0WDBmNlNYalhTdmRodHNoR1hhQkhrNjJHRks0Zk9va0VTd2hsbmc0SVp5UWRiTE1WWllXVzdXNjViR3ZsYzJLa2NPcWgxNC1GV0s2ZnhkVUp1VDh5NENaT2lvVUwwdmZfQTR1QllsSVliR2hJNmdOaGdfMGVQTFBpMktMbFN2VU84bEk4QUFZZWNRTHpMWVVndmpiSjVqODN4VTNnNVJnRXVmbUHSAdoBQVVfeXFMUGpXcUhUamJYZTFGbFZDNlpxZVFjd19vQ1ZMclVjLVkxY0ZhVkp3MVYxWlFwZklDSWhMdTRyLWNLTjhkNEJGZGp5SzVoVXVsdGJHQjNEb1hRRDM5c091eFdfVW0zNEg2QW1qNnJJRDZZNGltdDZqQl9sZEpZVUxWbHgxNEtGdWthY2NrU200a1lwZWJzSWl5aDlQSl9NbUYzWnFTZ0ZRbnhLNGxpcTZLSVg2VThXQ2FoUS1qR1k5MHQ5Q0tmR21nUDV0cG9uUjZ3NkJXSXJjZnRrOUE?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-11-15T08:00:00.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Trabajadores, Gremios de salud, magisterio, Universidad y Maestros anuncian paro de 12 horas para el 16 de noviembre - Diario La Calle",
@@ -696,15 +714,6 @@
       "tema": "Fecode Fomag"
     },
     {
-      "titulo": "Supersalud prende alarmas por atención en salud de militares y docentes: Sanidad Militar y Fomag, bajo revisión",
-      "resumen": "Las quejas de usuarios y las alertas de veedurías ciudadanas motivaron nuevas actuaciones de inspección sobre los servicios de salud de militares y docentes. Sígale el pulso a la salud en Discover: ...",
-      "link": "https://www.semana.com/salud/articulo/supersalud-prende-alarmas-por-atencion-en-salud-de-militares-y-docentes-sanidad-militar-y-fomag-bajo-revision/202657/",
-      "medio": "Semana",
-      "fecha": "2026-11-12T10:02:00.000Z",
-      "imagen": "",
-      "tema": "Fomag Nueva EPS docentes"
-    },
-    {
       "titulo": "Supersalud intensifica vigilancia a Sanidad Militar y revisa deficiencias en la atención del FOMAG - consultorsalud",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFB4SlhlclBYekpoZ2h6cmR1UEZ3RFFpalp3d1NZVnY2YndBZ0NnOHZLejZsY0tmLXhCNzlUQ0drdjZhbUo5bC1CYkt4Rjc4Qk9NYklUQ1A2eE13UmpZdkVUUWxpbHJsT2kzU3NPNE9LRjFiR3hjTWxGVVRMTQ?oc=5\" target=\"_blank\">Supersalud intensific",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4SlhlclBYekpoZ2h6cmR1UEZ3RFFpalp3d1NZVnY2YndBZ0NnOHZLejZsY0tmLXhCNzlUQ0drdjZhbUo5bC1CYkt4Rjc4Qk9NYklUQ1A2eE13UmpZdkVUUWxpbHJsT2kzU3NPNE9LRjFiR3hjTWxGVVRMTQ?oc=5",
@@ -712,15 +721,6 @@
       "fecha": "2026-11-12T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
-    },
-    {
-      "titulo": "Fecode advierte sobre continuidad del servicio de salud tras liquidación del fideicomiso del FOMAG - BusinessCol.com",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOV3RVcGpHZlpHU3U5YWNFeGptR0FMbGRrc25MemozWjhNUDM2dWlRY1pLUV9MTVVZSktqMFRXa0xDVGJ3RlJIVjBFME0xampwLW1QbjZWWGhndUZiOWZZbnhFTkdSWWdkdXgxTGkzV0VXa2pfS082eERoUkdOd2tsdzFfN0l5dmJKQWx2dFA0N2dHTmV4bGpBVDhPbU",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV3RVcGpHZlpHU3U5YWNFeGptR0FMbGRrc25MemozWjhNUDM2dWlRY1pLUV9MTVVZSktqMFRXa0xDVGJ3RlJIVjBFME0xampwLW1QbjZWWGhndUZiOWZZbnhFTkdSWWdkdXgxTGkzV0VXa2pfS082eERoUkdOd2tsdzFfN0l5dmJKQWx2dFA0N2dHTmV4bGpBVDhPbUc1ckNjTGdPejBHTm8zTk9FcHVYQkdEZnc1b0I3MkZsQnlGOFpHeEF0MUE?oc=5",
-      "medio": "BusinessCol.com",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fecode Fomag"
     }
   ]
 }
