@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-11-30T09:18:56.676Z",
+  "actualizado": "2026-11-30T22:48:18.718Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Los afiliados a este régimen ya tienen servicios en el SES Hospital Universitario de Caldas: lea las novedades",
+      "resumen": "El SES Hospital Universitario de Caldas informó que, desde este 30 de noviembre, queda habilitada la prestación de servicios en la institución para usuarios del Fondo Nacional de Prestaciones Sociales ...",
+      "link": "https://www.lapatria.com/salud/los-afiliados-este-regimen-ya-tienen-servicios-en-el-ses-hospital-universitario-de-caldas-lea",
+      "medio": "La Patria",
+      "fecha": "2026-11-30T13:22:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-X6WQ8N9EAcX3WkUj4-lKw&pid=News",
+      "tema": "Fomag"
+    },
     {
       "titulo": "SEP consolida nueva etapa educativa con lectura, salud y bienestar; reconoce participación del magisterio - Impulso Informativo |",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGNsbW1YLTdJT2NaNXQtOFk5UFBvNk9SS2x3OUZDNExsX2gza2ZzeEJrN2xrcG1EX2RSOFJObFVaUkRnMnpKQzdrc3d0X3ZhcnZTZ0lxZkhnQnhkaHRZbWV5UXdXYTdIa3lhcy1qOW02WWpWM2dudHZrOXNlLUsyNFBGQUZuQjVfa0t5blhoZHJETHlmc1NBcmw2YV",
@@ -405,7 +414,7 @@
       "medio": "Blu Radio",
       "fecha": "2026-11-19T07:06:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.WMUvdhjNGqYwQ3U2EiQivg&pid=News",
-      "tema": "salud del magisterio"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Alberto Mario Vergara Puccini asume la presidencia de la Fiduprevisora y Maybeline Rojas llega al Fomag - LA RAZÓN.CO",
@@ -712,15 +721,6 @@
       "fecha": "2026-11-12T10:42:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.FoTJ7Q8zAFYDN78dtzH1bA&pid=News",
       "tema": "Fecode Fomag"
-    },
-    {
-      "titulo": "Supersalud intensifica vigilancia a Sanidad Militar y revisa deficiencias en la atención del FOMAG - consultorsalud",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFB4SlhlclBYekpoZ2h6cmR1UEZ3RFFpalp3d1NZVnY2YndBZ0NnOHZLejZsY0tmLXhCNzlUQ0drdjZhbUo5bC1CYkt4Rjc4Qk9NYklUQ1A2eE13UmpZdkVUUWxpbHJsT2kzU3NPNE9LRjFiR3hjTWxGVVRMTQ?oc=5\" target=\"_blank\">Supersalud intensific",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4SlhlclBYekpoZ2h6cmR1UEZ3RFFpalp3d1NZVnY2YndBZ0NnOHZLejZsY0tmLXhCNzlUQ0drdjZhbUo5bC1CYkt4Rjc4Qk9NYklUQ1A2eE13UmpZdkVUUWxpbHJsT2kzU3NPNE9LRjFiR3hjTWxGVVRMTQ?oc=5",
-      "medio": "consultorsalud",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
     }
   ]
 }
