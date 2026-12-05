@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T23:25:18.498Z",
+  "actualizado": "2026-12-05T04:35:31.617Z",
   "total": 80,
   "noticias": [
     {
@@ -8,6 +8,15 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaG5yaF9lcmJ2b2Y5UUFZLWhBT1ZRcld0ZjNkTS1pckY0YW1UUW5yRC1nY1RNdzlPbDhrLThCRDMzNzJ6SGtJVTUxSUFEUE5LdHR3T2psTlQzWmZhZ09XU0FBRm5uaGc0eHMyeGs5bllqOVhpOWlkQVctUkEtdmpVWGlHZmlNVXVjYUd0RWVscDk0QdIBnAFBVV95cUxPdFRzd3d5MEh1V29LNXM5MjdXbzNTNXFyc2xBNzBQTVhJemE5S3BmMVNpWld4eDg3cE9JUEJCVmVEb1E1dmUtOWFpNjNkRnJZNEN4dmNtWkN6RE1ldlQ1N3RHMGh2eEY0cnFSQ3lURklWN3Q3d2JPZGlBeTllOWlMeWJYd0VFY01COEZ6UlFyRXdTNXpPM2FoTXNDSU0?oc=5",
       "medio": "Diario Occidente",
       "fecha": "2026-12-04T23:08:06.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Christus Colombia suspende servicios del FOMAG en Cali y Palmira: ¿qué deben hacer los usuarios?",
+      "resumen": "FOMAG: Christus Colombia suspende citas ambulatorias y programadas en Cali y Palmira; siguen urgencias y hospitalizados.",
+      "link": "https://occidente.co/regionales/valle-del-cauca/fomag-suspenden-citas-en-cali-y-palmira/",
+      "medio": "Diario Occidente",
+      "fecha": "2026-12-04T13:15:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
@@ -192,11 +201,11 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "El Fomag y Sanidad Militar deberán entregar más de 15 mil 500 medicamentos pendientes y corregir fallas - La Patria",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1Z1UnpGTUtuUC02SnhQM0h2bzRManVkSGNNTjVzRXc?oc=5",
-      "medio": "La Patria",
-      "fecha": "2026-11-25T23:20:00.000Z",
+      "titulo": "Supersalud exige respuestas al Fomag y Sanidad Militar: 34 compromisos para corregir - Blu Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUE",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUEVTWVFYNV9qanRSSnpGYVB4aDBJWjJvRWJsekhZTzlz0gHIAUFVX3lxTE5WOUpzSkVGbjJnNWQ4QUlCRjlISFJ2SDVvd0pDR2xtbm5ENDRIOGZUR29lTmNxMkkwTGk4b3dkdHYxUC1ReFlyNjExRU4xWVpwckZiekgySlRORkZ3MEJKOFJLd0ZyOUhGdkdyWTFYa1RuWnZmUTJ1c0dqcTAyaXVzRDd1SFUyaHFldlNuZjBWQU42UElHLWY1ekdkV282UkVZZFFYTTBtM21PdEFwYnNOZkV0ZEZXMGtzVlphcElnZ1RsbTRCblJQ?oc=5",
+      "medio": "Blu Radio",
+      "fecha": "2026-11-25T22:18:54.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
@@ -264,12 +273,12 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud exige respuestas al Fomag y Sanidad Militar: 34 compromisos para corregir",
-      "resumen": "El Fomag deberá resolver más de 14.500 medicamentos pendientes, mientras Sanidad Militar tendrá que responder 480 reclamaciones y entregar 1.019 medicamentos.",
-      "link": "https://www.bluradio.com/salud/supersalud-exige-respuestas-al-fomag-y-sanidad-militar-34-compromisos-para-corregir-rg10",
-      "medio": "Blu Radio",
-      "fecha": "2026-11-25T14:19:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.LjQFoudtkPWAU_ofTS0bfg&pid=News",
+      "titulo": "El Fomag y Sanidad Militar deberán entregar más de 15 mil 500 medicamentos pendientes y corregir fallas",
+      "resumen": "Entre los 19 compromisos establecidos se encuentran la entrega de más de 14 mil 500 medicamentos pendientes, mejorar la atención de pacientes con enfermedades crónicas y de alto costo, fortalecer las ...",
+      "link": "https://www.lapatria.com/salud/el-fomag-y-sanidad-militar-deberan-entregar-mas-de-15-mil-500-medicamentos-pendientes-y",
+      "medio": "La Patria",
+      "fecha": "2026-11-25T15:20:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.5Y49QtpYjKwU27XfF7EdAg&pid=News",
       "tema": "Fomag"
     },
     {
@@ -471,15 +480,6 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Docentes en Medellín madrugan y hacen largas filas para reclamar medicamentos ante fallas del Fomag - Telemedellín",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9HSms0VE5ua2N6d0poekNkU1ZGb0pkTHJ4dVdrTlhacDJhLUcwYlBNUVA1bURCSUhmeHZaaW1jeWZjQWE2N0YwZldVamp4V2dzdUY0QXJVT0F2aDlfMEdaNzZsQWlKcVhmNDNTblhYRVlMUTVoV0o0MXlxUXEyWE0?oc=5\" target=\"_blank\">Docentes en Mede",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HSms0VE5ua2N6d0poekNkU1ZGb0pkTHJ4dVdrTlhacDJhLUcwYlBNUVA1bURCSUhmeHZaaW1jeWZjQWE2N0YwZldVamp4V2dzdUY0QXJVT0F2aDlfMEdaNzZsQWlKcVhmNDNTblhYRVlMUTVoV0o0MXlxUXEyWE0?oc=5",
-      "medio": "Telemedellín",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
       "titulo": "\"FECODE no votó ese cambio\": Ruth Fernández cuestiona el modelo de salud del magisterio - Blu Radio",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTk1MTQ5bjJwWkQzUTkzdzBjMkl4UDZEd2cyamNscmQ2RVlybzZyNmZnU1JfeXZYS0VLdzhrMmoyWnNyUkYwdE9iUVc2R3BrSFFsNlpmT1RfcE0xejlZbUhDc0RzejFnYTFlNnVUOVl5eFFhSUdjMDhmTHNabC1XV3VPTm5iR1FtQzU4Ylg5bHZ0c2xXaUduN254WT",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTk1MTQ5bjJwWkQzUTkzdzBjMkl4UDZEd2cyamNscmQ2RVlybzZyNmZnU1JfeXZYS0VLdzhrMmoyWnNyUkYwdE9iUVc2R3BrSFFsNlpmT1RfcE0xejlZbUhDc0RzejFnYTFlNnVUOVl5eFFhSUdjMDhmTHNabC1XV3VPTm5iR1FtQzU4Ylg5bHZ0c2xXaUduN254WTVkME1tVHp6MGMwZVgzeUVBMjNzT2s0MDNOei1hSGp1edIBygFBVV95cUxQM3N2VVVLTnB3eVBlZDExV2NyeHZLMzkzbGdfYmNrUFJfLVp5ZTR6S1FuWVQ0RjFXRjVIaXc2UmFfSTBvaWNRTGlnZXFNM1dUS2U0YWFkdlp2TFRpWjlZcmZFYklEV1pxRGYzSFZrMmJOVGNGVnhLU1FlcThjWk5Pa1pOUFJzd2w5TE9TdVpsSW9tZ3YzbDhYQ1ZEZzFMTXV5RDlFaUJ2MUFtYThqYWVwUk5EQlpTeVltWmx3clJtVGUtMGUyUzIzVWdn?oc=5",
@@ -487,6 +487,15 @@
       "fecha": "2026-11-19T08:00:00.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "Docentes en Medellín madrugan y hacen largas filas para reclamar medicamentos ante fallas del Fomag - Telemedellín",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9HSms0VE5ua2N6d0poekNkU1ZGb0pkTHJ4dVdrTlhacDJhLUcwYlBNUVA1bURCSUhmeHZaaW1jeWZjQWE2N0YwZldVamp4V2dzdUY0QXJVT0F2aDlfMEdaNzZsQWlKcVhmNDNTblhYRVlMUTVoV0o0MXlxUXEyWE0?oc=5\" target=\"_blank\">Docentes en Mede",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HSms0VE5ua2N6d0poekNkU1ZGb0pkTHJ4dVdrTlhacDJhLUcwYlBNUVA1bURCSUhmeHZaaW1jeWZjQWE2N0YwZldVamp4V2dzdUY0QXJVT0F2aDlfMEdaNzZsQWlKcVhmNDNTblhYRVlMUTVoV0o0MXlxUXEyWE0?oc=5",
+      "medio": "Telemedellín",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
     },
     {
       "titulo": "\"FECODE no votó ese cambio\": Rut Fernández cuestiona el modelo de salud del magisterio",
@@ -709,15 +718,6 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxNYnRuVEc2Z25KNkVKVUlMS2x3TW9xOWJuYmR3SXN0eWVoQWRVOVVkX3M5TVBUUUgtaTRxcDlubGZ5R0NzbEtacEttVThXM0FmWkdZM2NZQ2pFOUpHUmZudVRLcmk1Y1lQMnFsQVNLRVR5R29XZnRBbUE5UUdsVmJlRVozTDVBWXlKLUxEUjNTb1h5bjVoWC1XZkdweE",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYnRuVEc2Z25KNkVKVUlMS2x3TW9xOWJuYmR3SXN0eWVoQWRVOVVkX3M5TVBUUUgtaTRxcDlubGZ5R0NzbEtacEttVThXM0FmWkdZM2NZQ2pFOUpHUmZudVRLcmk1Y1lQMnFsQVNLRVR5R29XZnRBbUE5UUdsVmJlRVozTDVBWXlKLUxEUjNTb1h5bjVoWC1XZkdweEwyUUNlOHFKNVdoMkNpcTlseFBOTjlFblo3eGZlaWVacG91Q2FHQS1zRU1oN3hVUXFBb0hCSmlBOHVRN2Vka0hOTFBqSVI1LUdQTW5qdGREejlTRk85MldlTnk1NGdabjZxVkIySWZMQW5qWnBaQ2prREMwZA?oc=5",
       "medio": "Ministerio de Educación Nacional",
-      "fecha": "2026-11-15T08:00:00.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "Maestros en Caldas exigen mejoras en sistema de salud y anuncian plantones la próxima semana - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1BCTjFnUmJ0R2R0RVVlT21CWTJnUHN5WkF0WDBmNlNYalhTdmRodHNoR1hhQkhrNjJHRks0Zk9va0VTd2hsbmc0SVp5UWRiTE1WWllXVzdXNjViR3ZsYzJLa2NPcWgxNC1GV0s2ZnhkVUp1VDh5NENaT2lvVUwwdmZfQTR1QllsSVliR2hJNmdOaGdfMGVQTFBpMk",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1BCTjFnUmJ0R2R0RVVlT21CWTJnUHN5WkF0WDBmNlNYalhTdmRodHNoR1hhQkhrNjJHRks0Zk9va0VTd2hsbmc0SVp5UWRiTE1WWllXVzdXNjViR3ZsYzJLa2NPcWgxNC1GV0s2ZnhkVUp1VDh5NENaT2lvVUwwdmZfQTR1QllsSVliR2hJNmdOaGdfMGVQTFBpMktMbFN2VU84bEk4QUFZZWNRTHpMWVVndmpiSjVqODN4VTNnNVJnRXVmbUHSAdoBQVVfeXFMUGpXcUhUamJYZTFGbFZDNlpxZVFjd19vQ1ZMclVjLVkxY0ZhVkp3MVYxWlFwZklDSWhMdTRyLWNLTjhkNEJGZGp5SzVoVXVsdGJHQjNEb1hRRDM5c091eFdfVW0zNEg2QW1qNnJJRDZZNGltdDZqQl9sZEpZVUxWbHgxNEtGdWthY2NrU200a1lwZWJzSWl5aDlQSl9NbUYzWnFTZ0ZRbnhLNGxpcTZLSVg2VThXQ2FoUS1qR1k5MHQ5Q0tmR21nUDV0cG9uUjZ3NkJXSXJjZnRrOUE?oc=5",
-      "medio": "Caracol Radio",
       "fecha": "2026-11-15T08:00:00.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
