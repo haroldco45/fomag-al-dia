@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-06T11:15:24.362Z",
+  "actualizado": "2026-12-06T19:26:31.438Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Docentes sin citas médicas en Cali: CHRISTUS suspende servicios - CW+",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVFZNUNwdTkzT1FlQlgweHJrdktWb015Wmx4ck8zQlM3ZVRtd1Nuc0xuQklCUjIwVmVleVc2djJjR04zUmpCUThBdFZHRjkxUmRiTmpOcGltNXZPQVI4a3B6UjYxZmpvLW5SQ0RzNWN0LU51QUdLcE9qT0hSXzdfczdiek1reklaVXZJa3JoY3h1QTJ4SmJTQzlLcm",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVFZNUNwdTkzT1FlQlgweHJrdktWb015Wmx4ck8zQlM3ZVRtd1Nuc0xuQklCUjIwVmVleVc2djJjR04zUmpCUThBdFZHRjkxUmRiTmpOcGltNXZPQVI4a3B6UjYxZmpvLW5SQ0RzNWN0LU51QUdLcE9qT0hSXzdfczdiek1reklaVXZJa3JoY3h1QTJ4SmJTQzlLcmZxaVI1?oc=5",
+      "medio": "CW+",
+      "fecha": "2026-12-06T19:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "CHRISTUS suspende servicios a docentes del FOMAG en las clínicas Farallones y Palma Real",
+      "resumen": "Eso sí, no todo se cerró. La prestadora informó que mantendrá habilitados los servicios de urgencias en ambas clínicas. Además, los pacientes hospitalizados seguirán recibiendo atención hasta que les ...",
+      "link": "https://cwmas.com.co/suroccidente/valle/2026/12/06/docentes-fomag-cali-christus-suspende-servicios/",
+      "medio": "cwmas",
+      "fecha": "2026-12-06T10:59:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.fSrlVjfL0hK6nF3FMcTryQ&pid=News",
+      "tema": "Fomag"
+    },
     {
       "titulo": "Sheinbaum enfrenta protesta magisterial y entrega obras de salud",
       "resumen": "Oaxaca.- Entre protestas del magisterio, reclamos laborales y anuncios de inversión, la presidenta Claudia Sheinbaum Pardo realizó una gira de trabajo por la Sierra de Juárez, donde inauguró un centro ...",
@@ -44,6 +62,15 @@
       "link": "https://occidente.co/regionales/valle-del-cauca/fomag-suspenden-citas-en-cali-y-palmira/",
       "medio": "Diario Occidente",
       "fecha": "2026-12-04T13:15:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "| Christus-Colombia-suspende-servicios-del-FOMAG-en-Cali-y-Palmira--¿qué-deben-hacer-los-usuarios- - Diario Occidente",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingJBVV95cUxNR0FVVTJUT29ZQWhYMmhwdGZiMlFTbnlqWEYxbWR4VVBJZlJJV005RjgtSWt2VmFlT0hOR3JGSWxNdTQ0RzF1cGl2ZDM1S0R6VDdBbFhJNzVzUVBUUm1MM05WWHBidGtFQTlJdC16bVFKRnF5NEZjTFVBVWZ5aUZ3VnI4LTN4aTVzb3JydjdNQXdhOE5DWEs2Y1M4Qk",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNR0FVVTJUT29ZQWhYMmhwdGZiMlFTbnlqWEYxbWR4VVBJZlJJV005RjgtSWt2VmFlT0hOR3JGSWxNdTQ0RzF1cGl2ZDM1S0R6VDdBbFhJNzVzUVBUUm1MM05WWHBidGtFQTlJdC16bVFKRnF5NEZjTFVBVWZ5aUZ3VnI4LTN4aTVzb3JydjdNQXdhOE5DWEs2Y1M4QkltNld3Yk1SSWY4Sm12MXBod0dFVEJnbThka01ieXFvNTMxZXlwX09hZ0N6dkhSalM3Tl9Za2FYRk5RcnJCbW5maGJKOXJKQ2drYUNyRUFFeFhqMlNfYXFaWmNuN0w3ZEtRMkItOEpkLVRKVnR3YXduTmc3di15TExIQ0xNcmZHc3d30gGoAkFVX3lxTE9hNlJUa21FSDUyZVJRazhvTlNjWV9Xc29ybHR5T09YcFNTQ1p6WUs0V1NRWHRJZDNER2pxUXppb2NJUkhkVy16dGVaQkstME1sWm0tTGtTRlhNVEtnU3hzOERwQk14OFVkV3AyWVhGOGh5WEVTLVB4QkFKQUVtOWo4aXNXLXlhN3czWTBUY2U5NlpqckJMbDRoLUkxcEowR3BBR2JHaE15VjVUSXJubWZQYXVvRHJ0REE0WjZLMzlSTmhCTGFNRjhUR21PZHJKQVJsVWlobFlNVVpRZXBwNEtiSG5kTFJIa3VrZDlISDliWmthY3pyZW1aakVmM09ob3R3dXhsZzZOa0dnLURrVURmckdZakVoUG53eFVTbklET3RGX3BVUVln?oc=5",
+      "medio": "Diario Occidente",
+      "fecha": "2026-12-04T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
@@ -163,6 +190,15 @@
       "fecha": "2026-11-27T17:15:14.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "Régimen especial o de excepción en salud - Gerencie.com",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1uOWZtSko3aE1EU19RN05LRFNZWmYyY0cyRzNUdXZwZEhtN0xhUjlJeEFOWEFhRG44blpaRDVGM0pyVklFLXI2OGVOd0Z0SEI2YVZCR2hhU2pkYUNNRmF4NEhlcmtfS1NDR0UycUpRdmVNZ0JLdXNPbXFB?oc=5\" target=\"_blank\">Régimen especial o de e",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uOWZtSko3aE1EU19RN05LRFNZWmYyY0cyRzNUdXZwZEhtN0xhUjlJeEFOWEFhRG44blpaRDVGM0pyVklFLXI2OGVOd0Z0SEI2YVZCR2hhU2pkYUNNRmF4NEhlcmtfS1NDR0UycUpRdmVNZ0JLdXNPbXFB?oc=5",
+      "medio": "Gerencie.com",
+      "fecha": "2026-11-27T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag Nueva EPS docentes"
     },
     {
       "titulo": "Docentes de Chiapas exigen mejores servicios de Salud, toman Torre Chiapas - Meganoticias.mx",
@@ -684,42 +720,6 @@
       "medio": "Diario del Sur",
       "fecha": "2026-11-17T06:32:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.kIRkYGz7RSI0S1y4mjoRkw&pid=News",
-      "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "Paro nacional de salud y educación: trabajadores rechazan aguinaldos de 150 dólares - El Pitazo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0VtWnVuVVVVZUlJSVRpOHFrRi1HUTlrdzdEMEhCQzFxcDc2eXgwN0xyT0dSU3VWcHJKVlZFTVBlVUFYVjhtUWxFb2s0czlTZ1pJdmZIY3pNeHJGX3pfVkQzY1BPUG1fS2dYblNkMjJWdEJsTVFHOExVN2g4ZWxZT3Y2RGQ4b2NvUWZETHhnOEVwRlpzNmx0UnZ1dz",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0VtWnVuVVVVZUlJSVRpOHFrRi1HUTlrdzdEMEhCQzFxcDc2eXgwN0xyT0dSU3VWcHJKVlZFTVBlVUFYVjhtUWxFb2s0czlTZ1pJdmZIY3pNeHJGX3pfVkQzY1BPUG1fS2dYblNkMjJWdEJsTVFHOExVN2g4ZWxZT3Y2RGQ4b2NvUWZETHhnOEVwRlpzNmx0UnZ1dzk2LVlMeEdoYXBQa2VmaVZQTHctclVLaw?oc=5",
-      "medio": "El Pitazo",
-      "fecha": "2026-11-16T20:47:01.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "Fecode revela las fechas de un nuevo paro en Colombia: afectará a los colegios",
-      "resumen": "La Federación Colombiana de Trabajadores de la Educación confirmó su participación en una jornada de paro nacional para noviembre.",
-      "link": "https://colombia.as.com/actualidad/fecode-revela-las-fechas-de-un-nuevo-paro-en-colombia-afectara-a-los-colegios-f202611-n/",
-      "medio": "AS Colombia",
-      "fecha": "2026-11-16T13:56:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.9gV1ydgHnTTQgGEC4ifx1A&pid=News",
-      "tema": "Fecode Fomag"
-    },
-    {
-      "titulo": "Gremios de salud, educación y jubilados de Monagas protestan en Maturín por mejoras salariales y aguinaldos",
-      "resumen": "La protesta, que partió desde la plaza Piar en Maturín, congregó a diversos sectores laborales de la entidad. La jornada tuvo como epicentro los reclamos por la desmejora en los beneficios económicos ...",
-      "link": "https://laprensademonagas.com/gremios-de-salud-educacion-y-jubilados-de-monagas-protestan-en-maturin-por-mejoras-salariales-y-aguinaldos/",
-      "medio": "laprensademonagas.com",
-      "fecha": "2026-11-16T09:47:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.EGVd1mcQHctID9fLyFUdOA&pid=News",
-      "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "Atentos conductores: maestros protagonizarán dos tomas de Manizales, dos días marcharán por vías principales - La Patria",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2EzdXZ3NkFSZzdzRDJ6bWt4OUQ4OXRFNkdDQk1GUzVZM2gwcVFxTHJqNU1uNmY3dHRFZFM3SE5QN3VZX19mWHhPaDNkdFpqS01veTZZV3JVSkROUnNEVHFYSmk1dkk2bkgwX0JBWVZyNDNWMGtWd1NTTUk5dVV6TjhRRVJoMzBhOHpuX0NCTk5DRDc2aTVDYldPdG",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2EzdXZ3NkFSZzdzRDJ6bWt4OUQ4OXRFNkdDQk1GUzVZM2gwcVFxTHJqNU1uNmY3dHRFZFM3SE5QN3VZX19mWHhPaDNkdFpqS01veTZZV3JVSkROUnNEVHFYSmk1dkk2bkgwX0JBWVZyNDNWMGtWd1NTTUk5dVV6TjhRRVJoMzBhOHpuX0NCTk5DRDc2aTVDYldPdGZWM2g5LXNlNGdiVnA3MDk2Y3NBMHRsOVRQMXFZaFZ2ejZUS2RYQQ?oc=5",
-      "medio": "La Patria",
-      "fecha": "2026-11-16T08:00:00.000Z",
-      "imagen": "",
       "tema": "salud del magisterio"
     }
   ]
