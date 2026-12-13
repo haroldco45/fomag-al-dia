@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T02:09:09.068Z",
+  "actualizado": "2026-12-13T16:21:48.751Z",
   "total": 80,
   "noticias": [
     {
@@ -7,17 +7,26 @@
       "resumen": "La organización sindical anunció nuevas jornadas de movilización en rechazo a los recortes presupuestales, la crisis de salud del magisterio y las medidas que, según advierte, amenazan la educación pú ...",
       "link": "https://www.eluniversal.com.co/colombia/2026/12/12/fecode-anuncia-paro-nacional-de-48-horas-en-enero-de-2027-estas-son-las-fechas/",
       "medio": "El Universal",
-      "fecha": "2026-12-12T18:09:00.000Z",
+      "fecha": "2026-12-13T08:21:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.y3bAJOtTBz7zY710UlgnAg&pid=News",
       "tema": "Fecode Fomag"
     },
     {
-      "titulo": "Hospital Deptal San Vicente de Paúl en Aranzazu - Caldas restringe servicios a afiliados del FOMAG",
-      "resumen": "La decisión se debe al no pago de la cartera y a la falta de conciliación de glosas y devoluciones.",
-      "link": "https://caracol.com.co/2026/12/12/hospital-deptal-san-vicente-de-paul-en-aranzazu-caldas-restringe-servicios-a-afiliados-del-fomag/",
+      "titulo": "Fecode anuncia paro nacional de 48 horas para enero de 2027",
+      "resumen": "La jornada de protesta se realizará el 28 y 29 de enero en rechazo a las medidas del Gobierno sobre educación pública, los recortes presupuestales y la crisis de salud del magisterio.",
+      "link": "https://laopinion.co/colombia/fecode-anuncia-paro-nacional-de-48-horas-para-enero-de-2027",
+      "medio": "La Opinión",
+      "fecha": "2026-12-13T06:36:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.bDSJiobTrw_-mfgi8XsAXg&pid=News",
+      "tema": "Fecode Fomag"
+    },
+    {
+      "titulo": "Hospital Deptal San Vicente de Paúl en Aranzazu - Caldas restringe servicios a afiliados del FOMAG - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPRFlCMURKR1NLRnUzRnlKSkxadzNyY0lUd2M2SlpPRERhWVd1dG5pVDhneVhDSWFGc3g4alN6NmYzbHFHbUtBMmxhZjlpLVNSanV1bHhuY2hTRnM2X3Y1S3lTTFFRTFZmUmZILTdwXzhrS2wwaUh5bEVmYVVyMVNOWVZtOUt0ZEFVQ0pfa1l3YWcwdTdhWlRwRkNmU3",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRFlCMURKR1NLRnUzRnlKSkxadzNyY0lUd2M2SlpPRERhWVd1dG5pVDhneVhDSWFGc3g4alN6NmYzbHFHbUtBMmxhZjlpLVNSanV1bHhuY2hTRnM2X3Y1S3lTTFFRTFZmUmZILTdwXzhrS2wwaUh5bEVmYVVyMVNOWVZtOUt0ZEFVQ0pfa1l3YWcwdTdhWlRwRkNmU3BkenM1TkJvREtIcFhNUkRDdWhrSHZTSzFvak1wMGd4TkUtSS1ucG9TaFdGNHVJWdIB3wFBVV95cUxQRmxBTGgwbGthY3Y3emVKZmk1YmVMbkpsT05MQlpZbE92U01QcnFNaTd2dDgtV1NGbjhZY1d1QW53RDktclRZMVhtbkZGdHQtb0hENXZjU1FCSkE0Y2ZRTl9DQkxna2szWHlhQlpXcDZFVXk0U3g0SnRmS3FQYk9GblpTOTRzQ1k0VEM2TVpuZTdSUFlXZFcydnlvcGdpVlVyYjI0aFZDWUE3enp4dXdfMEZWZGZkM2JoWHkzVUpyRkJMbVNzb3EtbFU2b09vUWg1QTIwWEx2cGhWU1FPSGFV?oc=5",
       "medio": "Caracol Radio",
-      "fecha": "2026-12-12T07:32:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.611zBkl17syXSPuLQWIN6w&pid=News",
+      "fecha": "2026-12-12T20:32:39.000Z",
+      "imagen": "",
       "tema": "Fomag"
     },
     {
@@ -81,7 +90,7 @@
       "medio": "La FM",
       "fecha": "2026-12-09T23:50:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.f5Ms3NP01YO_6ukVV_tVmQ&pid=News",
-      "tema": "Fomag transición Fiduprevisora"
+      "tema": "Fomag"
     },
     {
       "titulo": "Salud de los maestros: Mineducación vigila en terreno la transición del Fomag mientras pesan deudas por más de $2,4 billones - IFM Noticias",
@@ -156,12 +165,12 @@
       "tema": "salud del magisterio"
     },
     {
-      "titulo": "Ministra de Educación visitó el Fomag en Barranquilla ante quejas de docentes por atención en salud",
-      "resumen": "La ministra de Educación, Ilva Myriam Hoyos Castañeda, visitó la sede del Fondo Nacional de Prestaciones Sociales del Magisterio (Fomag) en Barranquilla para ...",
-      "link": "https://emisoraatlantico.com.co/local/ministra-de-educacion-visito-el-fomag-en-barranquilla-ante-quejas-de-docentes-por-atencion-en-salud/",
-      "medio": "Emisora Atlántico",
-      "fecha": "2026-12-08T18:50:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.dWRvqzn2x9azTt8ZvvhYbQ&pid=News",
+      "titulo": "Ministra de Educación visitó el Fomag en Barranquilla ante quejas de docentes por atención en salud - - Emisora Atlántico 1070 AM",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0Vz",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0VzdLTW1sNW1BcUlKeS1jZXJ4U1VNanE4cVNlMjdIZVNDckxGejFQZVFkcHVfS3NxTTVlcC0zX1hHRtIB3AFBVV95cUxPd3drTzB0aUR4YlVSYU9rV1Uyc3hMWXVfNFpsMV90c2lWNFZUd2UwT2NVTmJJd2liZ092bm9oRzdGWHVlbTVPby1TWDE5a01qMzNqVEtVbURoWjNqNnlKNkRUZi1uS0Ftdk9IVEw0TkVpcHV1cDdmWjFIbVY2U2FIVk5Wbk04Mk1LMi1KR3dVNEFaR0JnY2licGR6OHZ5SzlXU0dyN2FNdVY1b29ic1NaUUZwem44ZGNDN1ZjRHNHRlh2V2xmUVNJVXYzeWRXWGtpRVE4WllRV2FrMzNG?oc=5",
+      "medio": "Emisora Atlántico 1070 AM",
+      "fecha": "2026-12-09T02:50:03.000Z",
+      "imagen": "",
       "tema": "Fomag"
     },
     {
@@ -552,19 +561,10 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud fija 34 compromisos al FOMAG y Sanidad Militar por fallas en la atención en salud - La FM",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVy1NSlJ6TXNXa01FVDZLM0w4ZVYtNHd4SU8zQ2lfRnN5Q1ZCb2ZsMllzN0tESERsck96bmRWTWh5d2s4NkxaWmtrRHV1bmRxUzhULUpBMVRvSmJLNDE5NVRyalRRRUxiWlJMaUNLU0hsTHp0d2R1NFY0X0VWdXJzMEtkbU84OXhxZnE2Vjl4blhxZUc0TXJDWUMyX2",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVy1NSlJ6TXNXa01FVDZLM0w4ZVYtNHd4SU8zQ2lfRnN5Q1ZCb2ZsMllzN0tESERsck96bmRWTWh5d2s4NkxaWmtrRHV1bmRxUzhULUpBMVRvSmJLNDE5NVRyalRRRUxiWlJMaUNLU0hsTHp0d2R1NFY0X0VWdXJzMEtkbU84OXhxZnE2Vjl4blhxZUc0TXJDWUMyX2V2QXNiTFJnVDd4Z2fSAagBQVVfeXFMTUZhSmR1cGxhbngwVDZqcEowa1puTHNsT2hZdVQ0MFUzTHhRV21yUzZJdUpjd1VuWjdmUTREV1BOWURZODhtc0NMb1cxSGZsOUlBS21FcFVnSU9mSzBJY0tUQ1dqazdXbmpiRW5XYU9OOE1WalExOGtUTU1fSjRqN0dDclNneVlUbkp5b2xUZFE1UUNYSEV2LTd1ajNZVUk2MTdNUlFQZDlv?oc=5",
-      "medio": "La FM",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Fomag se comprometió a entregar más de 14 mil medicamentos pendientes - Zona Cero",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1pWQQ?oc=5",
-      "medio": "Zona Cero",
+      "titulo": "Supersalud fija 34 compromisos al FOMAG y Sanidad Militar por fallas en la atención médica - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOE",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOExRbGRGeVlieFJDSTlGSjZjWWNua0MwTjVDY1pVXzYwREtsUDdXSjjSAdcBQVVfeXFMTmQ2U2o1ekF1LUlLbzFsSWhwYjgyN1FUYlhNU2V6YjJtS1FVMGJhZ2JvdVVKTVNzWnp3eEZ4RC1MblRxWUZCY0h4UGIxZVp6ZGk5UC1raTVydk42MV91NGJHbTVaZ1VOZ21qbGI4YXBRUGs0WUNoOUF2dnctYWRRcjI0bmE5bHFtSnRzakJraXBLRHZ1MmtzSGxqT0VBNUVGZ2c4djZfZXdSbGtfWlRxWGhKX0VnUWRaRDlJYVAtaEtuR2Nfb0hFb1cxbVpsWUZzSEJNaFZOOGs?oc=5",
+      "medio": "Caracol Radio",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -583,6 +583,15 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUE",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUEVTWVFYNV9qanRSSnpGYVB4aDBJWjJvRWJsekhZTzlz0gHIAUFVX3lxTE5WOUpzSkVGbjJnNWQ4QUlCRjlISFJ2SDVvd0pDR2xtbm5ENDRIOGZUR29lTmNxMkkwTGk4b3dkdHYxUC1ReFlyNjExRU4xWVpwckZiekgySlRORkZ3MEJKOFJLd0ZyOUhGdkdyWTFYa1RuWnZmUTJ1c0dqcTAyaXVzRDd1SFUyaHFldlNuZjBWQU42UElHLWY1ekdkV282UkVZZFFYTTBtM21PdEFwYnNOZkV0ZEZXMGtzVlphcElnZ1RsbTRCblJQ?oc=5",
       "medio": "Blu Radio",
+      "fecha": "2026-11-25T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Fomag se comprometió a entregar más de 14 mil medicamentos pendientes - Zona Cero",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1pWQQ?oc=5",
+      "medio": "Zona Cero",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -712,15 +721,6 @@
       "fecha": "2026-11-20T16:51:25.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "FOMAG garantiza continuidad en la entrega de medicamentos y avanza en acuerdos con hospitales del Atlántico - La FM",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmlRNF81OXBwY215NUI3T1JZSGhzZE5IQ3JWQk5XaS1iNXpjcms4bUxQV3czZ1dMb1pyMEVhVENSQWd5cUFhd2prMXlBank4UEYwN0w3X1E1MUxWcV95MGhyN0s0SVBDMHo1bWhLRFNOZTBHeVdyY1FJZmU2THE5MjdjSDN0R1EzVnBXak5nUWoxRU5HU0pMQTdzOD",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmlRNF81OXBwY215NUI3T1JZSGhzZE5IQ3JWQk5XaS1iNXpjcms4bUxQV3czZ1dMb1pyMEVhVENSQWd5cUFhd2prMXlBank4UEYwN0w3X1E1MUxWcV95MGhyN0s0SVBDMHo1bWhLRFNOZTBHeVdyY1FJZmU2THE5MjdjSDN0R1EzVnBXak5nUWoxRU5HU0pMQTdzODdtTk1GbVNxd29HSlZWQlZFRW54NTJ30gGyAUFVX3lxTFBDSWcycDNfV1l4WEdScWlqbHlYaWE2TmVLZlVmM3VqelJvdkdiXzNKMlJjNEdCdjRpa0FpOTNQU2pNMmJ2Zkc2SG1pOFR3LWtOQTVZcGFaNmJuRnlyNVJQZEozUUtiN0dOdzJ1MzE0Nmt3TEsxMmJkQnVNMldycldFSXVXRHh1Z1lPcG84T3AteG1udExzTDdFYlh1OWlmWEhGNkNkLVVHb0Q2WVVVQzdDdGc?oc=5",
-      "medio": "La FM",
-      "fecha": "2026-11-20T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
     }
   ]
 }
