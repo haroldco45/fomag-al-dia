@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-12T10:13:34.675Z",
+  "actualizado": "2026-12-13T02:09:09.068Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Fecode anuncia paro nacional de 48 horas en enero de 2027: estas son las fechas",
+      "resumen": "La organización sindical anunció nuevas jornadas de movilización en rechazo a los recortes presupuestales, la crisis de salud del magisterio y las medidas que, según advierte, amenazan la educación pú ...",
+      "link": "https://www.eluniversal.com.co/colombia/2026/12/12/fecode-anuncia-paro-nacional-de-48-horas-en-enero-de-2027-estas-son-las-fechas/",
+      "medio": "El Universal",
+      "fecha": "2026-12-12T18:09:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.y3bAJOtTBz7zY710UlgnAg&pid=News",
+      "tema": "Fecode Fomag"
+    },
+    {
+      "titulo": "Hospital Deptal San Vicente de Paúl en Aranzazu - Caldas restringe servicios a afiliados del FOMAG",
+      "resumen": "La decisión se debe al no pago de la cartera y a la falta de conciliación de glosas y devoluciones.",
+      "link": "https://caracol.com.co/2026/12/12/hospital-deptal-san-vicente-de-paul-en-aranzazu-caldas-restringe-servicios-a-afiliados-del-fomag/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-12T07:32:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.611zBkl17syXSPuLQWIN6w&pid=News",
+      "tema": "Fomag"
+    },
     {
       "titulo": "Ministerio de Educación exige soluciones para la salud de los maestros - Diario del Cauca",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOSV9CeFRzaHZfOXlKcDVMSmdxYkNuemVDRGNZcUFNWVBkZC1SRGhUV0pyYUJWbTBrT3B5V2dUcjFCaWdPQnN3b3RrdGR2WkloUUZMaHRMcy02QUg2Q2h4VUlJRmhtelp5bG9qemhUN2ZPb1VuQURPRWtIR0htb0IxWGtrRnRBS3lrZ1NCM1JubTc3aHJwckdXNVpTWj",
@@ -12,10 +30,19 @@
       "tema": "salud del magisterio"
     },
     {
-      "titulo": "Deudas del FOMAG ponen en riesgo las primas de trabajadores de las IPS en el Tolima - El Cronista",
+      "titulo": "Fecode anunció su primer paro de 48 horas para 2027",
+      "resumen": "La Junta Directiva de Fecode anunció la preparación de un paro nacional durante el primer mes de 2027 en rechazo a las recientes medidas anunciadas por el Ministerio de Educación que, según el sindica ...",
+      "link": "https://www.vanguardia.com/colombia/2026/12/12/fecode-anuncio-su-primer-paro-de-48-horas-para-2027/",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-11T23:27:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.MnUCS8CqMz2W5WQ2tGsNFw&pid=News",
+      "tema": "Fecode Fomag"
+    },
+    {
+      "titulo": "Deudas del FOMAG ponen en riesgo las primas de trabajadores de las IPS en el Tolima - elcronista.co",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGlpQkVzT2phclprNDFmazlGWFB4MDJBellEZEQzVFNoc3FaSnUwNXE1LVg2WW00blV2ZUQ0YlVRMVJJaW9nUEUtZXRldlJCSDVHNnA4WHhJdmIxang3NG5McmxrZHpYajNxUkRVd2hEc2V5QzZyUmJDLVdqRE0wR3pic1FKUndlTTFkc3JMaTJLLVk5dGNHYmVwRW",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGlpQkVzT2phclprNDFmazlGWFB4MDJBellEZEQzVFNoc3FaSnUwNXE1LVg2WW00blV2ZUQ0YlVRMVJJaW9nUEUtZXRldlJCSDVHNnA4WHhJdmIxang3NG5McmxrZHpYajNxUkRVd2hEc2V5QzZyUmJDLVdqRE0wR3pic1FKUndlTTFkc3JMaTJLLVk5dGNHYmVwRWp2NHkxNEwyUHVvVG9KNi1MUm1malFUZlBxRG8?oc=5",
-      "medio": "El Cronista",
+      "medio": "elcronista.co",
       "fecha": "2026-12-11T21:39:39.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -54,7 +81,7 @@
       "medio": "La FM",
       "fecha": "2026-12-09T23:50:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.f5Ms3NP01YO_6ukVV_tVmQ&pid=News",
-      "tema": "Fomag"
+      "tema": "Fomag transición Fiduprevisora"
     },
     {
       "titulo": "Salud de los maestros: Mineducación vigila en terreno la transición del Fomag mientras pesan deudas por más de $2,4 billones - IFM Noticias",
@@ -66,10 +93,10 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Ministra de Educación exige a Fiduprevisora plan de choque ante fallas en servicios de salud del Fomag - Emisora Atlántico",
+      "titulo": "Ministra de Educación exige a Fiduprevisora plan de choque ante fallas en servicios de salud del Fomag - - Emisora Atlántico 1070 AM",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWlvYXVlVGE0bDJJY0JLMnFFVnBPazN4cnlvQWo0RC1jSzQ1ZXZpMUFPbTIzamFPWWExUENaaTQyRjdpdFBJWGJaN1JpcWtqZVlqMDA3TjVBQUZKRUtSX2dxcWxDWWpxMm4zTU1leEJlYVpIc3hkTW9fam5aSWRTYWZkRTBoTkc1UlctamlZVGJJYmZ3REd4aDRlaE",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWlvYXVlVGE0bDJJY0JLMnFFVnBPazN4cnlvQWo0RC1jSzQ1ZXZpMUFPbTIzamFPWWExUENaaTQyRjdpdFBJWGJaN1JpcWtqZVlqMDA3TjVBQUZKRUtSX2dxcWxDWWpxMm4zTU1leEJlYVpIc3hkTW9fam5aSWRTYWZkRTBoTkc1UlctamlZVGJJYmZ3REd4aDRlaEdUbEItNjNCNkktTnpzekROVWNjb3hvZExwLU1weGxoTTdEcFN2aUt5bFctOFFuOEFyY3pGemw5cVJuR09FMlhUME8w?oc=5",
-      "medio": "Emisora Atlántico",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWlvYXVlVGE0bDJJY0JLMnFFVnBPazN4cnlvQWo0RC1jSzQ1ZXZpMUFPbTIzamFPWWExUENaaTQyRjdpdFBJWGJaN1JpcWtqZVlqMDA3TjVBQUZKRUtSX2dxcWxDWWpxMm4zTU1leEJlYVpIc3hkTW9fam5aSWRTYWZkRTBoTkc1UlctamlZVGJJYmZ3REd4aDRlaEdUbEItNjNCNkktTnpzekROVWNjb3hvZExwLU1weGxoTTdEcFN2aUt5bFctOFFuOEFyY3pGemw5cVJuR09FMlhUME8w0gHnAUFVX3lxTE14bk1lLXp4SVh6bXgwVkpDYUhHS09PZXVHa05fOHZuZ2t0OHNfX3NjX3o0ZDcwZzlVbmhVX2pEUXdjd2tQS05UbmhGd2VpUUFQeWtCYzUyTmdmc2VpaGxQT0ZNTEVlaDdJdEp6dFNzcUhnOFpUSzNKU2R3Rkd3Nk9QQ3BhdEMwWnN4eDVNc2V3eXRBSFZ5cHd6ZVFaMURWR0FmSlFQSDFnRmIwUWNub0RSQ1FTRnNwY2thN3JMcjlENmdoV1VpNGFjWDRMUldKNGxKd3pVQmRQWUtXM0VramxSTzBET0I1RQ?oc=5",
+      "medio": "Emisora Atlántico 1070 AM",
       "fecha": "2026-12-09T18:41:42.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -108,7 +135,7 @@
       "medio": "Ministerio de Educación Nacional",
       "fecha": "2026-12-09T17:38:59.000Z",
       "imagen": "",
-      "tema": "Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Ministra de Educación anuncia plan de choque para atender crisis en el sistema de salud de maestros colombianos",
@@ -381,11 +408,11 @@
       "tema": "salud del magisterio"
     },
     {
-      "titulo": "Fiduprevisora tiene nuevo presidente: Alberto Mario Vergara asumirá la dirección - Valora Analitik",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQek41bGJ5aHpqVHdvZmN0MU13NHc0WU85c1RTamFOelM0dVRuNVh6UnNmRVZVS2FwbEM1WTJJZ205RzVIam40bjJNdFliVG8zYTk1RTQ1RnFtNHBMOTFWeVRHSzFOS21HYjdWYVl6aldSdWZINWlKTkM5cmpRUXlIdmFPeV9xemxUUmIycDktajBHaFd0TVdKdDIwUH",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQek41bGJ5aHpqVHdvZmN0MU13NHc0WU85c1RTamFOelM0dVRuNVh6UnNmRVZVS2FwbEM1WTJJZ205RzVIam40bjJNdFliVG8zYTk1RTQ1RnFtNHBMOTFWeVRHSzFOS21HYjdWYVl6aldSdWZINWlKTkM5cmpRUXlIdmFPeV9xemxUUmIycDktajBHaFd0TVdKdDIwUHZacHZudVg3Uk5BbTdxV0cxb1NrN9IBtgFBVV95cUxOS3MyZVhrZGlJaDdIdW00VmZZSHlYNmVUYTVDbG9qLS1TS2I2QklSQ042QWZZT0pqVnpRQ3JQSTJvV2dJMlVfWURIMmpOZFlDaU9IT0Fza25BdExtZThkd3hCMndBcUM0cmdMaXdvOEQ3TWhaekNhNzZIZHZ0RjFSS0Q2Ym5OeklvVFhjUXlKVXEwQXdvZFU1X25zcVkzR1B6YTRaQXBNc3RVVHdEYmdLcnlGMEY2QQ?oc=5",
-      "medio": "Valora Analitik",
-      "fecha": "2026-11-27T08:00:00.000Z",
+      "titulo": "Fiduprevisora tiene nuevo presidente: Alberto Mario Vergara asumirá la dirección",
+      "resumen": "El nombramiento se oficializó mediante decreto, en medio de la transición de la entidad tras el fin del contrato para administrar el Fomag.",
+      "link": "https://www.msn.com/es-co/dinero/liderazgo-y-administraci%C3%B3n-ejecutiva/fiduprevisora-tiene-nuevo-presidente-alberto-mario-vergara-asumir%C3%A1-la-direcci%C3%B3n/ar-AA2ioIyj",
+      "medio": "Valora Analitik on MSN",
+      "fecha": "2026-11-27T14:40:00.000Z",
       "imagen": "",
       "tema": "Fomag transición Fiduprevisora"
     },
@@ -543,19 +570,19 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud exige respuestas al Fomag y Sanidad Militar: 34 compromisos para corregir - Blu Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUE",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUEVTWVFYNV9qanRSSnpGYVB4aDBJWjJvRWJsekhZTzlz0gHIAUFVX3lxTE5WOUpzSkVGbjJnNWQ4QUlCRjlISFJ2SDVvd0pDR2xtbm5ENDRIOGZUR29lTmNxMkkwTGk4b3dkdHYxUC1ReFlyNjExRU4xWVpwckZiekgySlRORkZ3MEJKOFJLd0ZyOUhGdkdyWTFYa1RuWnZmUTJ1c0dqcTAyaXVzRDd1SFUyaHFldlNuZjBWQU42UElHLWY1ekdkV282UkVZZFFYTTBtM21PdEFwYnNOZkV0ZEZXMGtzVlphcElnZ1RsbTRCblJQ?oc=5",
-      "medio": "Blu Radio",
+      "titulo": "Supersalud detecta fallas en atención del Fomag y Sanidad Militar - El Meridiano",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcF",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcFM2LWRoN0RrdXJyNW9wblBT?oc=5",
+      "medio": "El Meridiano",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud detecta fallas en atención del Fomag y Sanidad Militar - El Meridiano",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcF",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcFM2LWRoN0RrdXJyNW9wblBT?oc=5",
-      "medio": "El Meridiano",
+      "titulo": "Supersalud exige respuestas al Fomag y Sanidad Militar: 34 compromisos para corregir - Blu Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUE",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUEVTWVFYNV9qanRSSnpGYVB4aDBJWjJvRWJsekhZTzlz0gHIAUFVX3lxTE5WOUpzSkVGbjJnNWQ4QUlCRjlISFJ2SDVvd0pDR2xtbm5ENDRIOGZUR29lTmNxMkkwTGk4b3dkdHYxUC1ReFlyNjExRU4xWVpwckZiekgySlRORkZ3MEJKOFJLd0ZyOUhGdkdyWTFYa1RuWnZmUTJ1c0dqcTAyaXVzRDd1SFUyaHFldlNuZjBWQU42UElHLWY1ekdkV282UkVZZFFYTTBtM21PdEFwYnNOZkV0ZEZXMGtzVlphcElnZ1RsbTRCblJQ?oc=5",
+      "medio": "Blu Radio",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -694,33 +721,6 @@
       "fecha": "2026-11-20T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
-    },
-    {
-      "titulo": "Docentes de Aguadas participaron en el paro nacional para protestar por las fallas en el servicio de salud y exigir atención oportuna y de calidad. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️ - Facebook",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR1N3NXE1clpUWUFpV0EzclhHLWNPZDA1OGNVV1dmN1A1QjZGNnFCX0cyWHpLUURoVU0yMjVCMnNWSk1STEJqYTB0QWxlTFExVW9TdlZ1UFQxenBsbmx1di1RVzdYdEktQjhVWVdfbFJCcmpVMzNIVHhpdWdwTlFwcU1lZWdoeEVuSHZXQnNQMnZzeUFjaDlRZjJMdU",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR1N3NXE1clpUWUFpV0EzclhHLWNPZDA1OGNVV1dmN1A1QjZGNnFCX0cyWHpLUURoVU0yMjVCMnNWSk1STEJqYTB0QWxlTFExVW9TdlZ1UFQxenBsbmx1di1RVzdYdEktQjhVWVdfbFJCcmpVMzNIVHhpdWdwTlFwcU1lZWdoeEVuSHZXQnNQMnZzeUFjaDlRZjJMdUJ6WDVWVmFvX3ZmQ2NtZ2daNURCcEg3NVJ1SVo5N1NvV3BndndiV2s5YTZaSkd0WXoxdzFJQXRJUHBlTGk5dmUtVDdiTTJB?oc=5",
-      "medio": "Facebook",
-      "fecha": "2026-11-20T08:00:00.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "Docentes del oriente de Caldas en La Dorada para participar en la jornada de movilización por la salud y la vida. Los maestros se suman a las exigencias por mejores condiciones en la prestación del servicio de salud para el magisterio. 🎥 Cortesía - Facebook",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdVlvSi1ockl4QVRleXlzZzJZbVowOW9iMGhBeE4zTWlXTUNrRlZhLWZzZHNYMTVUNlN5bmVQNUlmS0QwZ0dDLWFfVmhkYUNyRXE5YWRXOHN2STNxaFBCMG5OM3JJcGcwSW9IRFdRWV9SMXdpQmNTb0pzUTZpSEJGNU1LeHFmbUxnWk5jelZpWGE0VkFJd0I4U3hHQm",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdVlvSi1ockl4QVRleXlzZzJZbVowOW9iMGhBeE4zTWlXTUNrRlZhLWZzZHNYMTVUNlN5bmVQNUlmS0QwZ0dDLWFfVmhkYUNyRXE5YWRXOHN2STNxaFBCMG5OM3JJcGcwSW9IRFdRWV9SMXdpQmNTb0pzUTZpSEJGNU1LeHFmbUxnWk5jelZpWGE0VkFJd0I4U3hHQmw0ei1YT1lRQVV0VGVwcU9RMXpzYldXamRhTzJvR0NTSmtoUXFaSkNFZHVxV2RXMmRVUGxOVG41YWYtbmdvQVo4b1FlUW13?oc=5",
-      "medio": "Facebook",
-      "fecha": "2026-11-20T08:00:00.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "Salud y Magisterio se alían para movilizarse por sus demandas - El País Tarija",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2I4ODlENDIyakFaNTJVdURQMWhCWEx5dUl3M1VIdnZldmZ5bGhySnNPNHNyS2dtR3dZOFU1a2dqSF9tZzNHclloNU8xTnpiS2M5Uk9FdWV0cm14LVFNRXFkZ2M4WHpLY19HTFl1YzNtckczbFlHQ0p4NXdSTHVPVEF4eHVyWGxrckhZX0hzU2tsaGJFQ1dKeEN4Yk",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2I4ODlENDIyakFaNTJVdURQMWhCWEx5dUl3M1VIdnZldmZ5bGhySnNPNHNyS2dtR3dZOFU1a2dqSF9tZzNHclloNU8xTnpiS2M5Uk9FdWV0cm14LVFNRXFkZ2M4WHpLY19HTFl1YzNtckczbFlHQ0p4NXdSTHVPVEF4eHVyWGxrckhZX0hzU2tsaGJFQ1dKeEN4YkN2RW8zYnc?oc=5",
-      "medio": "El País Tarija",
-      "fecha": "2026-11-20T01:01:23.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
     }
   ]
 }
