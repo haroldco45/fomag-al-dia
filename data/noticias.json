@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-14T06:36:54.789Z",
+  "actualizado": "2026-12-15T03:02:41.177Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Crisis de salud del Magisterio en Santander: docentes denuncian fallas y falta de atención médica",
+      "resumen": "Miles de docentes en Santander denuncian demoras médicas, falta de medicamentos y fallas en la atención de Fiduprevisora.",
+      "link": "https://www.vanguardia.com/santander/2026/12/14/crisis-de-salud-del-magisterio-en-santander-docentes-denuncian-fallas-y-falta-de-atencion-medica/",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-14T08:19:00.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
     {
       "titulo": "Fecode anuncia paro nacional de 48 horas para enero de 2027 - La Opinión Cúcuta",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQOU1ELS11VHM4akR6OGZOdWo4R2Q1SFhSUHd3SGFWdFR6SGdVS1ZLX3FMR0lTQlFQRnZHem5jdzRTa3Exc2h1TzVZQ29MOW5fNGdEYmc0NUMzQmlnU3Roai1HTk5TR0dDeDRFcDJaOE1HR0oxa0JUS2dqTW1aaUZmalZIRjBadFljZzJUOWZHT3oyT2c?oc=5\" targ",
@@ -333,7 +342,7 @@
       "medio": "Latam Gremial",
       "fecha": "2026-12-04T06:43:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.W7YlaweYLMO-6aLiq8vh_A&pid=News",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "'Alerta permanente': Fecode hace oficial dura medida tras decisión del Gobierno De La Espriella con miles de profesores - RED+ Noticias",
@@ -682,9 +691,9 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXpBRWxqakJPd3FSc24tSDNEQWhOWkRGd0RmOEx0SFZ2azdDc3FPUXdaclBuamhUS25tTTR4dDloWGZCS1o4eklLdV9hNEhJbFotQWNlTnVyZHFVNGFPOGVuNnpXdnpnbndPUlJjb0V2ek05cE9pRkRMRVNlSmFKT2RQbUlob2FBU3JiMnRYdS1fN0tuc0xQMTYxNk",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXpBRWxqakJPd3FSc24tSDNEQWhOWkRGd0RmOEx0SFZ2azdDc3FPUXdaclBuamhUS25tTTR4dDloWGZCS1o4eklLdV9hNEhJbFotQWNlTnVyZHFVNGFPOGVuNnpXdnpnbndPUlJjb0V2ek05cE9pRkRMRVNlSmFKT2RQbUlob2FBU3JiMnRYdS1fN0tuc0xQMTYxNkZVNGozTlliQlV5OHZJWmxSNUhUQQ?oc=5",
       "medio": "IFM Noticias",
-      "fecha": "2026-11-23T11:40:41.000Z",
+      "fecha": "2026-11-23T08:00:00.000Z",
       "imagen": "",
-      "tema": "salud del magisterio"
+      "tema": "Fomag"
     },
     {
       "titulo": "El magisterio realiza manifestación en Bogotá por fallas en la atención en salud - canalcampotv.com",
@@ -712,15 +721,6 @@
       "fecha": "2026-11-22T00:02:24.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "¿Por qué el Gobierno no renovó el contrato con Fiduprevisora para la salud de los maestros? - Digame.com.co",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzJ6bDkzRFJSMU1qdlNfQlF3RzN1MXZUcVpCNGlwbk5oVjI3Mlp1OXQxeC12WnhGMFRTemU4R2FET3laVVZkUlM5amlYRGM4R196Njk5YURGTGNwb1FZallMcC1HOVhlajM3M2xMMXFqRDJZWnRQRktTYUQ5Mmk0MUlSSklwRmF6OVVDRW1ySTZWNmFZclJpeHZVeH",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzJ6bDkzRFJSMU1qdlNfQlF3RzN1MXZUcVpCNGlwbk5oVjI3Mlp1OXQxeC12WnhGMFRTemU4R2FET3laVVZkUlM5amlYRGM4R196Njk5YURGTGNwb1FZallMcC1HOVhlajM3M2xMMXFqRDJZWnRQRktTYUQ5Mmk0MUlSSklwRmF6OVVDRW1ySTZWNmFZclJpeHZVeHBLdG1oc1ZnY1h3b3NTSDFqaGZfM0kzTkJhQjDSAbwBQVVfeXFMUDJtc1MtdF9SZWpPQm1sQU5SYVRBSkxuUGcza2g5RF92WVFxTnNlNFlfejJXTmFZYWpzdlJ4QVVBR2J6NTdzWVV1TTQzNEFwWnI4N2NGMDR0enNpSmF0ck1YUGdxVWZNcXJqYXBJa2tkMHV2RENCRHFMX2ZYLWZ4bDREcTVXZmdQTk1GNmEwQ0VzX1hQM2FEd1U4aGl1Y2FQRzFoZ2ZkT19mNlU4YnhlRHo2ZnFlbEhDNmp6ZXM?oc=5",
-      "medio": "Digame.com.co",
-      "fecha": "2026-11-21T14:41:22.000Z",
-      "imagen": "",
-      "tema": "licitación Fomag fiduciaria"
     }
   ]
 }
