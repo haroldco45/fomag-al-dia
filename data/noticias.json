@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T19:29:11.298Z",
+  "actualizado": "2026-12-17T22:58:36.859Z",
   "total": 80,
   "noticias": [
     {
@@ -54,7 +54,7 @@
       "medio": "Red+ Noticias",
       "fecha": "2026-12-15T11:12:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mOGlcCo0Qcz_b7iDM-G_Mg&pid=News",
-      "tema": "salud del magisterio"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Crisis de salud del Magisterio en Santander: docentes denuncian fallas y falta de atención médica",
@@ -174,15 +174,6 @@
       "tema": "Fomag transición Fiduprevisora"
     },
     {
-      "titulo": "Salud de los maestros: MinEducación exige a Fiduprevisora plan de choque ante las fallas de atención - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVRmSDhjZHgydGxiM2t3endSaUJlVFNzM0JLZlFoMVhaSlQ3N2FkVzZ4a1B2VWt1eUhsUXRJNEd4RU5tdW9XNWl0ZXdTZHpiSTF5QW9IdWU5UnpKek9VcnctbFlFODVrWG9NR0NvajVlT2FmeFJZWXh6TjlIOUJYaDRCRWYxdlNTeUpNeWdkSmxKUlhiTU9SUU8wZi",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVRmSDhjZHgydGxiM2t3endSaUJlVFNzM0JLZlFoMVhaSlQ3N2FkVzZ4a1B2VWt1eUhsUXRJNEd4RU5tdW9XNWl0ZXdTZHpiSTF5QW9IdWU5UnpKek9VcnctbFlFODVrWG9NR0NvajVlT2FmeFJZWXh6TjlIOUJYaDRCRWYxdlNTeUpNeWdkSmxKUlhiTU9SUU8wZi1XQlAyQU9zUWdjZEhlekdZcElCLVpMRUZmSzZZUzdzZV93ZlBmTUN0VVRJOHpwU2t3azDSAeMBQVVfeXFMTkJiU0lDazVEbHR6TUtFSXFPeS0tM2ZKT3lUUklyc09Ga1RVaEczU29aTzVQeTRHc25BNnIwb2pGVU16TUE1b0tvZ3V6TWpZcGRCeXpUZi0zQ3RvUlpnUjdVMU02M0FyNWg4dms5NGJwYXdON1NTc1FWc2Y4YWFnTWRCOWZLeGZIUElOZmI2RHJUWFZaUXBEU3JhOE90Y3pYVVN2NDdzclhGUUJFS2ZJV2NWMmtCcVF0dDJOLW5tVUtlWUYxUEhkU2xiOHNtQTYzOEhVRjdmejlBcFVNdVMwVXAxT3M?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-09T20:19:20.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
       "titulo": "Ministra de Educación, Ilva Myriam Hoyos, respondió a protesta de Fecode por servicio vital. Foto: Ministerio de Educación y Fecode",
       "resumen": "La ministra Ilva Myriam Hoyos salió a responderles a profesores que se manifestaban frente a las instalaciones de la entidad. Confirmó medidas por problemática.",
       "link": "https://redmas.com.co/colombia/no-da-espera-ministra-de-educacion-les-da-la-cara-a-los-profesores-de-colombia-y-anuncia-plan-para-enfrentar-crisis-20261209-0032.html",
@@ -246,20 +237,20 @@
       "tema": "Fomag"
     },
     {
+      "titulo": "Salud de los maestros: MinEducación exige a Fiduprevisora plan de choque ante las fallas de atención",
+      "resumen": "La ministra Ilva Myriam Hoyos convocó al presidente de la entidad a una reunión con representantes del magisterio para conocer las medidas que se pondrán en marcha frente a los problemas en la prestac ...",
+      "link": "https://caracol.com.co/2026/12/09/salud-de-los-maestros-mineducacion-exige-a-fiduprevisora-plan-de-choque-ante-las-fallas-de-atencion/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-09T07:19:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.h7bix7wtNl4sRrJPfkCBlg&pid=News",
+      "tema": "salud del magisterio"
+    },
+    {
       "titulo": "Ministerio de Educación intensifica supervisión en Barranquilla ante crisis en la salud de los docentes - IFM Noticias",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxORHVfMHFjdXFCaGN2QldlZG1ReUgxWE1Sc2pQVTZaQUxkalM3NVFNQ1ZZWWk1R1laek9fejdGaGd3a1U1UkNrRVplWHFCSHd1UWZnZ05FbFRMWVRQV2VyOTZlRldGZVhZTXFzWnpLWV9JdjBpbU5OUGllSXVXcFpsaFJhaGtJOFhiZ004ZGZQckVndFd5TkEyZVdVcW",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHVfMHFjdXFCaGN2QldlZG1ReUgxWE1Sc2pQVTZaQUxkalM3NVFNQ1ZZWWk1R1laek9fejdGaGd3a1U1UkNrRVplWHFCSHd1UWZnZ05FbFRMWVRQV2VyOTZlRldGZVhZTXFzWnpLWV9JdjBpbU5OUGllSXVXcFpsaFJhaGtJOFhiZ004ZGZQckVndFd5TkEyZVdVcWViM0ZhTmRTZFlLRUVkb1ZYeUhoTzF3STU?oc=5",
       "medio": "IFM Noticias",
       "fecha": "2026-12-08T16:43:15.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Mineducación mantiene seguimiento a la atención en salud del Fomag en Barranquilla - ELHERALDO.CO",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYy1xclh4RjhxSFdBQ0w3QldYM0xreGQ0a0NNQ2pweGkxUi04WVFkVjJKWWljMVR2cUozR2liel80NzhiQWl6SzVhMWFGT1FtNHd5M2dxYnhEME9OOFVsUUpDdWdyWkF1MTJhSWhjdC1hMUYzdEhhejhQQklaVWFVS2RmUEtleEt4WWM5bHowTnY3bHg4dnd3OXF6ZW",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYy1xclh4RjhxSFdBQ0w3QldYM0xreGQ0a0NNQ2pweGkxUi04WVFkVjJKWWljMVR2cUozR2liel80NzhiQWl6SzVhMWFGT1FtNHd5M2dxYnhEME9OOFVsUUpDdWdyWkF1MTJhSWhjdC1hMUYzdEhhejhQQklaVWFVS2RmUEtleEt4WWM5bHowTnY3bHg4dnd3OXF6ZWJYOVVaeWlicDRnRUQ5RFN5aEt0Ync4QlNfSkxUbHdVZHoweEdSNnJpblhxelotYks0ZENqZUNqbEFLRWY0UdIB9AFBVV95cUxQX3hWYnk5WHlJZ2FQXzd1SjhfN0FOWU9IQlhyVEwwLTB2Tld6ZTNxYi1ka2xXT0ZjdHN3NUdXVWtSbjZiaXcwUXgyV2IwRTktN29RMFM0SjRrclp2bnpjWFRVcWZhenJfWUpJQ3oxRnBZUXBxeTFOSWNQMlJZRnlxUXhvcUVuSGNDdjNSUnpwaXN1U01vSnZ2NDZrMm9IRVZPNkpDMS0tMVM0a1BPWng0OWRNY3pCQ2QzckVOSlRlbmZMTzEtLWNQeE1tUGh4SFRXTEViY1JOTkNnVnVyUUQxX0dab3V0dDl1c19EblA0b2tCLXZr?oc=5",
-      "medio": "ELHERALDO.CO",
-      "fecha": "2026-12-08T16:18:01.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
@@ -295,6 +286,15 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0Vz",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0VzdLTW1sNW1BcUlKeS1jZXJ4U1VNanE4cVNlMjdIZVNDckxGejFQZVFkcHVfS3NxTTVlcC0zX1hHRtIB3AFBVV95cUxPd3drTzB0aUR4YlVSYU9rV1Uyc3hMWXVfNFpsMV90c2lWNFZUd2UwT2NVTmJJd2liZ092bm9oRzdGWHVlbTVPby1TWDE5a01qMzNqVEtVbURoWjNqNnlKNkRUZi1uS0Ftdk9IVEw0TkVpcHV1cDdmWjFIbVY2U2FIVk5Wbk04Mk1LMi1KR3dVNEFaR0JnY2licGR6OHZ5SzlXU0dyN2FNdVY1b29ic1NaUUZwem44ZGNDN1ZjRHNHRlh2V2xmUVNJVXYzeWRXWGtpRVE4WllRV2FrMzNG?oc=5",
       "medio": "Emisora Atlántico 1070 AM",
+      "fecha": "2026-12-08T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Mineducación mantiene seguimiento a la atención en salud del Fomag en Barranquilla - ELHERALDO.CO",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYy1xclh4RjhxSFdBQ0w3QldYM0xreGQ0a0NNQ2pweGkxUi04WVFkVjJKWWljMVR2cUozR2liel80NzhiQWl6SzVhMWFGT1FtNHd5M2dxYnhEME9OOFVsUUpDdWdyWkF1MTJhSWhjdC1hMUYzdEhhejhQQklaVWFVS2RmUEtleEt4WWM5bHowTnY3bHg4dnd3OXF6ZW",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYy1xclh4RjhxSFdBQ0w3QldYM0xreGQ0a0NNQ2pweGkxUi04WVFkVjJKWWljMVR2cUozR2liel80NzhiQWl6SzVhMWFGT1FtNHd5M2dxYnhEME9OOFVsUUpDdWdyWkF1MTJhSWhjdC1hMUYzdEhhejhQQklaVWFVS2RmUEtleEt4WWM5bHowTnY3bHg4dnd3OXF6ZWJYOVVaeWlicDRnRUQ5RFN5aEt0Ync4QlNfSkxUbHdVZHoweEdSNnJpblhxelotYks0ZENqZUNqbEFLRWY0UdIB9AFBVV95cUxQX3hWYnk5WHlJZ2FQXzd1SjhfN0FOWU9IQlhyVEwwLTB2Tld6ZTNxYi1ka2xXT0ZjdHN3NUdXVWtSbjZiaXcwUXgyV2IwRTktN29RMFM0SjRrclp2bnpjWFRVcWZhenJfWUpJQ3oxRnBZUXBxeTFOSWNQMlJZRnlxUXhvcUVuSGNDdjNSUnpwaXN1U01vSnZ2NDZrMm9IRVZPNkpDMS0tMVM0a1BPWng0OWRNY3pCQ2QzckVOSlRlbmZMTzEtLWNQeE1tUGh4SFRXTEViY1JOTkNnVnVyUUQxX0dab3V0dDl1c19EblA0b2tCLXZr?oc=5",
+      "medio": "ELHERALDO.CO",
       "fecha": "2026-12-08T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -396,7 +396,7 @@
       "medio": "Latam Gremial",
       "fecha": "2026-12-04T06:43:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.W7YlaweYLMO-6aLiq8vh_A&pid=News",
-      "tema": "salud del magisterio"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "'Alerta permanente': Fecode hace oficial dura medida tras decisión del Gobierno De La Espriella con miles de profesores - RED+ Noticias",
@@ -500,8 +500,8 @@
     {
       "titulo": "Fiduprevisora tiene nuevo presidente: Alberto Mario Vergara asumirá la dirección",
       "resumen": "El nombramiento se oficializó mediante decreto, en medio de la transición de la entidad tras el fin del contrato para administrar el Fomag.",
-      "link": "https://www.msn.com/es-co/dinero/liderazgo-y-administraci%C3%B3n-ejecutiva/fiduprevisora-tiene-nuevo-presidente-alberto-mario-vergara-asumir%C3%A1-la-direcci%C3%B3n/ar-AA2ioIyj",
-      "medio": "Valora Analitik on MSN",
+      "link": "https://www.valoraanalitik.com/fiduprevisora-tiene-nuevo-presidente-alberto-mario-vergara-asumira-la-direccion/",
+      "medio": "Valora Analitik",
       "fecha": "2026-11-27T14:40:00.000Z",
       "imagen": "",
       "tema": "Fomag transición Fiduprevisora"
@@ -552,19 +552,19 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud establece 34 compromisos a FOMAG y Sanidad Militar para 2026 - consultorsalud",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9IVlBSOW9IWnlsRmpJYkpsb24xcmNJNUNwQnFlWXlza1VOZmt5OXdwTm9FeTBpN2RhRVM4ZEs2S0FBX3B2aDVienhoemQtYTg0RXp3QUFBYWJUSFg4MWNHMlpaMjg5OUpvU1Jsdm92d2dBZEFsR2FmdQ?oc=5\" target=\"_blank\">Supersalud establece 34 c",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IVlBSOW9IWnlsRmpJYkpsb24xcmNJNUNwQnFlWXlza1VOZmt5OXdwTm9FeTBpN2RhRVM4ZEs2S0FBX3B2aDVienhoemQtYTg0RXp3QUFBYWJUSFg4MWNHMlpaMjg5OUpvU1Jsdm92d2dBZEFsR2FmdQ?oc=5",
-      "medio": "consultorsalud",
+      "titulo": "Supersalud fija 34 compromisos al Fomag y Sanidad Militar por fallas en atención - Infobae",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRX",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRXJGSC0ybGYyYzhfVGZ0M1ZqSHk2N3o0dml4WVNRTTJETjlkTVo4ZjjSAd4BQVVfeXFMTW1WRVFQMjF0QzBuTmsyX1psV2YyWWhXeVFXWEFhS3FRRHpoRkp3MGF3TFNidmVRMDR1ZXRBS3Jxc0NnU0VXUlVYSDZGSmhQNkJ5M20xTko2R2lQUFdrdHh5dGcySVZXYWo1eDk1ZEprdjlvVXJsVVlULXRZZ1BMa2xNeW1kTWZtc1ZEWlZkTFFwRGpaYTU1QXRyUXdvUVhUR3NQdUZicTJjaVJDOW9rcWhYa0Z5OGtzdDZxWVd4bGd6akVnZDdheXpuVlFsWUZ1LXNSZkNNRGtFRVBMX2RR?oc=5",
+      "medio": "Infobae",
       "fecha": "2026-11-26T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud fija 34 compromisos al Fomag y Sanidad Militar por fallas en atención - Infobae",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRX",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRXJGSC0ybGYyYzhfVGZ0M1ZqSHk2N3o0dml4WVNRTTJETjlkTVo4ZjjSAd4BQVVfeXFMTW1WRVFQMjF0QzBuTmsyX1psV2YyWWhXeVFXWEFhS3FRRHpoRkp3MGF3TFNidmVRMDR1ZXRBS3Jxc0NnU0VXUlVYSDZGSmhQNkJ5M20xTko2R2lQUFdrdHh5dGcySVZXYWo1eDk1ZEprdjlvVXJsVVlULXRZZ1BMa2xNeW1kTWZtc1ZEWlZkTFFwRGpaYTU1QXRyUXdvUVhUR3NQdUZicTJjaVJDOW9rcWhYa0Z5OGtzdDZxWVd4bGd6akVnZDdheXpuVlFsWUZ1LXNSZkNNRGtFRVBMX2RR?oc=5",
-      "medio": "Infobae",
+      "titulo": "Supersalud establece 34 compromisos a FOMAG y Sanidad Militar para 2026 - consultorsalud",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9IVlBSOW9IWnlsRmpJYkpsb24xcmNJNUNwQnFlWXlza1VOZmt5OXdwTm9FeTBpN2RhRVM4ZEs2S0FBX3B2aDVienhoemQtYTg0RXp3QUFBYWJUSFg4MWNHMlpaMjg5OUpvU1Jsdm92d2dBZEFsR2FmdQ?oc=5\" target=\"_blank\">Supersalud establece 34 c",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IVlBSOW9IWnlsRmpJYkpsb24xcmNJNUNwQnFlWXlza1VOZmt5OXdwTm9FeTBpN2RhRVM4ZEs2S0FBX3B2aDVienhoemQtYTg0RXp3QUFBYWJUSFg4MWNHMlpaMjg5OUpvU1Jsdm92d2dBZEFsR2FmdQ?oc=5",
+      "medio": "consultorsalud",
       "fecha": "2026-11-26T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -633,15 +633,6 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud fija 34 compromisos al FOMAG y Sanidad Militar por fallas en la atención médica - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOE",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOExRbGRGeVlieFJDSTlGSjZjWWNua0MwTjVDY1pVXzYwREtsUDdXSjjSAdcBQVVfeXFMTmQ2U2o1ekF1LUlLbzFsSWhwYjgyN1FUYlhNU2V6YjJtS1FVMGJhZ2JvdVVKTVNzWnp3eEZ4RC1MblRxWUZCY0h4UGIxZVp6ZGk5UC1raTVydk42MV91NGJHbTVaZ1VOZ21qbGI4YXBRUGs0WUNoOUF2dnctYWRRcjI0bmE5bHFtSnRzakJraXBLRHZ1MmtzSGxqT0VBNUVGZ2c4djZfZXdSbGtfWlRxWGhKX0VnUWRaRDlJYVAtaEtuR2Nfb0hFb1cxbVpsWUZzSEJNaFZOOGs?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
       "titulo": "El Fomag y Sanidad Militar deberán entregar más de 15 mil 500 medicamentos pendientes y corregir fallas - La Patria",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1Z1UnpGTUtuUC02SnhQM0h2bzRManVkSGNNTjVzRXc?oc=5",
@@ -660,10 +651,10 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud detecta fallas en atención del Fomag y Sanidad Militar - El Meridiano",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcF",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcFM2LWRoN0RrdXJyNW9wblBT?oc=5",
-      "medio": "El Meridiano",
+      "titulo": "Supersalud fija 34 compromisos al FOMAG y Sanidad Militar por fallas en la atención médica - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOE",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOExRbGRGeVlieFJDSTlGSjZjWWNua0MwTjVDY1pVXzYwREtsUDdXSjjSAdcBQVVfeXFMTmQ2U2o1ekF1LUlLbzFsSWhwYjgyN1FUYlhNU2V6YjJtS1FVMGJhZ2JvdVVKTVNzWnp3eEZ4RC1MblRxWUZCY0h4UGIxZVp6ZGk5UC1raTVydk42MV91NGJHbTVaZ1VOZ21qbGI4YXBRUGs0WUNoOUF2dnctYWRRcjI0bmE5bHFtSnRzakJraXBLRHZ1MmtzSGxqT0VBNUVGZ2c4djZfZXdSbGtfWlRxWGhKX0VnUWRaRDlJYVAtaEtuR2Nfb0hFb1cxbVpsWUZzSEJNaFZOOGs?oc=5",
+      "medio": "Caracol Radio",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -673,6 +664,15 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1pWQQ?oc=5",
       "medio": "Zona Cero",
+      "fecha": "2026-11-25T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Supersalud detecta fallas en atención del Fomag y Sanidad Militar - El Meridiano",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcF",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcFM2LWRoN0RrdXJyNW9wblBT?oc=5",
+      "medio": "El Meridiano",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -702,7 +702,7 @@
       "medio": "RED+ Noticias",
       "fecha": "2026-11-24T08:00:00.000Z",
       "imagen": "",
-      "tema": "Fomag transición Fiduprevisora"
+      "tema": "Fomag"
     },
     {
       "titulo": "Bloqueos hoy en Bogotá: protesta de maestros en la calle 72 genera desvíos en rutas del SITP - Minuto60",
