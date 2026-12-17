@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-16T20:07:07.249Z",
+  "actualizado": "2026-12-17T01:29:45.671Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Grupo Clínica Médicos suspenderá desde el 23 de diciembre la atención a afiliados del Fomag en Valledupar por millonaria deuda",
+      "resumen": "La entidad atribuye la decisión al incumplimiento en el pago de la cartera adeudada. Solo mantendrá las urgencias vitales. La entidad atribuye la decisión al incumplimiento en el pago de la cartera ad ...",
+      "link": "https://elpilon.com.co/judicial/clinica-medicos-suspende-servicios-fomag-valledupar",
+      "medio": "El Pilón",
+      "fecha": "2026-12-16T14:34:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ORtTKIppIfb1ZQGEpiDyxw&pid=News",
+      "tema": "Fomag"
+    },
     {
       "titulo": "FOMAG reactiva servicios de atención primaria en Christus Sinergia en Cali y Palmira",
       "resumen": "El Fondo Nacional de Prestaciones Sociales del Magisterio (FOMAG) informó que a partir del lunes 14 de diciembre de 2026 se dio una reactivación de servicios de atención primaria en salud en Christus ...",
@@ -369,7 +378,7 @@
       "medio": "Latam Gremial",
       "fecha": "2026-12-04T06:43:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.W7YlaweYLMO-6aLiq8vh_A&pid=News",
-      "tema": "salud del magisterio"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "'Alerta permanente': Fecode hace oficial dura medida tras decisión del Gobierno De La Espriella con miles de profesores - RED+ Noticias",
@@ -408,15 +417,6 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "¿Quién le pone orden a EMCO FARMA en el Tolima ? - CambioIn",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVJ5NzJWenVSMW9abkdzVU5Bdk5TaG14VklhT3NvOF9XSVFsVE80NlFIZUM2R054bjdVNTNsUi0xM2hnekF5cXV4RGVWa09BWW54dkZ2czhEOFdNQ0FoUk80QTJnYjI0d0FGX0otT2szRFh2RllMQWRrT2pUU1Bob05B?oc=5\" target=\"_blank\">¿Quién le p",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVJ5NzJWenVSMW9abkdzVU5Bdk5TaG14VklhT3NvOF9XSVFsVE80NlFIZUM2R054bjdVNTNsUi0xM2hnekF5cXV4RGVWa09BWW54dkZ2czhEOFdNQ0FoUk80QTJnYjI0d0FGX0otT2szRFh2RllMQWRrT2pUU1Bob05B?oc=5",
-      "medio": "CambioIn",
-      "fecha": "2026-12-01T12:40:21.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
       "titulo": "Los afiliados a este régimen ya tienen servicios en este hospital de Manizales: lea las novedades - La Patria",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSm14NElIMzhrZ1NIcm85YXVxVUl3cFBhS0ExbldXYkJoN040bkdsX2o2NkotWDl1Nm1KblRadkpNWjdFczg0dXY2M0FrSmo1aEVTUGZzeXI5dm1HdWRTbVJUbHBXUjZNUi00QUdnbl84c0x3eDJMTFpkWmc3NEt6R0ZXM2FzTUJsbEhwd2pPWUxFb2ZmRzJmWWd5RD",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSm14NElIMzhrZ1NIcm85YXVxVUl3cFBhS0ExbldXYkJoN040bkdsX2o2NkotWDl1Nm1KblRadkpNWjdFczg0dXY2M0FrSmo1aEVTUGZzeXI5dm1HdWRTbVJUbHBXUjZNUi00QUdnbl84c0x3eDJMTFpkWmc3NEt6R0ZXM2FzTUJsbEhwd2pPWUxFb2ZmRzJmWWd5RDNnYTJpQTR2azdpRGl1bnhjUEhyRjV0WHF3OHNPSkZCd3JQekpEdw?oc=5",
@@ -433,6 +433,15 @@
       "fecha": "2026-11-30T13:22:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.lWnMcOl0bH-rVyMcfzPQ-w&pid=News",
       "tema": "Fomag"
+    },
+    {
+      "titulo": "¿Quién le pone orden a EMCO FARMA en el Tolima ? - CambioIn",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVJ5NzJWenVSMW9abkdzVU5Bdk5TaG14VklhT3NvOF9XSVFsVE80NlFIZUM2R054bjdVNTNsUi0xM2hnekF5cXV4RGVWa09BWW54dkZ2czhEOFdNQ0FoUk80QTJnYjI0d0FGX0otT2szRFh2RllMQWRrT2pUU1Bob05B?oc=5\" target=\"_blank\">¿Quién le p",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVJ5NzJWenVSMW9abkdzVU5Bdk5TaG14VklhT3NvOF9XSVFsVE80NlFIZUM2R054bjdVNTNsUi0xM2hnekF5cXV4RGVWa09BWW54dkZ2czhEOFdNQ0FoUk80QTJnYjI0d0FGX0otT2szRFh2RllMQWRrT2pUU1Bob05B?oc=5",
+      "medio": "CambioIn",
+      "fecha": "2026-11-30T08:00:00.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "SEP consolida nueva etapa educativa con lectura, salud y bienestar; reconoce participación del magisterio - Impulso Informativo |",
@@ -525,19 +534,19 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud fija 34 compromisos al Fomag y Sanidad Militar por fallas en atención - Infobae",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRX",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRXJGSC0ybGYyYzhfVGZ0M1ZqSHk2N3o0dml4WVNRTTJETjlkTVo4ZjjSAd4BQVVfeXFMTW1WRVFQMjF0QzBuTmsyX1psV2YyWWhXeVFXWEFhS3FRRHpoRkp3MGF3TFNidmVRMDR1ZXRBS3Jxc0NnU0VXUlVYSDZGSmhQNkJ5M20xTko2R2lQUFdrdHh5dGcySVZXYWo1eDk1ZEprdjlvVXJsVVlULXRZZ1BMa2xNeW1kTWZtc1ZEWlZkTFFwRGpaYTU1QXRyUXdvUVhUR3NQdUZicTJjaVJDOW9rcWhYa0Z5OGtzdDZxWVd4bGd6akVnZDdheXpuVlFsWUZ1LXNSZkNNRGtFRVBMX2RR?oc=5",
-      "medio": "Infobae",
+      "titulo": "Supersalud establece 34 compromisos a FOMAG y Sanidad Militar para 2026 - consultorsalud",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9IVlBSOW9IWnlsRmpJYkpsb24xcmNJNUNwQnFlWXlza1VOZmt5OXdwTm9FeTBpN2RhRVM4ZEs2S0FBX3B2aDVienhoemQtYTg0RXp3QUFBYWJUSFg4MWNHMlpaMjg5OUpvU1Jsdm92d2dBZEFsR2FmdQ?oc=5\" target=\"_blank\">Supersalud establece 34 c",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IVlBSOW9IWnlsRmpJYkpsb24xcmNJNUNwQnFlWXlza1VOZmt5OXdwTm9FeTBpN2RhRVM4ZEs2S0FBX3B2aDVienhoemQtYTg0RXp3QUFBYWJUSFg4MWNHMlpaMjg5OUpvU1Jsdm92d2dBZEFsR2FmdQ?oc=5",
+      "medio": "consultorsalud",
       "fecha": "2026-11-26T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
     {
-      "titulo": "Supersalud establece 34 compromisos a FOMAG y Sanidad Militar para 2026 - consultorsalud",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9IVlBSOW9IWnlsRmpJYkpsb24xcmNJNUNwQnFlWXlza1VOZmt5OXdwTm9FeTBpN2RhRVM4ZEs2S0FBX3B2aDVienhoemQtYTg0RXp3QUFBYWJUSFg4MWNHMlpaMjg5OUpvU1Jsdm92d2dBZEFsR2FmdQ?oc=5\" target=\"_blank\">Supersalud establece 34 c",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IVlBSOW9IWnlsRmpJYkpsb24xcmNJNUNwQnFlWXlza1VOZmt5OXdwTm9FeTBpN2RhRVM4ZEs2S0FBX3B2aDVienhoemQtYTg0RXp3QUFBYWJUSFg4MWNHMlpaMjg5OUpvU1Jsdm92d2dBZEFsR2FmdQ?oc=5",
-      "medio": "consultorsalud",
+      "titulo": "Supersalud fija 34 compromisos al Fomag y Sanidad Militar por fallas en atención - Infobae",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRX",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUdHdnFvekJCYzdWSGxLMFdMTm5ZdHNRU1dLa2RZbVk3TUdld1ZZcFhEZ2FHS3JQdl9jWmZ0cTFnd1gweFhlTzVFMXM4NVlTcE9ab2Fva1JyU2ZxQ2ZNLTFHVUgxSE02a0pja2RfbjhlUlRwQ0xwVnk3RTFzN2w3SEtmSlF3MjFlaklmY3R2QnJWYUxYeklsaEpKRXJGSC0ybGYyYzhfVGZ0M1ZqSHk2N3o0dml4WVNRTTJETjlkTVo4ZjjSAd4BQVVfeXFMTW1WRVFQMjF0QzBuTmsyX1psV2YyWWhXeVFXWEFhS3FRRHpoRkp3MGF3TFNidmVRMDR1ZXRBS3Jxc0NnU0VXUlVYSDZGSmhQNkJ5M20xTko2R2lQUFdrdHh5dGcySVZXYWo1eDk1ZEprdjlvVXJsVVlULXRZZ1BMa2xNeW1kTWZtc1ZEWlZkTFFwRGpaYTU1QXRyUXdvUVhUR3NQdUZicTJjaVJDOW9rcWhYa0Z5OGtzdDZxWVd4bGd6akVnZDdheXpuVlFsWUZ1LXNSZkNNRGtFRVBMX2RR?oc=5",
+      "medio": "Infobae",
       "fecha": "2026-11-26T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -597,6 +606,24 @@
       "tema": "Fomag"
     },
     {
+      "titulo": "Fomag y Sanidad militar asumen 34 compromisos por fallas en prestación de servicios y demoras en entrega de medicamentos - ELHERALDO.CO",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHBIaVpjMWNwcDZoQmhqS1JYcmNHek1uejNISmd2b29nZTdnNThmWXlySnVyZTBIUjFYWUdrcU1xVmtvLWMtMGtQa0t1T1k0R2lnOVV4emhvc2FMRnhRMUd3M0c0SDZBcnpwWnpGdlZObUdDMzFzZ0dpaE9NT2tFQUk4dmlNWG5NdXAyWS1STVF0aGdqWWZLX2M0U2",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHBIaVpjMWNwcDZoQmhqS1JYcmNHek1uejNISmd2b29nZTdnNThmWXlySnVyZTBIUjFYWUdrcU1xVmtvLWMtMGtQa0t1T1k0R2lnOVV4emhvc2FMRnhRMUd3M0c0SDZBcnpwWnpGdlZObUdDMzFzZ0dpaE9NT2tFQUk4dmlNWG5NdXAyWS1STVF0aGdqWWZLX2M0U2lzWmZlNU1FSlV2VmNYODNWaXd5aFR0SEZ1MXFKVGpGMXNhQ0t6Tm44SmR1NkQ5aVZMMVlUc05hdldmQmsyUGJTak1zSERhTUVKODk2aERYTEljRUo5NEpMSXc?oc=5",
+      "medio": "ELHERALDO.CO",
+      "fecha": "2026-11-25T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Supersalud fija 34 compromisos al FOMAG y Sanidad Militar por fallas en la atención médica - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOE",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOExRbGRGeVlieFJDSTlGSjZjWWNua0MwTjVDY1pVXzYwREtsUDdXSjjSAdcBQVVfeXFMTmQ2U2o1ekF1LUlLbzFsSWhwYjgyN1FUYlhNU2V6YjJtS1FVMGJhZ2JvdVVKTVNzWnp3eEZ4RC1MblRxWUZCY0h4UGIxZVp6ZGk5UC1raTVydk42MV91NGJHbTVaZ1VOZ21qbGI4YXBRUGs0WUNoOUF2dnctYWRRcjI0bmE5bHFtSnRzakJraXBLRHZ1MmtzSGxqT0VBNUVGZ2c4djZfZXdSbGtfWlRxWGhKX0VnUWRaRDlJYVAtaEtuR2Nfb0hFb1cxbVpsWUZzSEJNaFZOOGs?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-11-25T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
       "titulo": "El Fomag y Sanidad Militar deberán entregar más de 15 mil 500 medicamentos pendientes y corregir fallas - La Patria",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1Z1UnpGTUtuUC02SnhQM0h2bzRManVkSGNNTjVzRXc?oc=5",
@@ -615,15 +642,6 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Fomag y Sanidad militar asumen 34 compromisos por fallas en prestación de servicios y demoras en entrega de medicamentos - ELHERALDO.CO",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHBIaVpjMWNwcDZoQmhqS1JYcmNHek1uejNISmd2b29nZTdnNThmWXlySnVyZTBIUjFYWUdrcU1xVmtvLWMtMGtQa0t1T1k0R2lnOVV4emhvc2FMRnhRMUd3M0c0SDZBcnpwWnpGdlZObUdDMzFzZ0dpaE9NT2tFQUk4dmlNWG5NdXAyWS1STVF0aGdqWWZLX2M0U2",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHBIaVpjMWNwcDZoQmhqS1JYcmNHek1uejNISmd2b29nZTdnNThmWXlySnVyZTBIUjFYWUdrcU1xVmtvLWMtMGtQa0t1T1k0R2lnOVV4emhvc2FMRnhRMUd3M0c0SDZBcnpwWnpGdlZObUdDMzFzZ0dpaE9NT2tFQUk4dmlNWG5NdXAyWS1STVF0aGdqWWZLX2M0U2lzWmZlNU1FSlV2VmNYODNWaXd5aFR0SEZ1MXFKVGpGMXNhQ0t6Tm44SmR1NkQ5aVZMMVlUc05hdldmQmsyUGJTak1zSERhTUVKODk2aERYTEljRUo5NEpMSXc?oc=5",
-      "medio": "ELHERALDO.CO",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
       "titulo": "Supersalud detecta fallas en atención del Fomag y Sanidad Militar - El Meridiano",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcF",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcFM2LWRoN0RrdXJyNW9wblBT?oc=5",
@@ -637,15 +655,6 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1pWQQ?oc=5",
       "medio": "Zona Cero",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Supersalud fija 34 compromisos al FOMAG y Sanidad Militar por fallas en la atención médica - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOE",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOExRbGRGeVlieFJDSTlGSjZjWWNua0MwTjVDY1pVXzYwREtsUDdXSjjSAdcBQVVfeXFMTmQ2U2o1ekF1LUlLbzFsSWhwYjgyN1FUYlhNU2V6YjJtS1FVMGJhZ2JvdVVKTVNzWnp3eEZ4RC1MblRxWUZCY0h4UGIxZVp6ZGk5UC1raTVydk42MV91NGJHbTVaZ1VOZ21qbGI4YXBRUGs0WUNoOUF2dnctYWRRcjI0bmE5bHFtSnRzakJraXBLRHZ1MmtzSGxqT0VBNUVGZ2c4djZfZXdSbGtfWlRxWGhKX0VnUWRaRDlJYVAtaEtuR2Nfb0hFb1cxbVpsWUZzSEJNaFZOOGs?oc=5",
-      "medio": "Caracol Radio",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -675,7 +684,7 @@
       "medio": "RED+ Noticias",
       "fecha": "2026-11-24T08:00:00.000Z",
       "imagen": "",
-      "tema": "Fomag"
+      "tema": "Fomag transición Fiduprevisora"
     },
     {
       "titulo": "Bloqueos hoy en Bogotá: protesta de maestros en la calle 72 genera desvíos en rutas del SITP - Minuto60",
@@ -712,15 +721,6 @@
       "fecha": "2026-11-23T12:03:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.sADQdjlCkYV9W6iD6RAPtA&pid=News",
       "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "Salud de los maestros: el Fomag avanza en su transición mientras arrastra deudas por más de $2,4 billones - IFM Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXpBRWxqakJPd3FSc24tSDNEQWhOWkRGd0RmOEx0SFZ2azdDc3FPUXdaclBuamhUS25tTTR4dDloWGZCS1o4eklLdV9hNEhJbFotQWNlTnVyZHFVNGFPOGVuNnpXdnpnbndPUlJjb0V2ek05cE9pRkRMRVNlSmFKT2RQbUlob2FBU3JiMnRYdS1fN0tuc0xQMTYxNk",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXpBRWxqakJPd3FSc24tSDNEQWhOWkRGd0RmOEx0SFZ2azdDc3FPUXdaclBuamhUS25tTTR4dDloWGZCS1o4eklLdV9hNEhJbFotQWNlTnVyZHFVNGFPOGVuNnpXdnpnbndPUlJjb0V2ek05cE9pRkRMRVNlSmFKT2RQbUlob2FBU3JiMnRYdS1fN0tuc0xQMTYxNkZVNGozTlliQlV5OHZJWmxSNUhUQQ?oc=5",
-      "medio": "IFM Noticias",
-      "fecha": "2026-11-23T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
     }
   ]
 }
