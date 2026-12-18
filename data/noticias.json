@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-18T07:51:13.755Z",
+  "actualizado": "2026-12-18T14:34:51.111Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Deudas del sistema de salud del magisterio ponen en aprietos la atención médica de los docentes en el Cesar - Howl.link",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE93aDhrdXFUWDN2cFo2SE5oRXM0czUzUlg5eV84cExMTnpNY3dqdDNlLTVzeXlaeF9UZ0lZ?oc=5\" target=\"_blank\">Deudas del sistema de salud del magisterio ponen en aprietos la atención médica de los docentes en el Cesar",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93aDhrdXFUWDN2cFo2SE5oRXM0czUzUlg5eV84cExMTnpNY3dqdDNlLTVzeXlaeF9UZ0lZ?oc=5",
+      "medio": "Howl.link",
+      "fecha": "2026-12-18T10:42:08.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
     {
       "titulo": "Superintendencia de Salud impuso multas por casi $4.000 millones a 10 IPS por fallas en la atención: pusieron en riesgo a los usuarios",
       "resumen": "La entidad informó que las sanciones se establecieron entre agosto y diciembre de 2026. Las instituciones registraron incumplimientos de protocolos y barreras para garantizar el acceso a los servicios ...",
@@ -99,7 +108,7 @@
       "medio": "Red+ Noticias",
       "fecha": "2026-12-13T11:06:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.NS0qtA5PcNJBoWzzy4gIxw&pid=News",
-      "tema": "Fecode Fomag"
+      "tema": "Fomag proyecto de ley"
     },
     {
       "titulo": "Fecode anuncia paro nacional de 48 horas en enero de 2027: estas son las fechas",
@@ -183,15 +192,6 @@
       "tema": "Fomag transición Fiduprevisora"
     },
     {
-      "titulo": "Salud de los maestros: MinEducación exige a Fiduprevisora plan de choque ante las fallas de atención - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVRmSDhjZHgydGxiM2t3endSaUJlVFNzM0JLZlFoMVhaSlQ3N2FkVzZ4a1B2VWt1eUhsUXRJNEd4RU5tdW9XNWl0ZXdTZHpiSTF5QW9IdWU5UnpKek9VcnctbFlFODVrWG9NR0NvajVlT2FmeFJZWXh6TjlIOUJYaDRCRWYxdlNTeUpNeWdkSmxKUlhiTU9SUU8wZi",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVRmSDhjZHgydGxiM2t3endSaUJlVFNzM0JLZlFoMVhaSlQ3N2FkVzZ4a1B2VWt1eUhsUXRJNEd4RU5tdW9XNWl0ZXdTZHpiSTF5QW9IdWU5UnpKek9VcnctbFlFODVrWG9NR0NvajVlT2FmeFJZWXh6TjlIOUJYaDRCRWYxdlNTeUpNeWdkSmxKUlhiTU9SUU8wZi1XQlAyQU9zUWdjZEhlekdZcElCLVpMRUZmSzZZUzdzZV93ZlBmTUN0VVRJOHpwU2t3azDSAeMBQVVfeXFMTkJiU0lDazVEbHR6TUtFSXFPeS0tM2ZKT3lUUklyc09Ga1RVaEczU29aTzVQeTRHc25BNnIwb2pGVU16TUE1b0tvZ3V6TWpZcGRCeXpUZi0zQ3RvUlpnUjdVMU02M0FyNWg4dms5NGJwYXdON1NTc1FWc2Y4YWFnTWRCOWZLeGZIUElOZmI2RHJUWFZaUXBEU3JhOE90Y3pYVVN2NDdzclhGUUJFS2ZJV2NWMmtCcVF0dDJOLW5tVUtlWUYxUEhkU2xiOHNtQTYzOEhVRjdmejlBcFVNdVMwVXAxT3M?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-09T20:19:20.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
       "titulo": "Ministra de Educación, Ilva Myriam Hoyos, respondió a protesta de Fecode por servicio vital. Foto: Ministerio de Educación y Fecode",
       "resumen": "La ministra Ilva Myriam Hoyos salió a responderles a profesores que se manifestaban frente a las instalaciones de la entidad. Confirmó medidas por problemática.",
       "link": "https://redmas.com.co/colombia/no-da-espera-ministra-de-educacion-les-da-la-cara-a-los-profesores-de-colombia-y-anuncia-plan-para-enfrentar-crisis-20261209-0032.html",
@@ -255,6 +255,15 @@
       "tema": "Fomag"
     },
     {
+      "titulo": "Salud de los maestros: MinEducación exige a Fiduprevisora plan de choque ante las fallas de atención - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVRmSDhjZHgydGxiM2t3endSaUJlVFNzM0JLZlFoMVhaSlQ3N2FkVzZ4a1B2VWt1eUhsUXRJNEd4RU5tdW9XNWl0ZXdTZHpiSTF5QW9IdWU5UnpKek9VcnctbFlFODVrWG9NR0NvajVlT2FmeFJZWXh6TjlIOUJYaDRCRWYxdlNTeUpNeWdkSmxKUlhiTU9SUU8wZi",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVRmSDhjZHgydGxiM2t3endSaUJlVFNzM0JLZlFoMVhaSlQ3N2FkVzZ4a1B2VWt1eUhsUXRJNEd4RU5tdW9XNWl0ZXdTZHpiSTF5QW9IdWU5UnpKek9VcnctbFlFODVrWG9NR0NvajVlT2FmeFJZWXh6TjlIOUJYaDRCRWYxdlNTeUpNeWdkSmxKUlhiTU9SUU8wZi1XQlAyQU9zUWdjZEhlekdZcElCLVpMRUZmSzZZUzdzZV93ZlBmTUN0VVRJOHpwU2t3azDSAeMBQVVfeXFMTkJiU0lDazVEbHR6TUtFSXFPeS0tM2ZKT3lUUklyc09Ga1RVaEczU29aTzVQeTRHc25BNnIwb2pGVU16TUE1b0tvZ3V6TWpZcGRCeXpUZi0zQ3RvUlpnUjdVMU02M0FyNWg4dms5NGJwYXdON1NTc1FWc2Y4YWFnTWRCOWZLeGZIUElOZmI2RHJUWFZaUXBEU3JhOE90Y3pYVVN2NDdzclhGUUJFS2ZJV2NWMmtCcVF0dDJOLW5tVUtlWUYxUEhkU2xiOHNtQTYzOEhVRjdmejlBcFVNdVMwVXAxT3M?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-09T08:00:00.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
+    {
       "titulo": "Ministerio de Educación intensifica supervisión en Barranquilla ante crisis en la salud de los docentes - IFM Noticias",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxORHVfMHFjdXFCaGN2QldlZG1ReUgxWE1Sc2pQVTZaQUxkalM3NVFNQ1ZZWWk1R1laek9fejdGaGd3a1U1UkNrRVplWHFCSHd1UWZnZ05FbFRMWVRQV2VyOTZlRldGZVhZTXFzWnpLWV9JdjBpbU5OUGllSXVXcFpsaFJhaGtJOFhiZ004ZGZQckVndFd5TkEyZVdVcW",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHVfMHFjdXFCaGN2QldlZG1ReUgxWE1Sc2pQVTZaQUxkalM3NVFNQ1ZZWWk1R1laek9fejdGaGd3a1U1UkNrRVplWHFCSHd1UWZnZ05FbFRMWVRQV2VyOTZlRldGZVhZTXFzWnpLWV9JdjBpbU5OUGllSXVXcFpsaFJhaGtJOFhiZ004ZGZQckVndFd5TkEyZVdVcWViM0ZhTmRTZFlLRUVkb1ZYeUhoTzF3STU?oc=5",
@@ -291,19 +300,19 @@
       "tema": "Fecode Fomag"
     },
     {
-      "titulo": "Ministra de Educación visitó el Fomag en Barranquilla ante quejas de docentes por atención en salud - - Emisora Atlántico 1070 AM",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0Vz",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0VzdLTW1sNW1BcUlKeS1jZXJ4U1VNanE4cVNlMjdIZVNDckxGejFQZVFkcHVfS3NxTTVlcC0zX1hHRtIB3AFBVV95cUxPd3drTzB0aUR4YlVSYU9rV1Uyc3hMWXVfNFpsMV90c2lWNFZUd2UwT2NVTmJJd2liZ092bm9oRzdGWHVlbTVPby1TWDE5a01qMzNqVEtVbURoWjNqNnlKNkRUZi1uS0Ftdk9IVEw0TkVpcHV1cDdmWjFIbVY2U2FIVk5Wbk04Mk1LMi1KR3dVNEFaR0JnY2licGR6OHZ5SzlXU0dyN2FNdVY1b29ic1NaUUZwem44ZGNDN1ZjRHNHRlh2V2xmUVNJVXYzeWRXWGtpRVE4WllRV2FrMzNG?oc=5",
-      "medio": "Emisora Atlántico 1070 AM",
+      "titulo": "Mineducación mantiene seguimiento a la atención en salud del Fomag en Barranquilla - ELHERALDO.CO",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYy1xclh4RjhxSFdBQ0w3QldYM0xreGQ0a0NNQ2pweGkxUi04WVFkVjJKWWljMVR2cUozR2liel80NzhiQWl6SzVhMWFGT1FtNHd5M2dxYnhEME9OOFVsUUpDdWdyWkF1MTJhSWhjdC1hMUYzdEhhejhQQklaVWFVS2RmUEtleEt4WWM5bHowTnY3bHg4dnd3OXF6ZW",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYy1xclh4RjhxSFdBQ0w3QldYM0xreGQ0a0NNQ2pweGkxUi04WVFkVjJKWWljMVR2cUozR2liel80NzhiQWl6SzVhMWFGT1FtNHd5M2dxYnhEME9OOFVsUUpDdWdyWkF1MTJhSWhjdC1hMUYzdEhhejhQQklaVWFVS2RmUEtleEt4WWM5bHowTnY3bHg4dnd3OXF6ZWJYOVVaeWlicDRnRUQ5RFN5aEt0Ync4QlNfSkxUbHdVZHoweEdSNnJpblhxelotYks0ZENqZUNqbEFLRWY0UdIB9AFBVV95cUxQX3hWYnk5WHlJZ2FQXzd1SjhfN0FOWU9IQlhyVEwwLTB2Tld6ZTNxYi1ka2xXT0ZjdHN3NUdXVWtSbjZiaXcwUXgyV2IwRTktN29RMFM0SjRrclp2bnpjWFRVcWZhenJfWUpJQ3oxRnBZUXBxeTFOSWNQMlJZRnlxUXhvcUVuSGNDdjNSUnpwaXN1U01vSnZ2NDZrMm9IRVZPNkpDMS0tMVM0a1BPWng0OWRNY3pCQ2QzckVOSlRlbmZMTzEtLWNQeE1tUGh4SFRXTEViY1JOTkNnVnVyUUQxX0dab3V0dDl1c19EblA0b2tCLXZr?oc=5",
+      "medio": "ELHERALDO.CO",
       "fecha": "2026-12-08T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
     {
-      "titulo": "Mineducación mantiene seguimiento a la atención en salud del Fomag en Barranquilla - ELHERALDO.CO",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYy1xclh4RjhxSFdBQ0w3QldYM0xreGQ0a0NNQ2pweGkxUi04WVFkVjJKWWljMVR2cUozR2liel80NzhiQWl6SzVhMWFGT1FtNHd5M2dxYnhEME9OOFVsUUpDdWdyWkF1MTJhSWhjdC1hMUYzdEhhejhQQklaVWFVS2RmUEtleEt4WWM5bHowTnY3bHg4dnd3OXF6ZW",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYy1xclh4RjhxSFdBQ0w3QldYM0xreGQ0a0NNQ2pweGkxUi04WVFkVjJKWWljMVR2cUozR2liel80NzhiQWl6SzVhMWFGT1FtNHd5M2dxYnhEME9OOFVsUUpDdWdyWkF1MTJhSWhjdC1hMUYzdEhhejhQQklaVWFVS2RmUEtleEt4WWM5bHowTnY3bHg4dnd3OXF6ZWJYOVVaeWlicDRnRUQ5RFN5aEt0Ync4QlNfSkxUbHdVZHoweEdSNnJpblhxelotYks0ZENqZUNqbEFLRWY0UdIB9AFBVV95cUxQX3hWYnk5WHlJZ2FQXzd1SjhfN0FOWU9IQlhyVEwwLTB2Tld6ZTNxYi1ka2xXT0ZjdHN3NUdXVWtSbjZiaXcwUXgyV2IwRTktN29RMFM0SjRrclp2bnpjWFRVcWZhenJfWUpJQ3oxRnBZUXBxeTFOSWNQMlJZRnlxUXhvcUVuSGNDdjNSUnpwaXN1U01vSnZ2NDZrMm9IRVZPNkpDMS0tMVM0a1BPWng0OWRNY3pCQ2QzckVOSlRlbmZMTzEtLWNQeE1tUGh4SFRXTEViY1JOTkNnVnVyUUQxX0dab3V0dDl1c19EblA0b2tCLXZr?oc=5",
-      "medio": "ELHERALDO.CO",
+      "titulo": "Ministra de Educación visitó el Fomag en Barranquilla ante quejas de docentes por atención en salud - - Emisora Atlántico 1070 AM",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0Vz",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0VzdLTW1sNW1BcUlKeS1jZXJ4U1VNanE4cVNlMjdIZVNDckxGejFQZVFkcHVfS3NxTTVlcC0zX1hHRtIB3AFBVV95cUxPd3drTzB0aUR4YlVSYU9rV1Uyc3hMWXVfNFpsMV90c2lWNFZUd2UwT2NVTmJJd2liZ092bm9oRzdGWHVlbTVPby1TWDE5a01qMzNqVEtVbURoWjNqNnlKNkRUZi1uS0Ftdk9IVEw0TkVpcHV1cDdmWjFIbVY2U2FIVk5Wbk04Mk1LMi1KR3dVNEFaR0JnY2licGR6OHZ5SzlXU0dyN2FNdVY1b29ic1NaUUZwem44ZGNDN1ZjRHNHRlh2V2xmUVNJVXYzeWRXWGtpRVE4WllRV2FrMzNG?oc=5",
+      "medio": "Emisora Atlántico 1070 AM",
       "fecha": "2026-12-08T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -712,15 +721,6 @@
       "fecha": "2026-11-24T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
-    },
-    {
-      "titulo": "Bloqueos hoy en Bogotá: protesta de maestros en la calle 72 genera desvíos en rutas del SITP - Minuto60",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1zUGVabjF5MXlpSUxBRnFWMEJJd3llRmZyNkt5ZG5BUmZmbkhoOXNSMHlHMF9kU0s2SnlEV2hfdnBRdnJlUVhPTm1xbms1VnlhTXZGRy1Wbjdmc2dNeEd1UDg4a0IwaUNqM1RVRmNKR1hVRk1ETGllQmIxZw?oc=5\" target=\"_blank\">Bloqueos hoy en Bogot",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zUGVabjF5MXlpSUxBRnFWMEJJd3llRmZyNkt5ZG5BUmZmbkhoOXNSMHlHMF9kU0s2SnlEV2hfdnBRdnJlUVhPTm1xbms1VnlhTXZGRy1Wbjdmc2dNeEd1UDg4a0IwaUNqM1RVRmNKR1hVRk1ETGllQmIxZw?oc=5",
-      "medio": "Minuto60",
-      "fecha": "2026-11-23T20:15:15.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
     }
   ]
 }
