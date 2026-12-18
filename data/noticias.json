@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T14:34:51.111Z",
+  "actualizado": "2026-12-18T19:24:31.796Z",
   "total": 80,
   "noticias": [
     {
@@ -16,7 +16,7 @@
       "resumen": "La entidad informó que las sanciones se establecieron entre agosto y diciembre de 2026. Las instituciones registraron incumplimientos de protocolos y barreras para garantizar el acceso a los servicios ...",
       "link": "https://www.infobae.com/colombia/2026/12/18/superintendencia-de-salud-impuso-multas-por-casi-4000-millones-a-10-ips-por-fallas-en-la-atencion-pusieron-en-riesgo-a-los-usuarios/",
       "medio": "Infobae",
-      "fecha": "2026-12-17T16:00:00.000Z",
+      "fecha": "2026-12-17T17:14:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Ql2ZAyDgQgMrGGlX8vqY6g&pid=News",
       "tema": "salud del magisterio"
     },
@@ -229,8 +229,8 @@
     },
     {
       "titulo": "MinEducación exige a la Fiduprevisora plan de choque para cumplirle al Fomag - Zona Cero",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHRBV0paS25uUzRwZ3lSc0MwVlA2RXRMTzBPWGpTRUVYWDAzNVhwMEZCUkg4MXpEYjJiT0JYS1dQTE5MdGVvMXN4d2EwTW9fM0gtbE9abGF6eEVteVJKdnJBMHBNQ2E5Mlktd0FjZ2dTeWdzV3lRSFBDY1AzZzdUVURsRXhmZUtmR3NZekFfSFFURF9SNzM5enNOU3",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHRBV0paS25uUzRwZ3lSc0MwVlA2RXRMTzBPWGpTRUVYWDAzNVhwMEZCUkg4MXpEYjJiT0JYS1dQTE5MdGVvMXN4d2EwTW9fM0gtbE9abGF6eEVteVJKdnJBMHBNQ2E5Mlktd0FjZ2dTeWdzV3lRSFBDY1AzZzdUVURsRXhmZUtmR3NZekFfSFFURF9SNzM5enNOU3c2YWdGUG9fY1FLMGc?oc=5",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmU0NzZncjNteFA3R0hmdlEzWVFHYzQyUDJERXJTQmRJeGRsYzA3WEJEanpDT1BMbVFQb1ZYUi1KbGZibWhwX3hUT0NHTFNCOVhidHJ5N0o1WW9NVDZTeWJCOGt4WlBJMzBMMTRZZUNkSHowdU44a0ZSZW1kMFJKanJ4T0N4Rk9yOEpxdTU0eFFRVGhQUjl3Rjh6cW",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmU0NzZncjNteFA3R0hmdlEzWVFHYzQyUDJERXJTQmRJeGRsYzA3WEJEanpDT1BMbVFQb1ZYUi1KbGZibWhwX3hUT0NHTFNCOVhidHJ5N0o1WW9NVDZTeWJCOGt4WlBJMzBMMTRZZUNkSHowdU44a0ZSZW1kMFJKanJ4T0N4Rk9yOEpxdTU0eFFRVGhQUjl3Rjh6cWpZR3lxWjFlT3R5dw?oc=5",
       "medio": "Zona Cero",
       "fecha": "2026-12-09T08:00:00.000Z",
       "imagen": "",
@@ -651,6 +651,15 @@
       "tema": "Fomag"
     },
     {
+      "titulo": "Supersalud fija 34 compromisos al FOMAG y Sanidad Militar por fallas en la atención médica - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOE",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOExRbGRGeVlieFJDSTlGSjZjWWNua0MwTjVDY1pVXzYwREtsUDdXSjjSAdcBQVVfeXFMTmQ2U2o1ekF1LUlLbzFsSWhwYjgyN1FUYlhNU2V6YjJtS1FVMGJhZ2JvdVVKTVNzWnp3eEZ4RC1MblRxWUZCY0h4UGIxZVp6ZGk5UC1raTVydk42MV91NGJHbTVaZ1VOZ21qbGI4YXBRUGs0WUNoOUF2dnctYWRRcjI0bmE5bHFtSnRzakJraXBLRHZ1MmtzSGxqT0VBNUVGZ2c4djZfZXdSbGtfWlRxWGhKX0VnUWRaRDlJYVAtaEtuR2Nfb0hFb1cxbVpsWUZzSEJNaFZOOGs?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-11-25T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
       "titulo": "El Fomag y Sanidad Militar deberán entregar más de 15 mil 500 medicamentos pendientes y corregir fallas - La Patria",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1Z1UnpGTUtuUC02SnhQM0h2bzRManVkSGNNTjVzRXc?oc=5",
@@ -664,15 +673,6 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUE",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUEVTWVFYNV9qanRSSnpGYVB4aDBJWjJvRWJsekhZTzlz0gHIAUFVX3lxTE5WOUpzSkVGbjJnNWQ4QUlCRjlISFJ2SDVvd0pDR2xtbm5ENDRIOGZUR29lTmNxMkkwTGk4b3dkdHYxUC1ReFlyNjExRU4xWVpwckZiekgySlRORkZ3MEJKOFJLd0ZyOUhGdkdyWTFYa1RuWnZmUTJ1c0dqcTAyaXVzRDd1SFUyaHFldlNuZjBWQU42UElHLWY1ekdkV282UkVZZFFYTTBtM21PdEFwYnNOZkV0ZEZXMGtzVlphcElnZ1RsbTRCblJQ?oc=5",
       "medio": "Blu Radio",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Supersalud fija 34 compromisos al FOMAG y Sanidad Militar por fallas en la atención médica - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOE",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOExRbGRGeVlieFJDSTlGSjZjWWNua0MwTjVDY1pVXzYwREtsUDdXSjjSAdcBQVVfeXFMTmQ2U2o1ekF1LUlLbzFsSWhwYjgyN1FUYlhNU2V6YjJtS1FVMGJhZ2JvdVVKTVNzWnp3eEZ4RC1MblRxWUZCY0h4UGIxZVp6ZGk5UC1raTVydk42MV91NGJHbTVaZ1VOZ21qbGI4YXBRUGs0WUNoOUF2dnctYWRRcjI0bmE5bHFtSnRzakJraXBLRHZ1MmtzSGxqT0VBNUVGZ2c4djZfZXdSbGtfWlRxWGhKX0VnUWRaRDlJYVAtaEtuR2Nfb0hFb1cxbVpsWUZzSEJNaFZOOGs?oc=5",
-      "medio": "Caracol Radio",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -705,11 +705,11 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "No va más: Gobierno decide no prorrogar el contrato con Fiduprevisora tras hallazgos en el FOMAG - notasdeactualidad.com",
+      "titulo": "No va más: Gobierno decide no prorrogar el contrato con Fiduprevisora tras hallazgos en el FOMAG - Notas de Actualidad",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFQwSFN4SzBCYi00TUpjd2pDclY5ZnJXWFRUS0JEQ3ZCMWhZOExRYjJQTGVGUGg1Uks4MWlWMnRlcG5EMEdEbVRxUTNtVVF6cGFITG1pWVR6c05SSDMzSy05M2hTSFFWXzl2TGJFV202c0xMd3ZIdjY5dTFoNDBjaTdPb2VybUMzME50aExQMlU2b3hYMXp1dGlSaU",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFQwSFN4SzBCYi00TUpjd2pDclY5ZnJXWFRUS0JEQ3ZCMWhZOExRYjJQTGVGUGg1Uks4MWlWMnRlcG5EMEdEbVRxUTNtVVF6cGFITG1pWVR6c05SSDMzSy05M2hTSFFWXzl2TGJFV202c0xMd3ZIdjY5dTFoNDBjaTdPb2VybUMzME50aExQMlU2b3hYMXp1dGlSaUI4X3JxZDdpS0NRSnBLY1JvU3g3cEd6OEFiNVQ3UjRGUC04ckhkd2xx?oc=5",
-      "medio": "notasdeactualidad.com",
-      "fecha": "2026-11-25T01:30:06.000Z",
+      "medio": "Notas de Actualidad",
+      "fecha": "2026-11-24T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
