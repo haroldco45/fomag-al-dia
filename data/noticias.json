@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T01:54:49.540Z",
+  "actualizado": "2026-12-19T07:17:45.695Z",
   "total": 80,
   "noticias": [
     {
@@ -336,21 +336,21 @@
       "tema": "Fomag"
     },
     {
-      "titulo": "Docentes sin citas médicas en Cali: CHRISTUS suspende servicios - CW+",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVFZNUNwdTkzT1FlQlgweHJrdktWb015Wmx4ck8zQlM3ZVRtd1Nuc0xuQklCUjIwVmVleVc2djJjR04zUmpCUThBdFZHRjkxUmRiTmpOcGltNXZPQVI4a3B6UjYxZmpvLW5SQ0RzNWN0LU51QUdLcE9qT0hSXzdfczdiek1reklaVXZJa3JoY3h1QTJ4SmJTQzlLcm",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVFZNUNwdTkzT1FlQlgweHJrdktWb015Wmx4ck8zQlM3ZVRtd1Nuc0xuQklCUjIwVmVleVc2djJjR04zUmpCUThBdFZHRjkxUmRiTmpOcGltNXZPQVI4a3B6UjYxZmpvLW5SQ0RzNWN0LU51QUdLcE9qT0hSXzdfczdiek1reklaVXZJa3JoY3h1QTJ4SmJTQzlLcmZxaVI1?oc=5",
-      "medio": "CW+",
-      "fecha": "2026-12-06T20:30:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
       "titulo": "CHRISTUS suspende servicios a docentes del FOMAG en las clínicas Farallones y Palma Real",
       "resumen": "Eso sí, no todo se cerró. La prestadora informó que mantendrá habilitados los servicios de urgencias en ambas clínicas. Además, los pacientes hospitalizados seguirán recibiendo atención hasta que les ...",
       "link": "https://cwmas.com.co/suroccidente/valle/2026/12/06/docentes-fomag-cali-christus-suspende-servicios/",
       "medio": "cwmas",
       "fecha": "2026-12-06T12:30:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.fSrlVjfL0hK6nF3FMcTryQ&pid=News",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Docentes sin citas médicas en Cali: CHRISTUS suspende servicios - CW+",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVFZNUNwdTkzT1FlQlgweHJrdktWb015Wmx4ck8zQlM3ZVRtd1Nuc0xuQklCUjIwVmVleVc2djJjR04zUmpCUThBdFZHRjkxUmRiTmpOcGltNXZPQVI4a3B6UjYxZmpvLW5SQ0RzNWN0LU51QUdLcE9qT0hSXzdfczdiek1reklaVXZJa3JoY3h1QTJ4SmJTQzlLcm",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVFZNUNwdTkzT1FlQlgweHJrdktWb015Wmx4ck8zQlM3ZVRtd1Nuc0xuQklCUjIwVmVleVc2djJjR04zUmpCUThBdFZHRjkxUmRiTmpOcGltNXZPQVI4a3B6UjYxZmpvLW5SQ0RzNWN0LU51QUdLcE9qT0hSXzdfczdiek1reklaVXZJa3JoY3h1QTJ4SmJTQzlLcmZxaVI1?oc=5",
+      "medio": "CW+",
+      "fecha": "2026-12-06T08:00:00.000Z",
+      "imagen": "",
       "tema": "Fomag"
     },
     {
@@ -666,7 +666,7 @@
       "medio": "La Patria",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
-      "tema": "Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Supersalud exige respuestas al Fomag y Sanidad Militar: 34 compromisos para corregir - Blu Radio",
