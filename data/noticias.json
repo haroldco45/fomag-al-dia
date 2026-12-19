@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T17:46:56.445Z",
+  "actualizado": "2026-12-19T20:46:15.325Z",
   "total": 80,
   "noticias": [
     {
@@ -27,6 +27,15 @@
       "medio": "Infobae",
       "fecha": "2026-12-17T17:14:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Ql2ZAyDgQgMrGGlX8vqY6g&pid=News",
+      "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "Supersalud impuso en primera instancia multas por $3.974 millones a diez IPS por fallas en la atención a pacientes y barreras de acceso a la salud",
+      "resumen": "La entidad advirtió riesgos para menores, gestantes y pacientes de urgencias; entre los casos hubo una clínica de Barranquilla y una ESE del Meta.",
+      "link": "https://www.eltiempo.com/salud/supersalud-impuso-en-primera-instancia-multas-por-3-974-millones-a-diez-ips-por-fallas-en-la-atencion-a-pacientes-y-barreras-de-acceso-a-la-salud-3610227",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-17T10:47:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.sAcvWS_6YGtiugQOdLCCaQ&pid=News",
       "tema": "salud del magisterio"
     },
     {
@@ -390,12 +399,12 @@
       "tema": "salud del magisterio"
     },
     {
-      "titulo": "Crisis en atención a docentes: CHRISTUS suspende servicios a afiliados del Fomag en Cali y Palmira",
-      "resumen": "El secretario de Salud, Germán Escobar, pidió al Fomag, al Gobierno nacional y a CHRISTUS llegar a un acuerdo para superar las dificultades de pago y restablecer la atención a los docentes.",
-      "link": "https://www.bluradio.com/regiones/pacifico/crisis-en-atencion-a-docentes-christus-suspende-servicios-a-afiliados-del-fomag-en-cali-y-palmira-rg10",
+      "titulo": "Crisis en atención a docentes: CHRISTUS suspende servicios a afiliados del Fomag en Cali y Palmira - Blu Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQl",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQlVrbmozMURUbVZEV2JwYlprNHBqREFSSmZBWHZEOVlFb19MMW5rTnZ2MUFWNUt4ZVBzQk5SaDJUeXZWcVNvM3Q4dFHSAesBQVVfeXFMTmJ4aTk5cjNoUHpCQ2JOUmpjQU5uNlJ2UzYySF9zTEh3bGlsRkNSMnhibGc0c1A1ay13NFlSUzI3d2I4ZHFKUHRRbzY0M1ZwRWNRLWVpcEVya1p6c1QzR3NOYjRHNGY4VC1KYm9DRVVzZDludHJydHNhUkZhaWNsVW15bWljS3lZYjNINWNENWlETi11ejdxdnhnSTBpaGotRXlKN3ZFUDNwQ1hfQlV2TlNkc0ZNR3FYVzlLTFE0UXRRdXRaU1lHWTBhOEZEY0hWNWVUalJiYjFybUdjX3UtclByRHA2aW5MeTQ2QQ?oc=5",
       "medio": "Blu Radio",
-      "fecha": "2026-12-05T10:44:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.8dfToxmT7pOUowi2GZ3ilw&pid=News",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "imagen": "",
       "tema": "Fomag"
     },
     {
@@ -712,15 +721,6 @@
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
-    },
-    {
-      "titulo": "'Medidas necesarias': Ministerio de Educación, de Ilva Myriam Hoyos, notifica a profesores por decisión sobre la atención en salud - RED+ Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxPSHZmRzBiYm5pakV1b0hkUmo2VWNfUnI5Mk9KeVBwVWNlOXIzaFFwNnVIZ3BYVjNnZEREUFFLMUQzRnBkYWdTalczdHJ5bmZ6ZTh5NktaSGxWLU1kT3J6SUcxQnFKaGRhUG1RR0NSek1VdWh6UWRWam9rMUxrTHdyQnVLUk9iZ3hBZmhZWFBRemE0WlJQSFVRcWhHal",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSHZmRzBiYm5pakV1b0hkUmo2VWNfUnI5Mk9KeVBwVWNlOXIzaFFwNnVIZ3BYVjNnZEREUFFLMUQzRnBkYWdTalczdHJ5bmZ6ZTh5NktaSGxWLU1kT3J6SUcxQnFKaGRhUG1RR0NSek1VdWh6UWRWam9rMUxrTHdyQnVLUk9iZ3hBZmhZWFBRemE0WlJQSFVRcWhHalZTSDNzcTM4RW83Wkg5eU5XaTFVa3E3b0VtSWlrLUluUndWdS13Y1Z5SUI4R2V3WmtpLW4tZXJMeEdvb1hVVEtDcUlBYlZSWjVNY0x2UTNqTUYzenNBUTNVZ19aN0hVQWNGYzN2UzZQLUpR?oc=5",
-      "medio": "RED+ Noticias",
-      "fecha": "2026-11-24T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag transición Fiduprevisora"
     }
   ]
 }
