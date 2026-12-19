@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-19T07:17:45.695Z",
+  "actualizado": "2026-12-19T13:27:51.945Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Docentes del Huila denuncian suspensión de servicios de salud y reclaman pagos a las IPS - Diario del Huila",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZG9aVGNGOWVpS1A4ZXFPTGo1VVl0M0lTTDM0TXItSm16YmxCNEt5QTAxU0g0YS0ycWRVUWl6ZEhsTUhvUXBSZVZsWFR3aDVMWk1pY1VkX2FHNmFUR2dtVlM4dnJIb0dP?oc=5\" target=\"_blank\">Docentes del Huila denuncian suspensión de serv",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZG9aVGNGOWVpS1A4ZXFPTGo1VVl0M0lTTDM0TXItSm16YmxCNEt5QTAxU0g0YS0ycWRVUWl6ZEhsTUhvUXBSZVZsWFR3aDVMWk1pY1VkX2FHNmFUR2dtVlM4dnJIb0dP?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-12-19T10:42:49.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
     {
       "titulo": "Deudas del sistema de salud del magisterio ponen en aprietos la atención médica de los docentes en el Cesar - Howl.link",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE93aDhrdXFUWDN2cFo2SE5oRXM0czUzUlg5eV84cExMTnpNY3dqdDNlLTVzeXlaeF9UZ0lZ?oc=5\" target=\"_blank\">Deudas del sistema de salud del magisterio ponen en aprietos la atención médica de los docentes en el Cesar",
@@ -27,7 +36,7 @@
       "medio": "radioguatapuri",
       "fecha": "2026-12-17T06:51:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.LeonP4qSoZf0nUGpNdx5Qg&pid=News",
-      "tema": "Fomag"
+      "tema": "Fomag Nueva EPS docentes"
     },
     {
       "titulo": "Grupo Clínica Médicos suspenderá desde el 23 de diciembre la atención a afiliados del Fomag en Valledupar por millonaria deuda",
@@ -108,7 +117,7 @@
       "medio": "Red+ Noticias",
       "fecha": "2026-12-13T11:06:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.NS0qtA5PcNJBoWzzy4gIxw&pid=News",
-      "tema": "Fomag proyecto de ley"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Fecode anuncia paro nacional de 48 horas en enero de 2027: estas son las fechas",
@@ -156,10 +165,10 @@
       "tema": "Fecode Fomag"
     },
     {
-      "titulo": "Deudas del FOMAG ponen en riesgo las primas de trabajadores de las IPS en el Tolima - elcronista.co",
+      "titulo": "Deudas del FOMAG ponen en riesgo las primas de trabajadores de las IPS en el Tolima - El Cronista",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGlpQkVzT2phclprNDFmazlGWFB4MDJBellEZEQzVFNoc3FaSnUwNXE1LVg2WW00blV2ZUQ0YlVRMVJJaW9nUEUtZXRldlJCSDVHNnA4WHhJdmIxang3NG5McmxrZHpYajNxUkRVd2hEc2V5QzZyUmJDLVdqRE0wR3pic1FKUndlTTFkc3JMaTJLLVk5dGNHYmVwRW",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGlpQkVzT2phclprNDFmazlGWFB4MDJBellEZEQzVFNoc3FaSnUwNXE1LVg2WW00blV2ZUQ0YlVRMVJJaW9nUEUtZXRldlJCSDVHNnA4WHhJdmIxang3NG5McmxrZHpYajNxUkRVd2hEc2V5QzZyUmJDLVdqRE0wR3pic1FKUndlTTFkc3JMaTJLLVk5dGNHYmVwRWp2NHkxNEwyUHVvVG9KNi1MUm1malFUZlBxRG8?oc=5",
-      "medio": "elcronista.co",
+      "medio": "El Cronista",
       "fecha": "2026-12-11T21:39:39.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -712,15 +721,6 @@
       "fecha": "2026-11-24T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag transición Fiduprevisora"
-    },
-    {
-      "titulo": "No va más: Gobierno decide no prorrogar el contrato con Fiduprevisora tras hallazgos en el FOMAG - Notas de Actualidad",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFQwSFN4SzBCYi00TUpjd2pDclY5ZnJXWFRUS0JEQ3ZCMWhZOExRYjJQTGVGUGg1Uks4MWlWMnRlcG5EMEdEbVRxUTNtVVF6cGFITG1pWVR6c05SSDMzSy05M2hTSFFWXzl2TGJFV202c0xMd3ZIdjY5dTFoNDBjaTdPb2VybUMzME50aExQMlU2b3hYMXp1dGlSaU",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFQwSFN4SzBCYi00TUpjd2pDclY5ZnJXWFRUS0JEQ3ZCMWhZOExRYjJQTGVGUGg1Uks4MWlWMnRlcG5EMEdEbVRxUTNtVVF6cGFITG1pWVR6c05SSDMzSy05M2hTSFFWXzl2TGJFV202c0xMd3ZIdjY5dTFoNDBjaTdPb2VybUMzME50aExQMlU2b3hYMXp1dGlSaUI4X3JxZDdpS0NRSnBLY1JvU3g3cEd6OEFiNVQ3UjRGUC04ckhkd2xx?oc=5",
-      "medio": "Notas de Actualidad",
-      "fecha": "2026-11-24T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
     }
   ]
 }
