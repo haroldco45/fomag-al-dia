@@ -1,7 +1,52 @@
 {
-  "actualizado": "2026-12-21T08:13:44.210Z",
+  "actualizado": "2026-12-21T18:03:22.351Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Paro nacional de Fecode: maestros anuncian movilización en enero de 2027 - Revista Semana",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWo3dkxvTV9YeUhKS2JIM1d6TE5KVTdDMXZXeDgtcFl0QjZMelBVNmJWQ05JUXBsalU2WExVTHFwWi1rTEtDaEQ0ejlDYUR3WGo1R2w0MjNCb2huMjZtMUEtd0ZDQmZETnoyN2UxT3hsYTlQREhHeTVfUDIycUZadElCTnY3SERLMk9yNHB1dVA1TTl2SklDOUNVSF",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWo3dkxvTV9YeUhKS2JIM1d6TE5KVTdDMXZXeDgtcFl0QjZMelBVNmJWQ05JUXBsalU2WExVTHFwWi1rTEtDaEQ0ejlDYUR3WGo1R2w0MjNCb2huMjZtMUEtd0ZDQmZETnoyN2UxT3hsYTlQREhHeTVfUDIycUZadElCTnY3SERLMk9yNHB1dVA1TTl2SklDOUNVSFRCWGh3elpSNW5LVHYwanNGUFNDVGdzYWFlZw?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-12-21T17:00:54.000Z",
+      "imagen": "",
+      "tema": "Fecode Fomag"
+    },
+    {
+      "titulo": "Fecode convoca a paro nacional del magisterio para el 28 y 29 de enero de 2027 - Blu Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0lERUlLQWpFNmNnWlBlb2RHWkVjNkpySWN1UTdza2I5MkRPWjlrU202VE1uenBibkNobThrSDEtS2xpRV9FSmVQeEFEZnpVYTdwVmhhckFRNTliQnRoY0d2c2F0WHNzdmFZV0NCX3hzQjFxd0dqT0xMQ2VMZHZYQmxmaFNpMzdLSUZXTS1GVC14YlkybWN6N3dtTl",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0lERUlLQWpFNmNnWlBlb2RHWkVjNkpySWN1UTdza2I5MkRPWjlrU202VE1uenBibkNobThrSDEtS2xpRV9FSmVQeEFEZnpVYTdwVmhhckFRNTliQnRoY0d2c2F0WHNzdmFZV0NCX3hzQjFxd0dqT0xMQ2VMZHZYQmxmaFNpMzdLSUZXTS1GVC14YlkybWN6N3dtTlAwSGVmbFQwanRKeXRRMTBNTWNHY3lRSXVSZ9IBwwFBVV95cUxPNE9GeWFqbE9YNkpLV2xWUWdLdUNvdzZjMDBFeno2OUJ1RmdORVhDdUFxUmJ1Nk9CNlQyWWpQVk53X0FfQXpxZm54RDFMS09NWHg1UXhMZWtLMUJJQTFvR3RsQklIZXpkRTVOLVNhbHVFX2ctSXkyUmhGM1BOLUdHRXpodWI0YkRHenFLZjZJRUREekNESEE1akl5Tk9RTUtVNi1mTFRVRTZPZkhiRU1LNGd3YlpNUnVfbmNncndiV29qTHc?oc=5",
+      "medio": "Blu Radio",
+      "fecha": "2026-12-21T15:34:41.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "Fecode iniciará 2027 con protestas: anuncia paro nacional de dos días",
+      "resumen": "La Federación Colombiana de Trabajadores de la Educación (Fecode) anunció la preparación de un paro nacional del magisterio de 48 horas para el 28 y 29 de enero de 2027. La decisión responde a varios ...",
+      "link": "https://www.msn.com/es-co/noticias/other/fecode-iniciar%C3%A1-2027-con-protestas-anuncia-paro-nacional-de-dos-d%C3%ADas/ar-AA2k4gVY",
+      "medio": "Semana on MSN",
+      "fecha": "2026-12-21T08:56:46.000Z",
+      "imagen": "",
+      "tema": "Fecode Fomag"
+    },
+    {
+      "titulo": "Colombia arranca en 2027 con paro nacional: Fecode hizo llamado para 28 y 29 de enero por crisis",
+      "resumen": "Fecode convocó a un paro nacional del magisterio para el 28 y 29 de enero de 2027 por crisis de salud en el FOMAG, recortes y acuerdos incumplidos ...",
+      "link": "https://www.pulzo.com/nacion/fecode-convoco-paro-nacional-colombia-para-28-29-enero-2027-razones-PP5385320",
+      "medio": "Pulzo",
+      "fecha": "2026-12-21T08:24:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.QYqe8fj-jYlMgmBVJACK2w&pid=News",
+      "tema": "Fecode Fomag"
+    },
+    {
+      "titulo": "Fecode convoca a paro nacional del magisterio para el 28 y 29 de enero de 2027",
+      "resumen": "La Federación Colombiana de Trabajadores de la Educación anunció una jornada de paro nacional de dos días para exigir soluciones a la crisis en la atención médica de los docentes, rechazar los recorte ...",
+      "link": "https://www.bluradio.com/nacion/fecode-convoca-a-paro-nacional-del-magisterio-para-el-28-y-29-de-enero-de-2027-rg10",
+      "medio": "Blu Radio",
+      "fecha": "2026-12-21T07:33:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.JVNLF_TSgU9i40UgQihUrQ&pid=News",
+      "tema": "Fecode Fomag"
+    },
     {
       "titulo": "Docentes del Huila denuncian suspensión de servicios de salud y reclaman pagos a las IPS - Diario del Huila",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZG9aVGNGOWVpS1A4ZXFPTGo1VVl0M0lTTDM0TXItSm16YmxCNEt5QTAxU0g0YS0ycWRVUWl6ZEhsTUhvUXBSZVZsWFR3aDVMWk1pY1VkX2FHNmFUR2dtVlM4dnJIb0dP?oc=5\" target=\"_blank\">Docentes del Huila denuncian suspensión de serv",
@@ -90,7 +135,7 @@
       "medio": "Red+ Noticias",
       "fecha": "2026-12-15T11:12:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mOGlcCo0Qcz_b7iDM-G_Mg&pid=News",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Crisis de salud del Magisterio en Santander: docentes denuncian fallas y falta de atención médica",
@@ -98,15 +143,6 @@
       "link": "https://www.vanguardia.com/santander/2026/12/14/crisis-de-salud-del-magisterio-en-santander-docentes-denuncian-fallas-y-falta-de-atencion-medica/",
       "medio": "Vanguardia",
       "fecha": "2026-12-14T08:19:00.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "Fecode anuncia paro nacional de 48 horas para enero de 2027 - La Opinión Cúcuta",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQOU1ELS11VHM4akR6OGZOdWo4R2Q1SFhSUHd3SGFWdFR6SGdVS1ZLX3FMR0lTQlFQRnZHem5jdzRTa3Exc2h1TzVZQ29MOW5fNGdEYmc0NUMzQmlnU3Roai1HTk5TR0dDeDRFcDJaOE1HR0oxa0JUS2dqTW1aaUZmalZIRjBadFljZzJUOWZHT3oyT2c?oc=5\" targ",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOU1ELS11VHM4akR6OGZOdWo4R2Q1SFhSUHd3SGFWdFR6SGdVS1ZLX3FMR0lTQlFQRnZHem5jdzRTa3Exc2h1TzVZQ29MOW5fNGdEYmc0NUMzQmlnU3Roai1HTk5TR0dDeDRFcDJaOE1HR0oxa0JUS2dqTW1aaUZmalZIRjBadFljZzJUOWZHT3oyT2c?oc=5",
-      "medio": "La Opinión Cúcuta",
-      "fecha": "2026-12-13T14:34:42.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
     },
@@ -138,6 +174,15 @@
       "tema": "Fecode Fomag"
     },
     {
+      "titulo": "Fecode anuncia paro nacional de 48 horas para enero de 2027 - La Opinión Cúcuta",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQOU1ELS11VHM4akR6OGZOdWo4R2Q1SFhSUHd3SGFWdFR6SGdVS1ZLX3FMR0lTQlFQRnZHem5jdzRTa3Exc2h1TzVZQ29MOW5fNGdEYmc0NUMzQmlnU3Roai1HTk5TR0dDeDRFcDJaOE1HR0oxa0JUS2dqTW1aaUZmalZIRjBadFljZzJUOWZHT3oyT2c?oc=5\" targ",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOU1ELS11VHM4akR6OGZOdWo4R2Q1SFhSUHd3SGFWdFR6SGdVS1ZLX3FMR0lTQlFQRnZHem5jdzRTa3Exc2h1TzVZQ29MOW5fNGdEYmc0NUMzQmlnU3Roai1HTk5TR0dDeDRFcDJaOE1HR0oxa0JUS2dqTW1aaUZmalZIRjBadFljZzJUOWZHT3oyT2c?oc=5",
+      "medio": "La Opinión Cúcuta",
+      "fecha": "2026-12-13T08:00:00.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
+    {
       "titulo": "Fecode anuncia paro nacional de 48 horas para enero de 2027",
       "resumen": "La jornada de protesta se realizará el 28 y 29 de enero en rechazo a las medidas del Gobierno sobre educación pública, los recortes presupuestales y la crisis de salud del magisterio.",
       "link": "https://laopinion.co/colombia/fecode-anuncia-paro-nacional-de-48-horas-para-enero-de-2027",
@@ -151,7 +196,7 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPRFlCMURKR1NLRnUzRnlKSkxadzNyY0lUd2M2SlpPRERhWVd1dG5pVDhneVhDSWFGc3g4alN6NmYzbHFHbUtBMmxhZjlpLVNSanV1bHhuY2hTRnM2X3Y1S3lTTFFRTFZmUmZILTdwXzhrS2wwaUh5bEVmYVVyMVNOWVZtOUt0ZEFVQ0pfa1l3YWcwdTdhWlRwRkNmU3",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRFlCMURKR1NLRnUzRnlKSkxadzNyY0lUd2M2SlpPRERhWVd1dG5pVDhneVhDSWFGc3g4alN6NmYzbHFHbUtBMmxhZjlpLVNSanV1bHhuY2hTRnM2X3Y1S3lTTFFRTFZmUmZILTdwXzhrS2wwaUh5bEVmYVVyMVNOWVZtOUt0ZEFVQ0pfa1l3YWcwdTdhWlRwRkNmU3BkenM1TkJvREtIcFhNUkRDdWhrSHZTSzFvak1wMGd4TkUtSS1ucG9TaFdGNHVJWdIB3wFBVV95cUxQRmxBTGgwbGthY3Y3emVKZmk1YmVMbkpsT05MQlpZbE92U01QcnFNaTd2dDgtV1NGbjhZY1d1QW53RDktclRZMVhtbkZGdHQtb0hENXZjU1FCSkE0Y2ZRTl9DQkxna2szWHlhQlpXcDZFVXk0U3g0SnRmS3FQYk9GblpTOTRzQ1k0VEM2TVpuZTdSUFlXZFcydnlvcGdpVlVyYjI0aFZDWUE3enp4dXdfMEZWZGZkM2JoWHkzVUpyRkJMbVNzb3EtbFU2b09vUWg1QTIwWEx2cGhWU1FPSGFV?oc=5",
       "medio": "Caracol Radio",
-      "fecha": "2026-12-12T20:32:39.000Z",
+      "fecha": "2026-12-12T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     },
@@ -341,7 +386,7 @@
       "link": "https://www.bluradio.com/regiones/pacifico/magisterio-en-valle-del-cauca-anuncia-protestas-por-incumplimientos-del-fomag-rg10",
       "medio": "Blu Radio",
       "fecha": "2026-12-07T07:07:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.pZK9oljLL359vgJ2LppNzA&pid=News",
+      "imagen": "",
       "tema": "Fomag"
     },
     {
@@ -673,51 +718,6 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHBIaVpjMWNwcDZoQmhqS1JYcmNHek1uejNISmd2b29nZTdnNThmWXlySnVyZTBIUjFYWUdrcU1xVmtvLWMtMGtQa0t1T1k0R2lnOVV4emhvc2FMRnhRMUd3M0c0SDZBcnpwWnpGdlZObUdDMzFzZ0dpaE9NT2tFQUk4dmlNWG5NdXAyWS1STVF0aGdqWWZLX2M0U2",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHBIaVpjMWNwcDZoQmhqS1JYcmNHek1uejNISmd2b29nZTdnNThmWXlySnVyZTBIUjFYWUdrcU1xVmtvLWMtMGtQa0t1T1k0R2lnOVV4emhvc2FMRnhRMUd3M0c0SDZBcnpwWnpGdlZObUdDMzFzZ0dpaE9NT2tFQUk4dmlNWG5NdXAyWS1STVF0aGdqWWZLX2M0U2lzWmZlNU1FSlV2VmNYODNWaXd5aFR0SEZ1MXFKVGpGMXNhQ0t6Tm44SmR1NkQ5aVZMMVlUc05hdldmQmsyUGJTak1zSERhTUVKODk2aERYTEljRUo5NEpMSXfSAZACQVVfeXFMUEVCeVF5R1QtMzhweldHSjNzaVEtbUk1M05SS3RTQ0x3M0pleURVdGluTTdDT1ctQlRIU3lqRWtmbU45TnJOOHRSOHZpVGl5a0ZaUXJsWnlPbGZRelkyVndNM01CdzBTLWRMWFFnc250MFRCNFRVbjJkZ1d4QmVmRi1WbUZKbGlSN3lNUmVneDJCRDNhd1N6Q2k1R1BybkJtZGVYTmxWVXdDSXMyT1dhcFdVbENvbXhmVkxqNGthRGh0QVpfTEI5dUVUY1F5Wm91eEVXM2p6RG1nRWxWRFFUS1hRNENXSXVWVFROTDBoSEd1dFFZbFoyNHdSengyR05FVTJHaVFpdm9yM2lDSzlvekc?oc=5",
       "medio": "ELHERALDO.CO",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "El Fomag y Sanidad Militar deberán entregar más de 15 mil 500 medicamentos pendientes y corregir fallas - La Patria",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWN5SGxZQm1IcUkzZVNWeGJNcXpmT1hueDFYYVF4cnhPcXFGM3BZMGtkRmdkUGp3bmRzZEdqalI2WkFUMk51bUpqSUlNUFE2TDlBWlpRcDg0Y3B4MWVkVkE2SWZMeEhrell1c2cyOE5xNHpOWktMZnBzcTJEc0FIekVfWU1VV1c5WE1sckZ2X19oeGJZWXhtWHdRQ1Z1UnpGTUtuUC02SnhQM0h2bzRManVkSGNNTjVzRXc?oc=5",
-      "medio": "La Patria",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Supersalud exige respuestas al Fomag y Sanidad Militar: 34 compromisos para corregir - Blu Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUE",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVKSzBaN2VYbG9DS2lCeHp5MDdmVVB0LS1UV0JvQlFPd0FKaWR6X2xqcloxTnFCcmVuQUpDS1liMWc5NTdYaTlZWUxDWXpDd2JnZHdwVnVXbTBCRFlvU0lUbmh1YUxkTHdLb3A2YlRQWm1tUVdNR2ZaQ2YxMS1zaFVwRFF0NC1zT0lMOHBMMnU5RnNZQzBHdEdPUEVTWVFYNV9qanRSSnpGYVB4aDBJWjJvRWJsekhZTzlz0gHIAUFVX3lxTE5WOUpzSkVGbjJnNWQ4QUlCRjlISFJ2SDVvd0pDR2xtbm5ENDRIOGZUR29lTmNxMkkwTGk4b3dkdHYxUC1ReFlyNjExRU4xWVpwckZiekgySlRORkZ3MEJKOFJLd0ZyOUhGdkdyWTFYa1RuWnZmUTJ1c0dqcTAyaXVzRDd1SFUyaHFldlNuZjBWQU42UElHLWY1ekdkV282UkVZZFFYTTBtM21PdEFwYnNOZkV0ZEZXMGtzVlphcElnZ1RsbTRCblJQ?oc=5",
-      "medio": "Blu Radio",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Fomag se comprometió a entregar más de 14 mil medicamentos pendientes - Zona Cero",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9HWVJqRUd0d2lZQ2NtMWItbEFXUm1TOTBkaFk1NjNSaXh6MHJfRER6YlBOUnhWbEI0bnJoWHE3YTY1b0pOejlaRGFZbVBkUzdnemtCbWsweWdmTU1sZURKaS1WRU4yWVVFcFFaV3pjWVZMN2xCdHg0Tzd6Ujk2TGVTeUhnM2VvaFdybWZieDJHUksybGNtVG5tR1pWQQ?oc=5",
-      "medio": "Zona Cero",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Supersalud detecta fallas en atención del Fomag y Sanidad Militar - El Meridiano",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcF",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE1UdXNMUVNlell3MGRsdjdncmJlRjl5bmt5RWdicFFKajFvVTJfalBUSUpNcUIzdmo1VjQtOGhzUlBIdjVya2NaRU9qMEtxNWU5NU5wLWRNVlAxc3g1cGRfQS1OR3NMb3NLM3VUVkwtQ3FvaXFFY0NXS1pZb3AyZjhrTG9JSk1DZ1ZseUx5czRDbUlUOTE0MUJMcFM2LWRoN0RrdXJyNW9wblBT?oc=5",
-      "medio": "El Meridiano",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Más de 500 maestros con problemas renales podrían quedarse sin diálisis desde el primero de diciembre por falta de pagos, aseguró el senador Andrés Forero - Infobae",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxPVkt3cmlLYzZnOFU4bXZyNXZqQ0hEVm1wbHZmdzAwTElSOHktVjI3aHhEUkl4c2FmZE5lRm1vSDJmVUFfbnBsX2FQaHVmcmhUVTg3Tm1pUkZTci10c3MzTXFkZ19SblBRWlF3Wkg4RDM2NjdtM01BUHdoYW1fSmVleU1WN25ZczJCQ21MWjY5ai1HQXZmS3l0RFc5LX",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPVkt3cmlLYzZnOFU4bXZyNXZqQ0hEVm1wbHZmdzAwTElSOHktVjI3aHhEUkl4c2FmZE5lRm1vSDJmVUFfbnBsX2FQaHVmcmhUVTg3Tm1pUkZTci10c3MzTXFkZ19SblBRWlF3Wkg4RDM2NjdtM01BUHdoYW1fSmVleU1WN25ZczJCQ21MWjY5ai1HQXZmS3l0RFc5LXA2NDZwS2hka3pRVkJkSzBpa28tendtbEgxU3h6eEU3ZExMVURoYjB4Z1NfWnVqRVd1ZXh3VzRQZld6NlJreEVVRUZDTmpfV2RwOUR0cHVWZWx0aHpFdmp5U1I5aEUxUnhwcXRnSUs5dXlyUUo4ZmF0Rzk0a0hsVzl0WndHNlp2aUczZ2hKVENR0gG_AkFVX3lxTE82enhiMHprNm4zZTZxcWI4ZFNudWk3NGh4SVZMY0xhVWlaSVJTbVVXYnl6TFVDOWdHM1czUmxBX1J5aWFfUlNQVWQ4OVVacTk2RmlPQndJNWdGNkdYYXJDZnZGVDFrXy12ZVozMTRrdHEzemozYjFIaVRTbkhEaWU2b0RIM195NmtrN3JXT2EzMlJfOG56TjdrbnpiRFMtTVNCU1R1VUE1eGoyYnp6WTROSHNLeUhnLUtwMVJ0VW5IYTg1YThsQmdya2YyZno1dzhpY3c4eTlpNW5FZWN0eUs3T2dzWldiQUJwazlMTzhoQWRpd3ExZEtXbmFZRWxRN1diZlROekliMGt1RDBkWWJ3dDdEbWFiNnF1WmwzV1BLT096WV81Y0U5cXFhT1FXTW9fT0ZwX1l5NWVHNVVUMWM?oc=5",
-      "medio": "Infobae",
       "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
