@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T18:03:22.351Z",
+  "actualizado": "2026-12-22T00:56:40.532Z",
   "total": 80,
   "noticias": [
     {
@@ -21,6 +21,51 @@
       "tema": "salud del magisterio"
     },
     {
+      "titulo": "Fecode convoca a paro nacional de 48 horas para enero de 2027 y declara alerta permanente",
+      "resumen": "La Federación Colombiana de Trabajadores de la Educación (Fecode) anunció un nuevo paro nacional de 48 horas para los días 28 y 29 de enero de 2027, como ...",
+      "link": "https://emisoraatlantico.com.co/nacionales/fecode-convoca-a-paro-nacional-de-48-horas-para-enero-de-2027-y-declara-alerta-permanente/",
+      "medio": "Emisora Atlántico",
+      "fecha": "2026-12-21T12:55:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.aWPj1PA4_pOBM9iN2CkriQ&pid=News",
+      "tema": "Fecode Fomag"
+    },
+    {
+      "titulo": "Fecode prepara paro nacional de 48 horas para enero de 2027: estas son las fechas",
+      "resumen": "La federación reclama soluciones a las dificultades en la atención médica de los docentes, cumplimiento de acuerdos colectivos y garantías.",
+      "link": "https://www.alerta.com.co/actualidad-nacional/fecode-fechas-paro-nacional-para-enero-de-2027-256973",
+      "medio": "alerta",
+      "fecha": "2026-12-21T12:22:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.lLikw8Qwu9aJ6HsQgKljBw&pid=News",
+      "tema": "Fecode Fomag"
+    },
+    {
+      "titulo": "¡AÚN NO SE ACABA EL AÑO! Fecode anuncia paro nacional de maestros por 48 horas para el 28 y 29 de enero de 2027",
+      "resumen": "La Federación Colombiana de Trabajadores de la Educación (Fecode) anunció la preparación de un paro nacional del magisterio de 48 horas, programado para los días 28 y 29 de enero de 2027. La jornada d ...",
+      "link": "https://www.chicanoticias.com/2026/12/21/fecode-anuncia-paro-nacional/",
+      "medio": "Chicanoticias",
+      "fecha": "2026-12-21T12:18:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ZGF4QrOXG0ufOOQZDQQv7w&pid=News",
+      "tema": "Fecode Fomag"
+    },
+    {
+      "titulo": "Fecode convoca paro nacional de 48 horas para el 28 y 29 de enero de 2027",
+      "resumen": "Fecode convocó un paro nacional del magisterio para el 28 y 29 de enero de 2027 por la crisis de salud de los docentes y los recortes en educación.",
+      "link": "https://www.minuto30.com/fecode-paro-nacional-48-horas-28-29-enero-2027/2465710/",
+      "medio": "Minuto30",
+      "fecha": "2026-12-21T11:25:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Zg0oWkjYTbkbn9dtGh0d-g&pid=News",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "Fecode convoca a paro nacional docente de 48 horas en enero de 2027",
+      "resumen": "La Federación Colombiana de Trabajadores de la Educación (Fecode) convocó a los maestros del país a un paro nacional docente de 48 horas el 28 y 29 de enero de 2027, en rechazo a las decisiones del ...",
+      "link": "https://larazon.co/fecode-convoca-a-paro-nacional-docente-de-48-horas-en-enero-de-2027/",
+      "medio": "LA RAZON.CO",
+      "fecha": "2026-12-21T11:25:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.j902ksnRPhMMWfZigrvLCQ&pid=News",
+      "tema": "Fecode Fomag"
+    },
+    {
       "titulo": "Fecode iniciará 2027 con protestas: anuncia paro nacional de dos días",
       "resumen": "La Federación Colombiana de Trabajadores de la Educación (Fecode) anunció la preparación de un paro nacional del magisterio de 48 horas para el 28 y 29 de enero de 2027. La decisión responde a varios ...",
       "link": "https://www.msn.com/es-co/noticias/other/fecode-iniciar%C3%A1-2027-con-protestas-anuncia-paro-nacional-de-dos-d%C3%ADas/ar-AA2k4gVY",
@@ -39,13 +84,22 @@
       "tema": "Fecode Fomag"
     },
     {
+      "titulo": "Fecode: no han empezado las clases y ya anunciaron un paro.",
+      "resumen": "Fecode anunció un paro nacional de docentes para el 28 y 29 de enero de 2027, en medio de reclamos por la atención en salud del magisterio. La protesta fue planteada tras una reunión con el Gobierno q ...",
+      "link": "https://noscogiolanoche.com/fecode-no-han-empezado-las-clases-y-ya-anunciaron-un-paro/",
+      "medio": "noscogiolanoche",
+      "fecha": "2026-12-21T07:53:00.000Z",
+      "imagen": "",
+      "tema": "Fecode Fomag"
+    },
+    {
       "titulo": "Fecode convoca a paro nacional del magisterio para el 28 y 29 de enero de 2027",
       "resumen": "La Federación Colombiana de Trabajadores de la Educación anunció una jornada de paro nacional de dos días para exigir soluciones a la crisis en la atención médica de los docentes, rechazar los recorte ...",
       "link": "https://www.bluradio.com/nacion/fecode-convoca-a-paro-nacional-del-magisterio-para-el-28-y-29-de-enero-de-2027-rg10",
       "medio": "Blu Radio",
       "fecha": "2026-12-21T07:33:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.JVNLF_TSgU9i40UgQihUrQ&pid=News",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Docentes del Huila denuncian suspensión de servicios de salud y reclaman pagos a las IPS - Diario del Huila",
@@ -273,19 +327,19 @@
       "tema": "salud del magisterio"
     },
     {
+      "titulo": "Salud de los maestros: Mineducación vigila en terreno la transición del Fomag mientras pesan deudas por más de $2,4 billones",
+      "resumen": "A cinco semanas de que el Gobierno decidiera no renovar el contrato con Fiduprevisora, la ministra de Educación, Ilva Myriam Hoyos, revisó en ...",
+      "link": "https://ifmnoticias.com/educacion/salud-de-los-maestros-mineducacion-vigila-en-terreno-la-transicion-del-fomag-mie/",
+      "medio": "ifmnoticias",
+      "fecha": "2026-12-09T14:15:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ic3_t4snIKDkg8u_nFRgIQ&pid=News",
+      "tema": "Fomag transición Fiduprevisora"
+    },
+    {
       "titulo": "MinEducación exige a la Fiduprevisora plan de choque para cumplirle al Fomag - Zona Cero",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmU0NzZncjNteFA3R0hmdlEzWVFHYzQyUDJERXJTQmRJeGRsYzA3WEJEanpDT1BMbVFQb1ZYUi1KbGZibWhwX3hUT0NHTFNCOVhidHJ5N0o1WW9NVDZTeWJCOGt4WlBJMzBMMTRZZUNkSHowdU44a0ZSZW1kMFJKanJ4T0N4Rk9yOEpxdTU0eFFRVGhQUjl3Rjh6cW",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmU0NzZncjNteFA3R0hmdlEzWVFHYzQyUDJERXJTQmRJeGRsYzA3WEJEanpDT1BMbVFQb1ZYUi1KbGZibWhwX3hUT0NHTFNCOVhidHJ5N0o1WW9NVDZTeWJCOGt4WlBJMzBMMTRZZUNkSHowdU44a0ZSZW1kMFJKanJ4T0N4Rk9yOEpxdTU0eFFRVGhQUjl3Rjh6cWpZR3lxWjFlT3R5dw?oc=5",
       "medio": "Zona Cero",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Salud de los maestros: Mineducación vigila en terreno la transición del Fomag mientras pesan deudas por más de $2,4 billones - IFM Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnNqeVU4MDZXWER1LWxMTENBRElNT21IcVJRYTVNaWhTalNObXYzMGp2X3phMHBmbU1fd0pBbXVnVXM1MTN4RWcyMVFVMzNrc3QtakUxczRkNHg1NWYydTdRUHZjQVhqa0c5aDJTWWdZT0Z6eDdKOEJUUnJjVXh0SmlwSGk2Z2ZldVdqdlAzbktSaWtaOW1jaEYzM2",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnNqeVU4MDZXWER1LWxMTENBRElNT21IcVJRYTVNaWhTalNObXYzMGp2X3phMHBmbU1fd0pBbXVnVXM1MTN4RWcyMVFVMzNrc3QtakUxczRkNHg1NWYydTdRUHZjQVhqa0c5aDJTWWdZT0Z6eDdKOEJUUnJjVXh0SmlwSGk2Z2ZldVdqdlAzbktSaWtaOW1jaEYzM2o0cnVRaWlZTmRmUnlGcEZYcVF3RE9IQkNKQQ?oc=5",
-      "medio": "IFM Noticias",
       "fecha": "2026-12-09T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -665,60 +719,6 @@
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcXJJN2p4WkhPa3Y3VnhKaGY4a3NndEJJMk5EUndacm1XV2JNNEFaVE4zTXpiX2ZNc3poVlItZGQ1Zmd3NWZ5V1c2aFlTOThrekZwem1vTWEtNXRVYlpYZTZ0M3hkaXYtN2ROaWJabGJpMW5aVmItUVIyeXFjM2p4TVh4aFBCSlR1WXI2c3dHUkNBUUpERHNQc1gwcGlPd0ZnRmJiaDFRbU9jalFfMEJmNXllOHMtMm83MWpSZnpLWXBqSlVwSHB1UklCN0tVZ1FaQjItaXJQNEF6ZWxFY2Itdmk4bTdHcWJDVUpMSXFSeENXa0lpeGpURmlYWV9za09f?oc=5",
       "medio": "RED+ Noticias",
       "fecha": "2026-11-25T22:15:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Fomag asume 19 compromisos con la Supersalud por la salud de los maestros: debe entregar más de 14.500 medicamentos pendientes - Mas Colombia",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBwVVZYZWhKVnprd2ItcU9ORVFCQTBjRXJoNXN3aGdRREZ6ZGR6SEtJYUxnR2x3a3RNRHZrajE0eW8zaWFTeEFzbzE4aWUzTWVWQ1lraS1JZi1fcTJ2SkpWZzJTbVNnUjJSZkEwRmUwb09ybzJu?oc=5\" target=\"_blank\">Fomag asume 19 compromisos con ",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwVVZYZWhKVnprd2ItcU9ORVFCQTBjRXJoNXN3aGdRREZ6ZGR6SEtJYUxnR2x3a3RNRHZrajE0eW8zaWFTeEFzbzE4aWUzTWVWQ1lraS1JZi1fcTJ2SkpWZzJTbVNnUjJSZkEwRmUwb09ybzJu?oc=5",
-      "medio": "Mas Colombia",
-      "fecha": "2026-11-25T20:16:53.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Andrés Forero pidió que el Gobierno se ponga al día con deudas del Fomag para atención de 504 maestros que necesitan diálisis - Infobae",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxObmNzSnY1SVAzdmV5WjZVRi1zSzNJMzdnTFVYVmJvdG9HSEZreU12bFFpUXI5b0N5ZC02YnJjMENjUGt6YlJGclZ1V28yY2FJR2xMclZPbnN4SUd1VHAtU0lqRG0tQkh3Q3BQV01fSFZfUnJQcGdiQ2hkZmw4U2U3YjR5UlN1WGNjUUVlUXN4QmtLRVFWMUdZdmJuTG",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObmNzSnY1SVAzdmV5WjZVRi1zSzNJMzdnTFVYVmJvdG9HSEZreU12bFFpUXI5b0N5ZC02YnJjMENjUGt6YlJGclZ1V28yY2FJR2xMclZPbnN4SUd1VHAtU0lqRG0tQkh3Q3BQV01fSFZfUnJQcGdiQ2hkZmw4U2U3YjR5UlN1WGNjUUVlUXN4QmtLRVFWMUdZdmJuTG5Kd1UxZlFiLWRPZ1NTSWNfbGFkS0JITnY4bGFpWjdQdzRpX0RTYWlBNWU4NHJMS0U1NjJMN2VFV0o2MWhxc0xjS1pIc2NZSlE1TmZhdTJnb09IV0V2UHUyRG5qRDZKMXJDYnNRbThfRg?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-11-25T17:23:53.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Fomag se comprometió a entregar más de 14 mil medicamentos pendientes",
-      "resumen": "Dirección de Sanidad Militar debe entregar 1.019 medicamentos pendientes, responder 480 reclamaciones en salud y mejorar los indicadores de las rutas de atención.",
-      "link": "https://zonacero.com/generales/fomag-se-comprometio-entregar-mas-de-14-mil-medicamentos-pendientes",
-      "medio": "Zona Cero",
-      "fecha": "2026-11-25T14:17:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.rwnftEykMrGjKz5pFfhABQ&pid=News",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Superintendencia Nacional de Salud pone en cintura al FOMAG y a Sanidad Militar.",
-      "resumen": "El Gobierno Nacional por medio de la Superintendencia Nacional de Salud detectó fallas en la atención y prestación de servicios del FOMAG y Sanidad Militar.",
-      "link": "https://redmas.com.co/colombia/gobierno-de-la-espriella-pone-en-cintura-al-fomag-y-sanidad-militar-anuncian-medidas-que-impactan-a-millones-de-afiliados-20261125-0017.html",
-      "medio": "Red+ Noticias",
-      "fecha": "2026-11-25T14:15:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.CI2W6HlD_S3rIT-hB2sDOQ&pid=News",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Supersalud fija 34 compromisos al FOMAG y Sanidad Militar por fallas en la atención médica - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOE",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiNWtxa2lHUkVpQV9RWGg4WV9QWk1MM0ZEMmhZdUVHTkgzcVFBem9zRUtnNllXcnNXYk5QbVR1aTR2UlpVT2NFM0QzZzBEZTNldHJSN1V0WTlkTXNZaW5RVHNLTUVQaDVEeWdsb2dCX09kYnVtWFByM3ZqRGdXdWwtZTlLVEd6NllaNjlxOGU5VFc0YWJPQWpWOExRbGRGeVlieFJDSTlGSjZjWWNua0MwTjVDY1pVXzYwREtsUDdXSjjSAdcBQVVfeXFMTmQ2U2o1ekF1LUlLbzFsSWhwYjgyN1FUYlhNU2V6YjJtS1FVMGJhZ2JvdVVKTVNzWnp3eEZ4RC1MblRxWUZCY0h4UGIxZVp6ZGk5UC1raTVydk42MV91NGJHbTVaZ1VOZ21qbGI4YXBRUGs0WUNoOUF2dnctYWRRcjI0bmE5bHFtSnRzakJraXBLRHZ1MmtzSGxqT0VBNUVGZ2c4djZfZXdSbGtfWlRxWGhKX0VnUWRaRDlJYVAtaEtuR2Nfb0hFb1cxbVpsWUZzSEJNaFZOOGs?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-25T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Fomag y Sanidad militar asumen 34 compromisos por fallas en prestación de servicios y demoras en entrega de medicamentos - ELHERALDO.CO",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHBIaVpjMWNwcDZoQmhqS1JYcmNHek1uejNISmd2b29nZTdnNThmWXlySnVyZTBIUjFYWUdrcU1xVmtvLWMtMGtQa0t1T1k0R2lnOVV4emhvc2FMRnhRMUd3M0c0SDZBcnpwWnpGdlZObUdDMzFzZ0dpaE9NT2tFQUk4dmlNWG5NdXAyWS1STVF0aGdqWWZLX2M0U2",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHBIaVpjMWNwcDZoQmhqS1JYcmNHek1uejNISmd2b29nZTdnNThmWXlySnVyZTBIUjFYWUdrcU1xVmtvLWMtMGtQa0t1T1k0R2lnOVV4emhvc2FMRnhRMUd3M0c0SDZBcnpwWnpGdlZObUdDMzFzZ0dpaE9NT2tFQUk4dmlNWG5NdXAyWS1STVF0aGdqWWZLX2M0U2lzWmZlNU1FSlV2VmNYODNWaXd5aFR0SEZ1MXFKVGpGMXNhQ0t6Tm44SmR1NkQ5aVZMMVlUc05hdldmQmsyUGJTak1zSERhTUVKODk2aERYTEljRUo5NEpMSXfSAZACQVVfeXFMUEVCeVF5R1QtMzhweldHSjNzaVEtbUk1M05SS3RTQ0x3M0pleURVdGluTTdDT1ctQlRIU3lqRWtmbU45TnJOOHRSOHZpVGl5a0ZaUXJsWnlPbGZRelkyVndNM01CdzBTLWRMWFFnc250MFRCNFRVbjJkZ1d4QmVmRi1WbUZKbGlSN3lNUmVneDJCRDNhd1N6Q2k1R1BybkJtZGVYTmxWVXdDSXMyT1dhcFdVbENvbXhmVkxqNGthRGh0QVpfTEI5dUVUY1F5Wm91eEVXM2p6RG1nRWxWRFFUS1hRNENXSXVWVFROTDBoSEd1dFFZbFoyNHdSengyR05FVTJHaVFpdm9yM2lDSzlvekc?oc=5",
-      "medio": "ELHERALDO.CO",
-      "fecha": "2026-11-25T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
     }
