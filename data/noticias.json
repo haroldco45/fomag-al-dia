@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-22T20:56:11.308Z",
+  "actualizado": "2026-12-23T00:57:56.402Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Maestros preparan paro nacional de 48 horas para el 28 y 29 de enero - CW+",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1PdUlvZGZ6OGpHaUtUS1lWZ1M0NV9IaHFtU24zWWR6Y2dvaUV4TEthY3BweUN6VjFCRUkxRmNBTlhaVHAzd3JIaDRxeW5faWpGSGU0NUM3R0RPOHgzRHlaLUYyRG1RQ25oeTJraVRNUnRLZGR0STUzZG4wdw?oc=5\" target=\"_blank\">Maestros preparan par",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PdUlvZGZ6OGpHaUtUS1lWZ1M0NV9IaHFtU24zWWR6Y2dvaUV4TEthY3BweUN6VjFCRUkxRmNBTlhaVHAzd3JIaDRxeW5faWpGSGU0NUM3R0RPOHgzRHlaLUYyRG1RQ25oeTJraVRNUnRLZGR0STUzZG4wdw?oc=5",
+      "medio": "CW+",
+      "fecha": "2026-12-22T18:25:00.000Z",
+      "imagen": "",
+      "tema": "Fecode Fomag"
+    },
     {
       "titulo": "Por la crisis de salud docente, el paro de Fecode en Colombia se prepara para el 28 y 29 de enero",
       "resumen": "El sindicato docente anunció la preparación de un paro nacional de 48 horas. La deuda del fondo de salud del magisterio, el recorte presupuestario y un proyecto de ley sobre operadores privados encabe ...",
@@ -32,10 +41,10 @@
     {
       "titulo": "Incumplimiento del Gobierno provoca el primer paro nacional de 2027: el año inicia movidito",
       "resumen": "Paro nacional Fecode 28 y 29 de enero de 2027: conozca por qué protestan los maestros: crisis del Fomag, recortes y acuerdos incumplidos.",
-      "link": "https://www.msn.com/es-co/noticias/otras/incumplimiento-del-gobierno-provoca-el-primer-paro-nacional-de-2027-el-a%C3%B1o-inicia-movidito/ar-AA2k7EWx",
+      "link": "https://www.msn.com/es-co/noticias/other/incumplimiento-del-gobierno-provoca-el-primer-paro-nacional-de-2027-el-a%C3%B1o-inicia-movidito/ar-AA2k7EWx",
       "medio": "Publimetro on MSN",
       "fecha": "2026-12-22T05:12:36.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.w7xmE7nKiSZJmh5eRqaDMA&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.HgN_2y69Qo2FQcXBUHJXBA&pid=News",
       "tema": "Fecode Fomag"
     },
     {
@@ -712,15 +721,6 @@
       "fecha": "2026-11-27T14:40:00.000Z",
       "imagen": "",
       "tema": "Fomag transición Fiduprevisora"
-    },
-    {
-      "titulo": "Régimen especial o de excepción en salud - Gerencie.com",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1uOWZtSko3aE1EU19RN05LRFNZWmYyY0cyRzNUdXZwZEhtN0xhUjlJeEFOWEFhRG44blpaRDVGM0pyVklFLXI2OGVOd0Z0SEI2YVZCR2hhU2pkYUNNRmF4NEhlcmtfS1NDR0UycUpRdmVNZ0JLdXNPbXFB?oc=5\" target=\"_blank\">Régimen especial o de e",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uOWZtSko3aE1EU19RN05LRFNZWmYyY0cyRzNUdXZwZEhtN0xhUjlJeEFOWEFhRG44blpaRDVGM0pyVklFLXI2OGVOd0Z0SEI2YVZCR2hhU2pkYUNNRmF4NEhlcmtfS1NDR0UycUpRdmVNZ0JLdXNPbXFB?oc=5",
-      "medio": "Gerencie.com",
-      "fecha": "2026-11-27T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag Nueva EPS docentes"
     }
   ]
 }
