@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-23T20:22:08.357Z",
+  "actualizado": "2026-12-24T00:36:18.186Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Polémica: pagos por 27.000 millones en el FOMAG encienden las alarmas",
+      "resumen": "Informes internos señalan pagos que alcanzan 27.041 millones de pesos dirigidos a Global Health Group en 17 meses.",
+      "link": "https://www.hsbnoticias.com/noticias/polemica-pagos-por-27-000-millones-en-el-fomag-encienden-las-alarmas",
+      "medio": "HSB Noticias",
+      "fecha": "2026-12-23T14:49:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.b9cnTOQMvjOkTEBNfhwenw&pid=News",
+      "tema": "Fomag"
+    },
     {
       "titulo": "Con la vida y la salud de los maestros no se juega - Diario La Libertad",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXFHUkROdThPMlhZbDlkd3hvQkNnZ25EbFltVFo1ZnFwU0hwSm9MUXprc2hwVjB4OGVPNFVDUVo1ejhjTk9UenJQSVpldzM3cWl0dGxJUlJ3em5yOFJON04yVjB1OXJBYjFYdWpsbVNaSjc2UmFONWlvN0JZUkFINnF4ZkFlSXFRWXhhTUNrdDNDUXlPVnc?oc=5\" ",
@@ -10,6 +19,15 @@
       "fecha": "2026-12-23T14:27:24.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "FECODE anunció paro de 48 horas en enero 2027: ¿por qué? Razones y fecha de marchas",
+      "resumen": "Fecode anunció un paro nacional de 48 horas tras “acuerdos pendientes con el Gobierno”. Conozca cuáles son las razones de la protesta y qué se sabe de las movilizaciones.",
+      "link": "https://caracol.com.co/2026/12/23/fecode-anuncio-paro-de-48-horas-en-enero-2027-por-que-razones-y-fecha-de-marchas/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-23T09:50:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.M3RpaUY7HOMAq9GE_EJ9-A&pid=News",
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Con la vida y la salud de los maestros no se juega",
@@ -32,11 +50,11 @@
     {
       "titulo": "El modelo de salud de Petro y las otras motivaciones de Fecode para su primer paro nacional en enero de 2027",
       "resumen": "La Federación Colombiana de Trabajadores de la Educación (Fecode) ya anunció su primer paro del 2027. El sindicato de docentes de colegios públicos especificó las fechas y explicó que se realizará en ...",
-      "link": "https://www.msn.com/es-co/noticias/other/el-modelo-de-salud-de-petro-y-las-otras-motivaciones-de-fecode-para-su-primer-paro-nacional-en-enero-de-2027/ar-AA2kaxdT",
+      "link": "https://www.msn.com/es-co/dinero/general/el-modelo-de-salud-de-petro-y-las-otras-motivaciones-de-fecode-para-su-primer-paro-nacional-en-enero-de-2027/ar-AA2kaxdT",
       "medio": "Semana on MSN",
       "fecha": "2026-12-22T19:47:24.000Z",
-      "imagen": "",
-      "tema": "Fecode Fomag"
+      "imagen": "http://www.bing.com/th?id=ONUT.Fu3BvdZV3k-4LWWgVk_j3Q&pid=News",
+      "tema": "Fomag"
     },
     {
       "titulo": "Maestros preparan paro nacional de 48 horas para el 28 y 29 de enero - CW+",
@@ -63,7 +81,7 @@
       "medio": "El Tiempo on MSN",
       "fecha": "2026-12-22T07:35:32.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.W74Wln3BeRMBe4FMLbiw4w&pid=News",
-      "tema": "Fomag"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Ley de Rescate aprobada: maestros pagarán más por salud desde 2027 y las universidades públicas quedan a salvo de los recortes",
@@ -81,7 +99,7 @@
       "medio": "Publimetro on MSN",
       "fecha": "2026-12-22T05:12:36.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.HgN_2y69Qo2FQcXBUHJXBA&pid=News",
-      "tema": "salud del magisterio"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Fecode convoca paro nacional de 48 horas para el 28 y 29 de enero de 2027 - Minuto30",
@@ -99,7 +117,7 @@
       "medio": "Revista Semana",
       "fecha": "2026-12-21T17:00:54.000Z",
       "imagen": "",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Fecode anuncia paro nacional por la salud docente, la educación pública y la Ley de Rescate Fiscal - Boyaca Radio",
@@ -288,7 +306,7 @@
       "medio": "RED+ Noticias",
       "fecha": "2026-12-15T19:12:38.000Z",
       "imagen": "",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "SIMATOL denuncia suspensión de servicios de salud para el magisterio en el Tolima - El Cronista",
@@ -306,7 +324,7 @@
       "medio": "Red+ Noticias",
       "fecha": "2026-12-15T11:12:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mOGlcCo0Qcz_b7iDM-G_Mg&pid=News",
-      "tema": "salud del magisterio"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Crisis de salud del Magisterio en Santander: docentes denuncian fallas y falta de atención médica",
@@ -444,33 +462,6 @@
       "tema": "salud del magisterio"
     },
     {
-      "titulo": "Salud de los maestros: Mineducación vigila en terreno la transición del Fomag mientras pesan deudas por más de $2,4 billones - IFM Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnNqeVU4MDZXWER1LWxMTENBRElNT21IcVJRYTVNaWhTalNObXYzMGp2X3phMHBmbU1fd0pBbXVnVXM1MTN4RWcyMVFVMzNrc3QtakUxczRkNHg1NWYydTdRUHZjQVhqa0c5aDJTWWdZT0Z6eDdKOEJUUnJjVXh0SmlwSGk2Z2ZldVdqdlAzbktSaWtaOW1jaEYzM2",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnNqeVU4MDZXWER1LWxMTENBRElNT21IcVJRYTVNaWhTalNObXYzMGp2X3phMHBmbU1fd0pBbXVnVXM1MTN4RWcyMVFVMzNrc3QtakUxczRkNHg1NWYydTdRUHZjQVhqa0c5aDJTWWdZT0Z6eDdKOEJUUnJjVXh0SmlwSGk2Z2ZldVdqdlAzbktSaWtaOW1jaEYzM2o0cnVRaWlZTmRmUnlGcEZYcVF3RE9IQkNKQQ?oc=5",
-      "medio": "IFM Noticias",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "MinEducación exige a la Fiduprevisora plan de choque para cumplirle al Fomag - Zona Cero",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmU0NzZncjNteFA3R0hmdlEzWVFHYzQyUDJERXJTQmRJeGRsYzA3WEJEanpDT1BMbVFQb1ZYUi1KbGZibWhwX3hUT0NHTFNCOVhidHJ5N0o1WW9NVDZTeWJCOGt4WlBJMzBMMTRZZUNkSHowdU44a0ZSZW1kMFJKanJ4T0N4Rk9yOEpxdTU0eFFRVGhQUjl3Rjh6cW",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmU0NzZncjNteFA3R0hmdlEzWVFHYzQyUDJERXJTQmRJeGRsYzA3WEJEanpDT1BMbVFQb1ZYUi1KbGZibWhwX3hUT0NHTFNCOVhidHJ5N0o1WW9NVDZTeWJCOGt4WlBJMzBMMTRZZUNkSHowdU44a0ZSZW1kMFJKanJ4T0N4Rk9yOEpxdTU0eFFRVGhQUjl3Rjh6cWpZR3lxWjFlT3R5dw?oc=5",
-      "medio": "Zona Cero",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Ministra de Educación exige a Fiduprevisora plan de choque ante fallas en servicios de salud del Fomag - - Atlántico en Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWlvYXVlVGE0bDJJY0JLMnFFVnBPazN4cnlvQWo0RC1jSzQ1ZXZpMUFPbTIzamFPWWExUENaaTQyRjdpdFBJWGJaN1JpcWtqZVlqMDA3TjVBQUZKRUtSX2dxcWxDWWpxMm4zTU1leEJlYVpIc3hkTW9fam5aSWRTYWZkRTBoTkc1UlctamlZVGJJYmZ3REd4aDRlaE",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWlvYXVlVGE0bDJJY0JLMnFFVnBPazN4cnlvQWo0RC1jSzQ1ZXZpMUFPbTIzamFPWWExUENaaTQyRjdpdFBJWGJaN1JpcWtqZVlqMDA3TjVBQUZKRUtSX2dxcWxDWWpxMm4zTU1leEJlYVpIc3hkTW9fam5aSWRTYWZkRTBoTkc1UlctamlZVGJJYmZ3REd4aDRlaEdUbEItNjNCNkktTnpzekROVWNjb3hvZExwLU1weGxoTTdEcFN2aUt5bFctOFFuOEFyY3pGemw5cVJuR09FMlhUME8w0gHnAUFVX3lxTE14bk1lLXp4SVh6bXgwVkpDYUhHS09PZXVHa05fOHZuZ2t0OHNfX3NjX3o0ZDcwZzlVbmhVX2pEUXdjd2tQS05UbmhGd2VpUUFQeWtCYzUyTmdmc2VpaGxQT0ZNTEVlaDdJdEp6dFNzcUhnOFpUSzNKU2R3Rkd3Nk9QQ3BhdEMwWnN4eDVNc2V3eXRBSFZ5cHd6ZVFaMURWR0FmSlFQSDFnRmIwUWNub0RSQ1FTRnNwY2thN3JMcjlENmdoV1VpNGFjWDRMUldKNGxKd3pVQmRQWUtXM0VramxSTzBET0I1RQ?oc=5",
-      "medio": "Atlántico en Noticias",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
       "titulo": "Salud de los maestros: MinEducación exige a Fiduprevisora plan de choque ante las fallas de atención - Caracol Radio",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVRmSDhjZHgydGxiM2t3endSaUJlVFNzM0JLZlFoMVhaSlQ3N2FkVzZ4a1B2VWt1eUhsUXRJNEd4RU5tdW9XNWl0ZXdTZHpiSTF5QW9IdWU5UnpKek9VcnctbFlFODVrWG9NR0NvajVlT2FmeFJZWXh6TjlIOUJYaDRCRWYxdlNTeUpNeWdkSmxKUlhiTU9SUU8wZi",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVRmSDhjZHgydGxiM2t3endSaUJlVFNzM0JLZlFoMVhaSlQ3N2FkVzZ4a1B2VWt1eUhsUXRJNEd4RU5tdW9XNWl0ZXdTZHpiSTF5QW9IdWU5UnpKek9VcnctbFlFODVrWG9NR0NvajVlT2FmeFJZWXh6TjlIOUJYaDRCRWYxdlNTeUpNeWdkSmxKUlhiTU9SUU8wZi1XQlAyQU9zUWdjZEhlekdZcElCLVpMRUZmSzZZUzdzZV93ZlBmTUN0VVRJOHpwU2t3azDSAeMBQVVfeXFMTkJiU0lDazVEbHR6TUtFSXFPeS0tM2ZKT3lUUklyc09Ga1RVaEczU29aTzVQeTRHc25BNnIwb2pGVU16TUE1b0tvZ3V6TWpZcGRCeXpUZi0zQ3RvUlpnUjdVMU02M0FyNWg4dms5NGJwYXdON1NTc1FWc2Y4YWFnTWRCOWZLeGZIUElOZmI2RHJUWFZaUXBEU3JhOE90Y3pYVVN2NDdzclhGUUJFS2ZJV2NWMmtCcVF0dDJOLW5tVUtlWUYxUEhkU2xiOHNtQTYzOEhVRjdmejlBcFVNdVMwVXAxT3M?oc=5",
@@ -487,6 +478,33 @@
       "fecha": "2026-12-09T08:00:00.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "Ministra de Educación exige a Fiduprevisora plan de choque ante fallas en servicios de salud del Fomag - - Atlántico en Noticias",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWlvYXVlVGE0bDJJY0JLMnFFVnBPazN4cnlvQWo0RC1jSzQ1ZXZpMUFPbTIzamFPWWExUENaaTQyRjdpdFBJWGJaN1JpcWtqZVlqMDA3TjVBQUZKRUtSX2dxcWxDWWpxMm4zTU1leEJlYVpIc3hkTW9fam5aSWRTYWZkRTBoTkc1UlctamlZVGJJYmZ3REd4aDRlaE",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWlvYXVlVGE0bDJJY0JLMnFFVnBPazN4cnlvQWo0RC1jSzQ1ZXZpMUFPbTIzamFPWWExUENaaTQyRjdpdFBJWGJaN1JpcWtqZVlqMDA3TjVBQUZKRUtSX2dxcWxDWWpxMm4zTU1leEJlYVpIc3hkTW9fam5aSWRTYWZkRTBoTkc1UlctamlZVGJJYmZ3REd4aDRlaEdUbEItNjNCNkktTnpzekROVWNjb3hvZExwLU1weGxoTTdEcFN2aUt5bFctOFFuOEFyY3pGemw5cVJuR09FMlhUME8w0gHnAUFVX3lxTE14bk1lLXp4SVh6bXgwVkpDYUhHS09PZXVHa05fOHZuZ2t0OHNfX3NjX3o0ZDcwZzlVbmhVX2pEUXdjd2tQS05UbmhGd2VpUUFQeWtCYzUyTmdmc2VpaGxQT0ZNTEVlaDdJdEp6dFNzcUhnOFpUSzNKU2R3Rkd3Nk9QQ3BhdEMwWnN4eDVNc2V3eXRBSFZ5cHd6ZVFaMURWR0FmSlFQSDFnRmIwUWNub0RSQ1FTRnNwY2thN3JMcjlENmdoV1VpNGFjWDRMUldKNGxKd3pVQmRQWUtXM0VramxSTzBET0I1RQ?oc=5",
+      "medio": "Atlántico en Noticias",
+      "fecha": "2026-12-09T08:00:00.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "Salud de los maestros: Mineducación vigila en terreno la transición del Fomag mientras pesan deudas por más de $2,4 billones - IFM Noticias",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnNqeVU4MDZXWER1LWxMTENBRElNT21IcVJRYTVNaWhTalNObXYzMGp2X3phMHBmbU1fd0pBbXVnVXM1MTN4RWcyMVFVMzNrc3QtakUxczRkNHg1NWYydTdRUHZjQVhqa0c5aDJTWWdZT0Z6eDdKOEJUUnJjVXh0SmlwSGk2Z2ZldVdqdlAzbktSaWtaOW1jaEYzM2",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnNqeVU4MDZXWER1LWxMTENBRElNT21IcVJRYTVNaWhTalNObXYzMGp2X3phMHBmbU1fd0pBbXVnVXM1MTN4RWcyMVFVMzNrc3QtakUxczRkNHg1NWYydTdRUHZjQVhqa0c5aDJTWWdZT0Z6eDdKOEJUUnJjVXh0SmlwSGk2Z2ZldVdqdlAzbktSaWtaOW1jaEYzM2o0cnVRaWlZTmRmUnlGcEZYcVF3RE9IQkNKQQ?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-09T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "MinEducación exige a la Fiduprevisora plan de choque para cumplirle al Fomag - Zona Cero",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmU0NzZncjNteFA3R0hmdlEzWVFHYzQyUDJERXJTQmRJeGRsYzA3WEJEanpDT1BMbVFQb1ZYUi1KbGZibWhwX3hUT0NHTFNCOVhidHJ5N0o1WW9NVDZTeWJCOGt4WlBJMzBMMTRZZUNkSHowdU44a0ZSZW1kMFJKanJ4T0N4Rk9yOEpxdTU0eFFRVGhQUjl3Rjh6cW",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmU0NzZncjNteFA3R0hmdlEzWVFHYzQyUDJERXJTQmRJeGRsYzA3WEJEanpDT1BMbVFQb1ZYUi1KbGZibWhwX3hUT0NHTFNCOVhidHJ5N0o1WW9NVDZTeWJCOGt4WlBJMzBMMTRZZUNkSHowdU44a0ZSZW1kMFJKanJ4T0N4Rk9yOEpxdTU0eFFRVGhQUjl3Rjh6cWpZR3lxWjFlT3R5dw?oc=5",
+      "medio": "Zona Cero",
+      "fecha": "2026-12-09T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
     },
     {
       "titulo": "Ministerio de Educación intensifica supervisión en Barranquilla ante crisis en la salud de los docentes - IFM Noticias",
@@ -522,7 +540,7 @@
       "medio": "Ministerio de Educación Nacional",
       "fecha": "2026-12-08T08:00:00.000Z",
       "imagen": "",
-      "tema": "Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Ministra de Educación visitó el Fomag en Barranquilla ante quejas de docentes por atención en salud - - Atlántico en Noticias",
@@ -531,7 +549,7 @@
       "medio": "Atlántico en Noticias",
       "fecha": "2026-12-08T08:00:00.000Z",
       "imagen": "",
-      "tema": "Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Mineducación mantiene seguimiento a la atención en salud del Fomag en Barranquilla - ELHERALDO.CO",
@@ -597,19 +615,19 @@
       "tema": "salud del magisterio"
     },
     {
-      "titulo": "Crisis en atención a docentes: CHRISTUS suspende servicios a afiliados del Fomag en Cali y Palmira - Blu Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQl",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQlVrbmozMURUbVZEV2JwYlprNHBqREFSSmZBWHZEOVlFb19MMW5rTnZ2MUFWNUt4ZVBzQk5SaDJUeXZWcVNvM3Q4dFHSAesBQVVfeXFMTmJ4aTk5cjNoUHpCQ2JOUmpjQU5uNlJ2UzYySF9zTEh3bGlsRkNSMnhibGc0c1A1ay13NFlSUzI3d2I4ZHFKUHRRbzY0M1ZwRWNRLWVpcEVya1p6c1QzR3NOYjRHNGY4VC1KYm9DRVVzZDludHJydHNhUkZhaWNsVW15bWljS3lZYjNINWNENWlETi11ejdxdnhnSTBpaGotRXlKN3ZFUDNwQ1hfQlV2TlNkc0ZNR3FYVzlLTFE0UXRRdXRaU1lHWTBhOEZEY0hWNWVUalJiYjFybUdjX3UtclByRHA2aW5MeTQ2QQ?oc=5",
-      "medio": "Blu Radio",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
       "titulo": "Clínicas Farallones y Palma Real suspenden servicios a docentes por incumplimientos del FOMAG - Caracol Radio",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmhZTmpnakx3VnNfV29zQzM5cjREWGw1OVZkaU04Qm1wZWFmYUhxUnd3Ynl2RFM5R0tFakFfZGo5OHJRd1doN2U4ZjNvUVQtdTN1ZzZrRGNfSUJZajlUUHdhck8tMUlCb0hmSkxVYVUxcGs2TFBoWTZEV192Tk5SaFZZTTN6MExGaVU3MTZpU2tuT2dWYWRIQlJ4Mm",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmhZTmpnakx3VnNfV29zQzM5cjREWGw1OVZkaU04Qm1wZWFmYUhxUnd3Ynl2RFM5R0tFakFfZGo5OHJRd1doN2U4ZjNvUVQtdTN1ZzZrRGNfSUJZajlUUHdhck8tMUlCb0hmSkxVYVUxcGs2TFBoWTZEV192Tk5SaFZZTTN6MExGaVU3MTZpU2tuT2dWYWRIQlJ4Mm9lS1ZJMTAwTDBQWl92ZXZQazR0aTBfRDFrMXI5UTNoeENOOXlOS0dpMVZz0gHbAUFVX3lxTFBfZFowV0dHLVJZX3o4NmFkS0ZJVk4xRnhVWHp2SUVpbUcwVUdoZ3RSa2Q2eFRmekxqV2lCNVVYVlAzUjkxRDdXZWYza3BIMEpUaTJuUExKMHE4bzVTWE9XVklTRTZiRG94Z21SNVUtLTJFWUpaTXlJOHZSdy1DVUYzMjRpRnVqcTdqWEktR2ZLUkphcnRISy1mSDNqRlBleVR5QU5TLW9RU2p6TGMyUHlVNGVRX1RsN24weXFwQVpPcWU5UXYxTE1vejV3b2JDcFhReUxNZ2FRWUpnNA?oc=5",
       "medio": "Caracol Radio",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "Crisis en atención a docentes: CHRISTUS suspende servicios a afiliados del Fomag en Cali y Palmira - Blu Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQl",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQlVrbmozMURUbVZEV2JwYlprNHBqREFSSmZBWHZEOVlFb19MMW5rTnZ2MUFWNUt4ZVBzQk5SaDJUeXZWcVNvM3Q4dFHSAesBQVVfeXFMTmJ4aTk5cjNoUHpCQ2JOUmpjQU5uNlJ2UzYySF9zTEh3bGlsRkNSMnhibGc0c1A1ay13NFlSUzI3d2I4ZHFKUHRRbzY0M1ZwRWNRLWVpcEVya1p6c1QzR3NOYjRHNGY4VC1KYm9DRVVzZDludHJydHNhUkZhaWNsVW15bWljS3lZYjNINWNENWlETi11ejdxdnhnSTBpaGotRXlKN3ZFUDNwQ1hfQlV2TlNkc0ZNR3FYVzlLTFE0UXRRdXRaU1lHWTBhOEZEY0hWNWVUalJiYjFybUdjX3UtclByRHA2aW5MeTQ2QQ?oc=5",
+      "medio": "Blu Radio",
       "fecha": "2026-12-05T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
@@ -703,24 +721,6 @@
       "fecha": "2026-11-30T13:22:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.lWnMcOl0bH-rVyMcfzPQ-w&pid=News",
       "tema": "Fomag"
-    },
-    {
-      "titulo": "¿Quién le pone orden a EMCO FARMA en el Tolima ? - CambioIn",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVJ5NzJWenVSMW9abkdzVU5Bdk5TaG14VklhT3NvOF9XSVFsVE80NlFIZUM2R054bjdVNTNsUi0xM2hnekF5cXV4RGVWa09BWW54dkZ2czhEOFdNQ0FoUk80QTJnYjI0d0FGX0otT2szRFh2RllMQWRrT2pUU1Bob05B?oc=5\" target=\"_blank\">¿Quién le p",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVJ5NzJWenVSMW9abkdzVU5Bdk5TaG14VklhT3NvOF9XSVFsVE80NlFIZUM2R054bjdVNTNsUi0xM2hnekF5cXV4RGVWa09BWW54dkZ2czhEOFdNQ0FoUk80QTJnYjI0d0FGX0otT2szRFh2RllMQWRrT2pUU1Bob05B?oc=5",
-      "medio": "CambioIn",
-      "fecha": "2026-11-30T08:00:00.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
-    },
-    {
-      "titulo": "SEP consolida nueva etapa educativa con lectura, salud y bienestar; reconoce participación del magisterio - Impulso Informativo |",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGNsbW1YLTdJT2NaNXQtOFk5UFBvNk9SS2x3OUZDNExsX2gza2ZzeEJrN2xrcG1EX2RSOFJObFVaUkRnMnpKQzdrc3d0X3ZhcnZTZ0lxZkhnQnhkaHRZbWV5UXdXYTdIa3lhcy1qOW02WWpWM2dudHZrOXNlLUsyNFBGQUZuQjVfa0t5blhoZHJETHlmc1NBcmw2YV",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGNsbW1YLTdJT2NaNXQtOFk5UFBvNk9SS2x3OUZDNExsX2gza2ZzeEJrN2xrcG1EX2RSOFJObFVaUkRnMnpKQzdrc3d0X3ZhcnZTZ0lxZkhnQnhkaHRZbWV5UXdXYTdIa3lhcy1qOW02WWpWM2dudHZrOXNlLUsyNFBGQUZuQjVfa0t5blhoZHJETHlmc1NBcmw2YVdJa0NQZWJvYkpfeGxxNEgyNmxxMm0tVEdoTHA5QmpoalMwTHpXUWRxZEY2RXB2N0ZyQzdf?oc=5",
-      "medio": "Impulso Informativo |",
-      "fecha": "2026-11-29T22:25:13.000Z",
-      "imagen": "",
-      "tema": "salud del magisterio"
     }
   ]
 }
