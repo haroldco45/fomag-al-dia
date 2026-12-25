@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T06:48:23.031Z",
+  "actualizado": "2026-12-25T14:28:05.694Z",
   "total": 80,
   "noticias": [
     {
@@ -90,7 +90,7 @@
       "medio": "Latam Gremial",
       "fecha": "2026-12-22T10:13:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.AW6Uazn3lmla6v_S_bAavg&pid=News",
-      "tema": "Fecode Fomag"
+      "tema": "Fomag proyecto de ley"
     },
     {
       "titulo": "Fecode irá a paro el 28 y 29 de enero por la crisis en la salud de los maestros, que se arrastra desde el cambio de modelo de 2024",
@@ -192,6 +192,15 @@
       "tema": "Fecode Fomag"
     },
     {
+      "titulo": "Fecode convoca a paro nacional docente de 48 horas en enero de 2027",
+      "resumen": "La Federación Colombiana de Trabajadores de la Educación (Fecode) convocó a los maestros del país a un paro nacional docente de 48 horas el 28 y 29 de enero de 2027, en rechazo a las decisiones del ...",
+      "link": "https://larazon.co/fecode-convoca-a-paro-nacional-docente-de-48-horas-en-enero-de-2027/",
+      "medio": "LA RAZON.CO",
+      "fecha": "2026-12-21T11:25:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.j902ksnRPhMMWfZigrvLCQ&pid=News",
+      "tema": "Fomag proyecto de ley"
+    },
+    {
       "titulo": "Fecode convoca paro nacional de 48 horas para el 28 y 29 de enero de 2027",
       "resumen": "Fecode convocó un paro nacional del magisterio para el 28 y 29 de enero de 2027 por la crisis de salud de los docentes y los recortes en educación.",
       "link": "https://www.minuto30.com/fecode-paro-nacional-48-horas-28-29-enero-2027/2465710/",
@@ -201,22 +210,13 @@
       "tema": "Fecode Fomag"
     },
     {
-      "titulo": "Fecode convoca a paro nacional docente de 48 horas en enero de 2027",
-      "resumen": "La Federación Colombiana de Trabajadores de la Educación (Fecode) convocó a los maestros del país a un paro nacional docente de 48 horas el 28 y 29 de enero de 2027, en rechazo a las decisiones del ...",
-      "link": "https://larazon.co/fecode-convoca-a-paro-nacional-docente-de-48-horas-en-enero-de-2027/",
-      "medio": "LA RAZON.CO",
-      "fecha": "2026-12-21T11:25:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.j902ksnRPhMMWfZigrvLCQ&pid=News",
-      "tema": "Fecode Fomag"
-    },
-    {
       "titulo": "Fecode iniciará 2027 con protestas: anuncia paro nacional de dos días",
-      "resumen": "La organización sindical convoca a dos jornadas de protesta por la crisis de salud del magisterio y la defensa de la educación pública.",
-      "link": "https://www.semana.com/nacion/articulo/fecode-iniciara-2027-con-protestas-anuncia-paro-nacional-de-dos-dias/202646/",
-      "medio": "Semana",
-      "fecha": "2026-12-21T09:43:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.LNysl1CNd1km5XSgjcXIBw&pid=News",
-      "tema": "Fecode Fomag"
+      "resumen": "La Federación Colombiana de Trabajadores de la Educación (Fecode) anunció la preparación de un paro nacional del magisterio por 48 horas para los días 28 y 29 de enero de 2027. La decisión responde a ...",
+      "link": "https://www.msn.com/es-co/noticias/nacional/fecode-iniciar%C3%A1-2027-con-protestas-anuncia-paro-nacional-de-dos-d%C3%ADas/ar-AA2k4gVY",
+      "medio": "Semana on MSN",
+      "fecha": "2026-12-21T08:56:46.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.EXxnEKpUyc4dUrPl__3s9A&pid=News",
+      "tema": "Fomag proyecto de ley"
     },
     {
       "titulo": "Colombia arranca en 2027 con paro nacional: Fecode hizo llamado para 28 y 29 de enero por crisis",
@@ -243,7 +243,7 @@
       "medio": "Blu Radio",
       "fecha": "2026-12-21T07:33:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.JVNLF_TSgU9i40UgQihUrQ&pid=News",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Colombia’s Teachers Union Calls Nationwide Strike for January 2027",
@@ -333,7 +333,7 @@
       "medio": "Red+ Noticias",
       "fecha": "2026-12-15T11:12:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mOGlcCo0Qcz_b7iDM-G_Mg&pid=News",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "'Llegó la hora': Fecode convoca a profesores y lanza advertencia a todo el magisterio por la defensa de derecho esencial - RED+ Noticias",
