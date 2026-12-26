@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T23:49:43.897Z",
+  "actualizado": "2026-12-26T04:01:47.688Z",
   "total": 80,
   "noticias": [
     {
@@ -126,7 +126,7 @@
       "medio": "El Tiempo on MSN",
       "fecha": "2026-12-22T07:35:32.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.W74Wln3BeRMBe4FMLbiw4w&pid=News",
-      "tema": "Fomag"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Ley de Rescate aprobada: maestros pagarán más por salud desde 2027 y las universidades públicas quedan a salvo de los recortes",
@@ -162,7 +162,7 @@
       "medio": "Revista Semana",
       "fecha": "2026-12-21T17:00:54.000Z",
       "imagen": "",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Fecode anuncia paro nacional por la salud docente, la educación pública y la Ley de Rescate Fiscal - Boyaca Radio",
@@ -369,7 +369,7 @@
       "medio": "RED+ Noticias",
       "fecha": "2026-12-15T08:00:00.000Z",
       "imagen": "",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Crisis de salud del Magisterio en Santander: docentes denuncian fallas y falta de atención médica",
@@ -579,22 +579,13 @@
       "tema": "Fecode Fomag"
     },
     {
-      "titulo": "Ministra de Educación continúa el seguimiento directo a la atención en salud de los maestros: visitó la sede del FOMAG en Barranquilla - Ministerio de Educación Nacional",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxOY1JVTWo1UTRmMk9HUzRKVzJKanJSLW5sR05FNEVYa2NzX1FLTXBpWHh5X0V5X1hrclVUQ1FELWhtSmFNbDkzd2xjdjFic3hBOHh3dno5bUtfV1pac05KNlZfZ3ROckZYejB3WExLRmNHQzFOTlBLNzVVWXU4ZURycEhLdzFXbUtLSG9CcXEyRjdfcjBabXkzNU52Nn",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOY1JVTWo1UTRmMk9HUzRKVzJKanJSLW5sR05FNEVYa2NzX1FLTXBpWHh5X0V5X1hrclVUQ1FELWhtSmFNbDkzd2xjdjFic3hBOHh3dno5bUtfV1pac05KNlZfZ3ROckZYejB3WExLRmNHQzFOTlBLNzVVWXU4ZURycEhLdzFXbUtLSG9CcXEyRjdfcjBabXkzNU52NnU2VTRoZnA5Qmc2SWlLSmlkN3JBajIwNlpOdkZmNlI2MTJObXRvU2VwendqM2dLY3F5UFlOOHpHY0NmZl82UTZpM003bHpDcXI4cWpWLXh6MU5hUDlWUVdLYXJBcWl5MS1hWUt2N1k1V1RwNTFDZk9aQ3pDYUJXZE15aUZaVTFwVGFjWk50a1o0X194cjdB?oc=5",
-      "medio": "Ministerio de Educación Nacional",
-      "fecha": "2026-12-08T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
       "titulo": "Ministra de Educación visitó el Fomag en Barranquilla ante quejas de docentes por atención en salud - - Atlántico en Noticias",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0Vz",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVdGQ1k1bW5tYnZ0X3g5Z0xob2t0cDEtemJ3VzlLeWp1bzlybmQ3UW5sN3JZUzVxci1JY3ViLU9fYTJjYlRaa3JuOGdRS1NiZ1p4eWhLLVMzN0lmVVBCd2NZcThmRWhQZnctdW10VWtTcTFKd2JEOVFHcXA3MHdRS2RyQWFacVJoeTUtMVRGXzc3d0pNazdBdmp0VzdLTW1sNW1BcUlKeS1jZXJ4U1VNanE4cVNlMjdIZVNDckxGejFQZVFkcHVfS3NxTTVlcC0zX1hHRtIB3AFBVV95cUxPd3drTzB0aUR4YlVSYU9rV1Uyc3hMWXVfNFpsMV90c2lWNFZUd2UwT2NVTmJJd2liZ092bm9oRzdGWHVlbTVPby1TWDE5a01qMzNqVEtVbURoWjNqNnlKNkRUZi1uS0Ftdk9IVEw0TkVpcHV1cDdmWjFIbVY2U2FIVk5Wbk04Mk1LMi1KR3dVNEFaR0JnY2licGR6OHZ5SzlXU0dyN2FNdVY1b29ic1NaUUZwem44ZGNDN1ZjRHNHRlh2V2xmUVNJVXYzeWRXWGtpRVE4WllRV2FrMzNG?oc=5",
       "medio": "Atlántico en Noticias",
       "fecha": "2026-12-08T08:00:00.000Z",
       "imagen": "",
-      "tema": "Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Mineducación mantiene seguimiento a la atención en salud del Fomag en Barranquilla - ELHERALDO.CO",
@@ -604,6 +595,15 @@
       "fecha": "2026-12-08T08:00:00.000Z",
       "imagen": "",
       "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "Ministra de Educación continúa el seguimiento directo a la atención en salud de los maestros: visitó la sede del FOMAG en Barranquilla - Ministerio de Educación Nacional",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxOY1JVTWo1UTRmMk9HUzRKVzJKanJSLW5sR05FNEVYa2NzX1FLTXBpWHh5X0V5X1hrclVUQ1FELWhtSmFNbDkzd2xjdjFic3hBOHh3dno5bUtfV1pac05KNlZfZ3ROckZYejB3WExLRmNHQzFOTlBLNzVVWXU4ZURycEhLdzFXbUtLSG9CcXEyRjdfcjBabXkzNU52Nn",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOY1JVTWo1UTRmMk9HUzRKVzJKanJSLW5sR05FNEVYa2NzX1FLTXBpWHh5X0V5X1hrclVUQ1FELWhtSmFNbDkzd2xjdjFic3hBOHh3dno5bUtfV1pac05KNlZfZ3ROckZYejB3WExLRmNHQzFOTlBLNzVVWXU4ZURycEhLdzFXbUtLSG9CcXEyRjdfcjBabXkzNU52NnU2VTRoZnA5Qmc2SWlLSmlkN3JBajIwNlpOdkZmNlI2MTJObXRvU2VwendqM2dLY3F5UFlOOHpHY0NmZl82UTZpM003bHpDcXI4cWpWLXh6MU5hUDlWUVdLYXJBcWl5MS1hWUt2N1k1V1RwNTFDZk9aQ3pDYUJXZE15aUZaVTFwVGFjWk50a1o0X194cjdB?oc=5",
+      "medio": "Ministerio de Educación Nacional",
+      "fecha": "2026-12-08T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fomag"
     },
     {
       "titulo": "Magisterio en Valle del Cauca anuncia protestas por incumplimientos del Fomag - Blu Radio",
@@ -660,19 +660,19 @@
       "tema": "salud del magisterio"
     },
     {
-      "titulo": "Crisis en atención a docentes: CHRISTUS suspende servicios a afiliados del Fomag en Cali y Palmira - Blu Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQl",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQlVrbmozMURUbVZEV2JwYlprNHBqREFSSmZBWHZEOVlFb19MMW5rTnZ2MUFWNUt4ZVBzQk5SaDJUeXZWcVNvM3Q4dFHSAesBQVVfeXFMTmJ4aTk5cjNoUHpCQ2JOUmpjQU5uNlJ2UzYySF9zTEh3bGlsRkNSMnhibGc0c1A1ay13NFlSUzI3d2I4ZHFKUHRRbzY0M1ZwRWNRLWVpcEVya1p6c1QzR3NOYjRHNGY4VC1KYm9DRVVzZDludHJydHNhUkZhaWNsVW15bWljS3lZYjNINWNENWlETi11ejdxdnhnSTBpaGotRXlKN3ZFUDNwQ1hfQlV2TlNkc0ZNR3FYVzlLTFE0UXRRdXRaU1lHWTBhOEZEY0hWNWVUalJiYjFybUdjX3UtclByRHA2aW5MeTQ2QQ?oc=5",
-      "medio": "Blu Radio",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
       "titulo": "Clínicas Farallones y Palma Real suspenden servicios a docentes por incumplimientos del FOMAG - Caracol Radio",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmhZTmpnakx3VnNfV29zQzM5cjREWGw1OVZkaU04Qm1wZWFmYUhxUnd3Ynl2RFM5R0tFakFfZGo5OHJRd1doN2U4ZjNvUVQtdTN1ZzZrRGNfSUJZajlUUHdhck8tMUlCb0hmSkxVYVUxcGs2TFBoWTZEV192Tk5SaFZZTTN6MExGaVU3MTZpU2tuT2dWYWRIQlJ4Mm",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmhZTmpnakx3VnNfV29zQzM5cjREWGw1OVZkaU04Qm1wZWFmYUhxUnd3Ynl2RFM5R0tFakFfZGo5OHJRd1doN2U4ZjNvUVQtdTN1ZzZrRGNfSUJZajlUUHdhck8tMUlCb0hmSkxVYVUxcGs2TFBoWTZEV192Tk5SaFZZTTN6MExGaVU3MTZpU2tuT2dWYWRIQlJ4Mm9lS1ZJMTAwTDBQWl92ZXZQazR0aTBfRDFrMXI5UTNoeENOOXlOS0dpMVZz0gHbAUFVX3lxTFBfZFowV0dHLVJZX3o4NmFkS0ZJVk4xRnhVWHp2SUVpbUcwVUdoZ3RSa2Q2eFRmekxqV2lCNVVYVlAzUjkxRDdXZWYza3BIMEpUaTJuUExKMHE4bzVTWE9XVklTRTZiRG94Z21SNVUtLTJFWUpaTXlJOHZSdy1DVUYzMjRpRnVqcTdqWEktR2ZLUkphcnRISy1mSDNqRlBleVR5QU5TLW9RU2p6TGMyUHlVNGVRX1RsN24weXFwQVpPcWU5UXYxTE1vejV3b2JDcFhReUxNZ2FRWUpnNA?oc=5",
       "medio": "Caracol Radio",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "imagen": "",
+      "tema": "salud del magisterio"
+    },
+    {
+      "titulo": "Crisis en atención a docentes: CHRISTUS suspende servicios a afiliados del Fomag en Cali y Palmira - Blu Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQl",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQlVrbmozMURUbVZEV2JwYlprNHBqREFSSmZBWHZEOVlFb19MMW5rTnZ2MUFWNUt4ZVBzQk5SaDJUeXZWcVNvM3Q4dFHSAesBQVVfeXFMTmJ4aTk5cjNoUHpCQ2JOUmpjQU5uNlJ2UzYySF9zTEh3bGlsRkNSMnhibGc0c1A1ay13NFlSUzI3d2I4ZHFKUHRRbzY0M1ZwRWNRLWVpcEVya1p6c1QzR3NOYjRHNGY4VC1KYm9DRVVzZDludHJydHNhUkZhaWNsVW15bWljS3lZYjNINWNENWlETi11ejdxdnhnSTBpaGotRXlKN3ZFUDNwQ1hfQlV2TlNkc0ZNR3FYVzlLTFE0UXRRdXRaU1lHWTBhOEZEY0hWNWVUalJiYjFybUdjX3UtclByRHA2aW5MeTQ2QQ?oc=5",
+      "medio": "Blu Radio",
       "fecha": "2026-12-05T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
