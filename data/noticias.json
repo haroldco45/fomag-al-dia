@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T06:14:02.928Z",
+  "actualizado": "2026-12-27T13:47:48.688Z",
   "total": 80,
   "noticias": [
     {
@@ -279,7 +279,7 @@
       "medio": "Pulzo",
       "fecha": "2026-12-21T08:24:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.QYqe8fj-jYlMgmBVJACK2w&pid=News",
-      "tema": "Fomag"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Fecode: no han empezado las clases y ya anunciaron un paro.",
@@ -297,7 +297,7 @@
       "medio": "Blu Radio",
       "fecha": "2026-12-21T07:33:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.JVNLF_TSgU9i40UgQihUrQ&pid=News",
-      "tema": "salud del magisterio"
+      "tema": "Fecode Fomag"
     },
     {
       "titulo": "Colombia’s Teachers Union Calls Nationwide Strike for January 2027",
@@ -354,21 +354,21 @@
       "tema": "Fomag Nueva EPS docentes"
     },
     {
-      "titulo": "FOMAG reactiva servicios de atención primaria en Christus Sinergia en Cali y Palmira - consultorsalud",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBkOUtSSUk3S2thRVNqMi1aYWUwUmZHd1IyMVFHaXJrVk82aVZBdmJ4eTZVZkM1NVVETVN3clZsdTJvekRHZjNMVG1MdUFtNDAxZkZ1Tjh1THdOeGhBNFFGdWd2RWh5M0hxTlV4ZUJ0ZjZEYzZxd1ZKVjJmSHoyVzA?oc=5\" target=\"_blank\">FOMAG reactiva s",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkOUtSSUk3S2thRVNqMi1aYWUwUmZHd1IyMVFHaXJrVk82aVZBdmJ4eTZVZkM1NVVETVN3clZsdTJvekRHZjNMVG1MdUFtNDAxZkZ1Tjh1THdOeGhBNFFGdWd2RWh5M0hxTlV4ZUJ0ZjZEYzZxd1ZKVjJmSHoyVzA?oc=5",
-      "medio": "consultorsalud",
-      "fecha": "2026-12-16T15:32:34.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
       "titulo": "Grupo Clínica Médicos suspenderá desde el 23 de diciembre la atención a afiliados del Fomag en Valledupar por millonaria deuda",
       "resumen": "La entidad atribuye la decisión al incumplimiento en el pago de la cartera adeudada. Solo mantendrá las urgencias vitales. La entidad atribuye la decisión al incumplimiento en el pago de la cartera ad ...",
       "link": "https://elpilon.com.co/judicial/clinica-medicos-suspende-servicios-fomag-valledupar",
       "medio": "El Pilón",
       "fecha": "2026-12-16T14:34:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ORtTKIppIfb1ZQGEpiDyxw&pid=News",
+      "tema": "Fomag"
+    },
+    {
+      "titulo": "FOMAG reactiva servicios de atención primaria en Christus Sinergia en Cali y Palmira",
+      "resumen": "El Fondo Nacional de Prestaciones Sociales del Magisterio (FOMAG) informó que a partir del lunes 14 de diciembre de 2026 se dio una reactivación de servicios de atención primaria en salud en Christus ...",
+      "link": "https://consultorsalud.com/reactivacion-de-servicios-de-atencion-christus/",
+      "medio": "CONSULTORSALUD",
+      "fecha": "2026-12-16T02:32:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.xMmkkTU4QkzJyPWFiR1bRQ&pid=News",
       "tema": "Fomag"
     },
     {
