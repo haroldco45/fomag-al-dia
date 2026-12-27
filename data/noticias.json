@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T00:17:16.775Z",
+  "actualizado": "2026-12-27T06:14:02.928Z",
   "total": 80,
   "noticias": [
     {
@@ -40,8 +40,8 @@
     },
     {
       "titulo": "FOMAG habría girado más de $27.000 millones a firma vinculada con su vicepresidenta - Diario del Cauca",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdkZOR2ZCVlEwdE1hZktQRC0xZUFvV1NnazVMeFNpbjVTTW5peHBHRTVaX1U5RVF2dTl2SUEzYW01a3c5eHdZSzBEN3JFZEN3Y21rdGc2TlY3V1RleW5mSlJQX2dMLWs3RS1KMnBRcUR2Vk43N3g2VzhZZWwwVEZ3ZXJLb2NsNmUtRElvOGRiVUljdkpZYW5jbTczTV",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdkZOR2ZCVlEwdE1hZktQRC0xZUFvV1NnazVMeFNpbjVTTW5peHBHRTVaX1U5RVF2dTl2SUEzYW01a3c5eHdZSzBEN3JFZEN3Y21rdGc2TlY3V1RleW5mSlJQX2dMLWs3RS1KMnBRcUR2Vk43N3g2VzhZZWwwVEZ3ZXJLb2NsNmUtRElvOGRiVUljdkpZYW5jbTczTVRMMjBEU2J0bklIMm4xSVIyeXhFOWx2aFotNjlmWTZPQ3Uyak5BVFU?oc=5",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxObE1lNnBIMUhScF92UmJidjRpX3p3Umx2MFhIeVlWRGowYlA3T3NvMTJ4SE5Za1A0eGh0blpsSDh6RDdmazliNl92Q0tRM0VvYUFRZnprRDBJRHVDRmZYNTNuMGJldVBQTXREb3RTdHQ3bV8xbFVpcTNRYlFtWmFYaW84cE9MbUg3LXR4X2RwVC1hZlRsZGRjVDVJZH",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObE1lNnBIMUhScF92UmJidjRpX3p3Umx2MFhIeVlWRGowYlA3T3NvMTJ4SE5Za1A0eGh0blpsSDh6RDdmazliNl92Q0tRM0VvYUFRZnprRDBJRHVDRmZYNTNuMGJldVBQTXREb3RTdHQ3bV8xbFVpcTNRYlFtWmFYaW84cE9MbUg3LXR4X2RwVC1hZlRsZGRjVDVJZHhQTC14NnJVNFFscXdPZEJ6a0pnT3VqbERiSlk3OGhDR1R3?oc=5",
       "medio": "Diario del Cauca",
       "fecha": "2026-12-23T22:49:23.000Z",
       "imagen": "",
@@ -297,7 +297,7 @@
       "medio": "Blu Radio",
       "fecha": "2026-12-21T07:33:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.JVNLF_TSgU9i40UgQihUrQ&pid=News",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "Colombia’s Teachers Union Calls Nationwide Strike for January 2027",
@@ -354,21 +354,21 @@
       "tema": "Fomag Nueva EPS docentes"
     },
     {
+      "titulo": "FOMAG reactiva servicios de atención primaria en Christus Sinergia en Cali y Palmira - consultorsalud",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBkOUtSSUk3S2thRVNqMi1aYWUwUmZHd1IyMVFHaXJrVk82aVZBdmJ4eTZVZkM1NVVETVN3clZsdTJvekRHZjNMVG1MdUFtNDAxZkZ1Tjh1THdOeGhBNFFGdWd2RWh5M0hxTlV4ZUJ0ZjZEYzZxd1ZKVjJmSHoyVzA?oc=5\" target=\"_blank\">FOMAG reactiva s",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkOUtSSUk3S2thRVNqMi1aYWUwUmZHd1IyMVFHaXJrVk82aVZBdmJ4eTZVZkM1NVVETVN3clZsdTJvekRHZjNMVG1MdUFtNDAxZkZ1Tjh1THdOeGhBNFFGdWd2RWh5M0hxTlV4ZUJ0ZjZEYzZxd1ZKVjJmSHoyVzA?oc=5",
+      "medio": "consultorsalud",
+      "fecha": "2026-12-16T15:32:34.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
       "titulo": "Grupo Clínica Médicos suspenderá desde el 23 de diciembre la atención a afiliados del Fomag en Valledupar por millonaria deuda",
       "resumen": "La entidad atribuye la decisión al incumplimiento en el pago de la cartera adeudada. Solo mantendrá las urgencias vitales. La entidad atribuye la decisión al incumplimiento en el pago de la cartera ad ...",
       "link": "https://elpilon.com.co/judicial/clinica-medicos-suspende-servicios-fomag-valledupar",
       "medio": "El Pilón",
       "fecha": "2026-12-16T14:34:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ORtTKIppIfb1ZQGEpiDyxw&pid=News",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "FOMAG reactiva servicios de atención primaria en Christus Sinergia en Cali y Palmira",
-      "resumen": "El Fondo Nacional de Prestaciones Sociales del Magisterio (FOMAG) informó que a partir del lunes 14 de diciembre de 2026 se dio una reactivación de servicios de atención primaria en salud en Christus ...",
-      "link": "https://consultorsalud.com/reactivacion-de-servicios-de-atencion-christus/",
-      "medio": "CONSULTORSALUD",
-      "fecha": "2026-12-16T02:32:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.xMmkkTU4QkzJyPWFiR1bRQ&pid=News",
       "tema": "Fomag"
     },
     {
@@ -387,7 +387,7 @@
       "medio": "Red+ Noticias",
       "fecha": "2026-12-15T11:12:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mOGlcCo0Qcz_b7iDM-G_Mg&pid=News",
-      "tema": "Fecode Fomag"
+      "tema": "salud del magisterio"
     },
     {
       "titulo": "'Llegó la hora': Fecode convoca a profesores y lanza advertencia a todo el magisterio por la defensa de derecho esencial - RED+ Noticias",
@@ -678,6 +678,15 @@
       "tema": "salud del magisterio"
     },
     {
+      "titulo": "Clínicas Farallones y Palma Real suspenden servicios a docentes por incumplimientos del FOMAG - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmhZTmpnakx3VnNfV29zQzM5cjREWGw1OVZkaU04Qm1wZWFmYUhxUnd3Ynl2RFM5R0tFakFfZGo5OHJRd1doN2U4ZjNvUVQtdTN1ZzZrRGNfSUJZajlUUHdhck8tMUlCb0hmSkxVYVUxcGs2TFBoWTZEV192Tk5SaFZZTTN6MExGaVU3MTZpU2tuT2dWYWRIQlJ4Mm",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmhZTmpnakx3VnNfV29zQzM5cjREWGw1OVZkaU04Qm1wZWFmYUhxUnd3Ynl2RFM5R0tFakFfZGo5OHJRd1doN2U4ZjNvUVQtdTN1ZzZrRGNfSUJZajlUUHdhck8tMUlCb0hmSkxVYVUxcGs2TFBoWTZEV192Tk5SaFZZTTN6MExGaVU3MTZpU2tuT2dWYWRIQlJ4Mm9lS1ZJMTAwTDBQWl92ZXZQazR0aTBfRDFrMXI5UTNoeENOOXlOS0dpMVZz0gHbAUFVX3lxTFBfZFowV0dHLVJZX3o4NmFkS0ZJVk4xRnhVWHp2SUVpbUcwVUdoZ3RSa2Q2eFRmekxqV2lCNVVYVlAzUjkxRDdXZWYza3BIMEpUaTJuUExKMHE4bzVTWE9XVklTRTZiRG94Z21SNVUtLTJFWUpaTXlJOHZSdy1DVUYzMjRpRnVqcTdqWEktR2ZLUkphcnRISy1mSDNqRlBleVR5QU5TLW9RU2p6TGMyUHlVNGVRX1RsN24weXFwQVpPcWU5UXYxTE1vejV3b2JDcFhReUxNZ2FRWUpnNA?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-05T17:15:30.000Z",
+      "imagen": "",
+      "tema": "Fomag"
+    },
+    {
       "titulo": "Sheinbaum enfrenta protesta magisterial y entrega obras de salud",
       "resumen": "Oaxaca.- Entre protestas del magisterio, reclamos laborales y anuncios de inversión, la presidenta Claudia Sheinbaum Pardo realizó una gira de trabajo por la Sierra de Juárez, donde inauguró un centro ...",
       "link": "https://enfoquenoticias.com.mx/noticias/sheinbaum-enfrenta-protesta-magisterial-y-entrega-obras-de-salud",
@@ -691,15 +700,6 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQl",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3B1MktrRkJtdzU0NTRGS1kwUEVrRlFJSDlUTkQ5ZExYTjJWUmx1eVc5SC1VemxXOVVDRFlqZ3NBZkd3Q2prRmp1eGNwQ3lKNENfdmlyNlJxeDFuenNhb1RkZnlrbGFSWWhWZ25Rdksya3F5WmplX3phaGUxdkJHVEJ3YnN6cXVHOFdzLTlrSTlpcndvTXdpUjdsQlVrbmozMURUbVZEV2JwYlprNHBqREFSSmZBWHZEOVlFb19MMW5rTnZ2MUFWNUt4ZVBzQk5SaDJUeXZWcVNvM3Q4dFHSAesBQVVfeXFMTmJ4aTk5cjNoUHpCQ2JOUmpjQU5uNlJ2UzYySF9zTEh3bGlsRkNSMnhibGc0c1A1ay13NFlSUzI3d2I4ZHFKUHRRbzY0M1ZwRWNRLWVpcEVya1p6c1QzR3NOYjRHNGY4VC1KYm9DRVVzZDludHJydHNhUkZhaWNsVW15bWljS3lZYjNINWNENWlETi11ejdxdnhnSTBpaGotRXlKN3ZFUDNwQ1hfQlV2TlNkc0ZNR3FYVzlLTFE0UXRRdXRaU1lHWTBhOEZEY0hWNWVUalJiYjFybUdjX3UtclByRHA2aW5MeTQ2QQ?oc=5",
       "medio": "Blu Radio",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fomag"
-    },
-    {
-      "titulo": "Clínicas Farallones y Palma Real suspenden servicios a docentes por incumplimientos del FOMAG - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmhZTmpnakx3VnNfV29zQzM5cjREWGw1OVZkaU04Qm1wZWFmYUhxUnd3Ynl2RFM5R0tFakFfZGo5OHJRd1doN2U4ZjNvUVQtdTN1ZzZrRGNfSUJZajlUUHdhck8tMUlCb0hmSkxVYVUxcGs2TFBoWTZEV192Tk5SaFZZTTN6MExGaVU3MTZpU2tuT2dWYWRIQlJ4Mm",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmhZTmpnakx3VnNfV29zQzM5cjREWGw1OVZkaU04Qm1wZWFmYUhxUnd3Ynl2RFM5R0tFakFfZGo5OHJRd1doN2U4ZjNvUVQtdTN1ZzZrRGNfSUJZajlUUHdhck8tMUlCb0hmSkxVYVUxcGs2TFBoWTZEV192Tk5SaFZZTTN6MExGaVU3MTZpU2tuT2dWYWRIQlJ4Mm9lS1ZJMTAwTDBQWl92ZXZQazR0aTBfRDFrMXI5UTNoeENOOXlOS0dpMVZz0gHbAUFVX3lxTFBfZFowV0dHLVJZX3o4NmFkS0ZJVk4xRnhVWHp2SUVpbUcwVUdoZ3RSa2Q2eFRmekxqV2lCNVVYVlAzUjkxRDdXZWYza3BIMEpUaTJuUExKMHE4bzVTWE9XVklTRTZiRG94Z21SNVUtLTJFWUpaTXlJOHZSdy1DVUYzMjRpRnVqcTdqWEktR2ZLUkphcnRISy1mSDNqRlBleVR5QU5TLW9RU2p6TGMyUHlVNGVRX1RsN24weXFwQVpPcWU5UXYxTE1vejV3b2JDcFhReUxNZ2FRWUpnNA?oc=5",
-      "medio": "Caracol Radio",
       "fecha": "2026-12-05T08:00:00.000Z",
       "imagen": "",
       "tema": "Fomag"
